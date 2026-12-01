@@ -9488,7 +9488,7 @@
     },
     "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/202609/t20260917_7214858.htm": {
       "status": "ok",
-      "fetchedAt": "2026-11-24T14:58:25+08:00",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
       "fields": {
         "registrationStart": "2026-09-18",
         "registrationEnd": "2026-09-28",
@@ -11617,7 +11617,7 @@
     },
     "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202610/t20261010_7222850.htm": {
       "status": "ok",
-      "fetchedAt": "2026-11-24T14:58:25+08:00",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -12137,7 +12137,7 @@
     },
     "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/202610/t20261016_7226730.htm": {
       "status": "ok",
-      "fetchedAt": "2026-11-24T14:58:25+08:00",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15099,7 +15099,7 @@
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261116/t0035_1444751.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-24T14:58:25+08:00",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
       "fields": {
         "registrationStart": "2027-12-31",
         "registrationEnd": "2027-12-31",
@@ -15377,49 +15377,13 @@
       }
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261116_34102641.html": {
-      "status": "ok",
-      "fetchedAt": "2026-11-22T19:06:12+08:00",
-      "fields": {
-        "registrationStart": "2026-11-19",
-        "registrationEnd": "2026-11-24",
-        "deadlineConfidence": "high",
-        "deadlineEvidence": "报名时间：2026年11月19日至11月24日",
-        "registrationWindowSchemaVersion": 3,
-        "profileHints": {
-          "schemaVersion": 3,
-          "roleTags": [
-            "综合文字"
-          ],
-          "majorTags": [],
-          "qualificationTags": [
-            "中共党员",
-            "工作经历"
-          ],
-          "englishRequirements": [],
-          "graduateYears": [],
-          "evidence": {
-            "综合文字": "省政府研究室文字综合岗位3名。",
-            "中共党员": "5.具有大学本科以上文化程度（有学士学位），政治面貌要求为中共党员（含预备党员）。",
-            "工作经历": "3.具有2年以上基层工作经历和2年以上公务员（或参照公务员法管理机关、单位工作人员）工作经历。"
-          }
-        },
-        "applicationHints": {
-          "schemaVersion": 1,
-          "methods": [],
-          "materialTags": [
-            "身份证",
-            "学历学位证明"
-          ],
-          "evidence": {
-            "身份证": "1.本人身份证复印件。",
-            "学历学位证明": "报考人员所提交的学历学位证书，如属国内取得的，需同时提供网络查询页面打印件或复印件；"
-          }
-        }
-      }
+      "status": "error",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "error": "timed out"
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261103_34093826.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-22T19:06:12+08:00",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -15469,7 +15433,7 @@
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261103_34093834.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-22T19:06:12+08:00",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
       "fields": {
         "registrationStart": "2026-11-02",
         "registrationEnd": "2026-11-10",
@@ -15514,143 +15478,23 @@
       }
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261103_34093831.html": {
-      "status": "ok",
-      "fetchedAt": "2026-11-22T19:06:12+08:00",
-      "fields": {
-        "registrationStart": "2026-10-30",
-        "registrationEnd": "2026-11-09",
-        "deadlineConfidence": "high",
-        "deadlineEvidence": "(二)报名 1.报名时间 2026年10月30日0:00至2026年11月9日24:00",
-        "registrationWindowSchemaVersion": 3,
-        "profileHints": {
-          "schemaVersion": 3,
-          "roleTags": [],
-          "majorTags": [],
-          "qualificationTags": [],
-          "englishRequirements": [],
-          "graduateYears": [
-            "2026"
-          ],
-          "evidence": {
-            "2026届": "2.在读高校学生(指2027年及以后毕业的毕业生,2026届毕业生可根据条件报考);"
-          }
-        },
-        "applicationHints": {
-          "schemaVersion": 1,
-          "methods": [],
-          "materialTags": [
-            "报名表",
-            "学历学位证明",
-            "学信网证明",
-            "工作经历证明"
-          ],
-          "evidence": {
-            "报名表": "(1)请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》(见附件2),须在承诺栏手写签名;",
-            "学历学位证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及相关证明材料原件;",
-            "学信网证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及相关证明材料原件;",
-            "工作经历证明": "(4)招聘岗位明确要求有工作经历的,应聘人员必须提供工作经历证明(加盖工作单位公章或人事部门公章);"
-          }
-        }
-      }
+      "status": "error",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "error": "timed out"
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202610/t20261026_34088644.html": {
-      "status": "ok",
-      "fetchedAt": "2026-11-22T19:06:12+08:00",
-      "fields": {
-        "registrationStart": "2026-12-31",
-        "registrationEnd": "2026-12-31",
-        "deadlineConfidence": "high",
-        "deadlineEvidence": "（二）报名 1.报名时间 自公告发布之日起至2026年12月31日",
-        "registrationWindowSchemaVersion": 3,
-        "profileHints": {
-          "schemaVersion": 3,
-          "roleTags": [],
-          "majorTags": [],
-          "qualificationTags": [
-            "应届"
-          ],
-          "englishRequirements": [],
-          "graduateYears": [
-            "2026"
-          ],
-          "evidence": {
-            "应届": "（4）招聘岗位对专业研究方向有要求的，毕业证专业与岗位要求专业一致的无需提供专业证明材料，暂未发放毕业证的应届毕业生及所学专业为上一级学科的应聘人员须提供就读学校出具的专业证明材料（导师签字且毕业学院盖章）；",
-            "2026届": "2.在读高校学生（指2027年及以后毕业的毕业生，2026届毕业生可根据条件报考）；"
-          }
-        },
-        "applicationHints": {
-          "schemaVersion": 1,
-          "methods": [
-            "现场报名"
-          ],
-          "materialTags": [
-            "报名表",
-            "学历学位证明",
-            "学信网证明",
-            "个人简历",
-            "工作经历证明",
-            "就业推荐表"
-          ],
-          "evidence": {
-            "现场报名": "采取现场报名和邮箱报名相结合的方式。",
-            "报名表": "（1）请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》（见附件2），须在承诺栏手写签名；",
-            "学历学位证明": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及其他相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；",
-            "学信网证明": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及其他相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；",
-            "个人简历": "（7）应聘人员须提供个人自荐材料，含个人简历、科研成果代表论文、科研课题、各类代表性的奖励证书（不超过3份）等。",
-            "工作经历证明": "（5）招聘岗位明确要求有工作经历的，应聘人员须提供工作经历证明（加盖工作单位公章或人事部门公章）；",
-            "就业推荐表": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及其他相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；"
-          }
-        }
-      }
+      "status": "error",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "error": "timed out"
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202610/t20261020_34085033.html": {
-      "status": "ok",
-      "fetchedAt": "2026-11-22T19:06:12+08:00",
-      "fields": {
-        "registrationStart": "2026-12-31",
-        "registrationEnd": "2026-12-31",
-        "deadlineConfidence": "high",
-        "deadlineEvidence": "(二)报名 1.报名时间 自公告发布之日至2026年12月31日",
-        "registrationWindowSchemaVersion": 3,
-        "profileHints": {
-          "schemaVersion": 3,
-          "roleTags": [],
-          "majorTags": [],
-          "qualificationTags": [
-            "应届"
-          ],
-          "englishRequirements": [],
-          "graduateYears": [
-            "2026"
-          ],
-          "evidence": {
-            "应届": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及相关材料原件,应届毕业生还须提供毕业生就业推荐表(需盖学校公章);",
-            "2026届": "2.在读高校学生(指2027年及以后毕业的毕业生,2026届毕业生可根据条件报考);"
-          }
-        },
-        "applicationHints": {
-          "schemaVersion": 1,
-          "methods": [],
-          "materialTags": [
-            "报名表",
-            "学历学位证明",
-            "学信网证明",
-            "工作经历证明",
-            "就业推荐表"
-          ],
-          "evidence": {
-            "报名表": "(1)请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》(见附件2),须在承诺栏手写签名;",
-            "学历学位证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及相关材料原件,应届毕业生还须提供毕业生就业推荐表(需盖学校公章);",
-            "学信网证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及相关材料原件,应届毕业生还须提供毕业生就业推荐表(需盖学校公章);",
-            "工作经历证明": "(4)招聘岗位明确要求有工作经历的,应聘人员须提供工作经历证明(加盖工作单位公章或人事部门公章);",
-            "就业推荐表": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及相关材料原件,应届毕业生还须提供毕业生就业推荐表(需盖学校公章);"
-          }
-        }
-      }
+      "status": "error",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "error": "timed out"
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202609/t20260930_34075233.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-22T19:06:12+08:00",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -15689,58 +15533,13 @@
       }
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202609/t20260918_34067702.html": {
-      "status": "ok",
-      "fetchedAt": "2026-11-22T19:06:12+08:00",
-      "fields": {
-        "registrationStart": "2026-12-31",
-        "registrationEnd": "2026-12-31",
-        "deadlineConfidence": "high",
-        "deadlineEvidence": "(二)报名 1.报名时间 自公告发布之日至2026年12月31日",
-        "registrationWindowSchemaVersion": 3,
-        "profileHints": {
-          "schemaVersion": 3,
-          "roleTags": [],
-          "majorTags": [],
-          "qualificationTags": [
-            "硕士",
-            "应届",
-            "中共党员"
-          ],
-          "englishRequirements": [],
-          "graduateYears": [
-            "2026"
-          ],
-          "evidence": {
-            "硕士": "学校前身为1161年创办的长沙城南书院,1903年始立为湖南师范馆,举办现代师范教育,2008年升格为本科,2019年列为湖南省本科第一批招生高校,2024年获批硕士学位授予单位。",
-            "应届": "(5)招聘岗位对专业研究方向有要求的,毕业证专业与岗位要求专业不一致或暂未有毕业证的应届毕业生或所学专业为上一级学科,须提供就读学校出具的专业证明材料(导师签字且毕业学院盖章);",
-            "中共党员": "(4)招聘岗位政治面貌要求是中共党员(含预备党员)的,应聘人员须提供所在基层党组织开具的党员身份证明(加盖党组织公章,自报名之日起前6个月内开具的党员身份证明有效);",
-            "2026届": "2.在读高校学生(指2027年及以后毕业的毕业生,2026届毕业生可根据条件报考);"
-          }
-        },
-        "applicationHints": {
-          "schemaVersion": 1,
-          "methods": [
-            "网上报名"
-          ],
-          "materialTags": [
-            "报名表",
-            "学历学位证明",
-            "学信网证明",
-            "近期照片"
-          ],
-          "evidence": {
-            "网上报名": "(1)采取网上报名的方式,每人限报一个岗位,多报则取消应聘资格。",
-            "报名表": "(1)请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》(见附件2),须在承诺栏手写签名;",
-            "学历学位证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及其他相关证明材料原件;",
-            "学信网证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及其他相关证明材料原件;",
-            "近期照片": "范学院人才招聘网→点击右上角“登录”,登录报名系统→在菜单栏点击“我的应聘”→创建简历,并填写简历信息,上传近期清晰免冠证件照片及相关报名材料→在菜单栏点击“招聘岗位”,选择对应的岗位名称,仔细核对报名信息并确认后提交审核→等待审核,并关注"
-          }
-        }
-      }
+      "status": "error",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "error": "timed out"
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202609/t20260918_34067699.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-22T19:06:12+08:00",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -15783,7 +15582,7 @@
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202609/t20260902_34055310.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-22T19:06:12+08:00",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15848,7 +15647,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600179.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-24T14:58:25+08:00",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15874,7 +15673,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600180.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-24T14:58:25+08:00",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15900,7 +15699,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600182.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-24T14:58:25+08:00",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15926,7 +15725,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600173.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-24T14:58:25+08:00",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15952,7 +15751,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600158.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-24T14:58:25+08:00",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15978,7 +15777,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600169.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-24T14:58:25+08:00",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -16004,7 +15803,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600170.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-24T14:58:25+08:00",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -16030,7 +15829,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36238371/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-24T14:58:25+08:00",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
       "fields": {
         "registrationStart": "2026-11-14",
         "registrationEnd": "2026-11-29",
@@ -16062,7 +15861,7 @@
     },
     "https://rsj.beijing.gov.cn/xxgk/gkzp/202611/t20261124_4956233.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-24T14:58:25+08:00",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -16281,6 +16080,294 @@
           "methods": [],
           "materialTags": [],
           "evidence": {}
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261201_4961794.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [
+            "英语四级",
+            "英语六级"
+          ],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "首都医科大学附属北京积水潭医院面向2027年应届毕业生（含社会人员）公开招聘公告_",
+            "英语四级": "（三） 本科学历考生须具有国家英语四级证书（大于等于425分）；",
+            "英语六级": "研究生学历考生须具有国家英语六级证书（大于等于425分）；"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "个人简历",
+            "成绩单"
+          ],
+          "evidence": {
+            "个人简历": "2.在线注册、简历维护并选择一个岗位进行投递（除个人简历照片外，其他附件请使用pdf格式）。",
+            "成绩单": "国外院校考生提供翻译过的专业课程目录及成绩单；"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261201_4961802.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": "2026-12-10",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "报名截止时间：2026年12月10日",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {}
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "成绩单"
+          ],
+          "evidence": {
+            "成绩单": "国外院校考生提供翻译过的专业课程目录及成绩单；"
+          }
+        }
+      }
+    },
+    "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444913.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "附件1 上海市工艺美术学校招聘计划.xls"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "学历学位证明",
+            "资格证书"
+          ],
+          "evidence": {
+            "学历学位证明": "（1）提供简历中所涉及材料的佐证材料，包括且不限于身份证、居住证、学历学位证书（境外获学历学位须同时提交教育部认证材料）、职称证明、职业资格证书以及岗位要求相关的其他必要材料的扫描件。",
+            "资格证书": "（1）提供简历中所涉及材料的佐证材料，包括且不限于身份证、居住证、学历学位证书（境外获学历学位须同时提交教育部认证材料）、职称证明、职业资格证书以及岗位要求相关的其他必要材料的扫描件。"
+          }
+        }
+      }
+    },
+    "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444911.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {}
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "学历学位证明",
+            "资格证书"
+          ],
+          "evidence": {
+            "学历学位证明": "（1）提供简历中所涉及材料的佐证材料，包括且不限于身份证、居住证、学历学位证书（境外获学历学位须同时提交教育部认证材料）、职称证明、职业资格证书以及岗位要求相关的其他必要材料的扫描件。",
+            "资格证书": "（1）提供简历中所涉及材料的佐证材料，包括且不限于身份证、居住证、学历学位证书（境外获学历学位须同时提交教育部认证材料）、职称证明、职业资格证书以及岗位要求相关的其他必要材料的扫描件。"
+          }
+        }
+      }
+    },
+    "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444915.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [
+            "中文教育"
+          ],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "中文教育": "、理论经济学、统计学、马克思主义理论、区域国别学等8个一级学科硕士点，以及法律、工商管理、国际商务、会计、翻译、金融、应用统计、新闻与传播、公共管理、旅游管理、国际中文教育、税务、数字经济、知识产权、国际事务、审计等18个硕士专业学位类别。",
+            "应届": "请应聘者将个人简历等材料电子版发送至我校招聘邮箱：zhaopin@suibe.edu.cn，邮件主题请注明姓名及应聘岗位，如“张三+国际商务外语学院院长”，简历接收截至2027年1月10日。"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "个人简历"
+          ],
+          "evidence": {
+            "个人简历": "请应聘者将个人简历等材料电子版发送至我校招聘邮箱：zhaopin@suibe.edu.cn，邮件主题请注明姓名及应聘岗位，如“张三+国际商务外语学院院长”，简历接收截至2027年1月10日。"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202611/t20261130_4960101.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {}
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "个人简历",
+            "成绩单"
+          ],
+          "evidence": {
+            "个人简历": "2.在线注册、简历维护并选择一个岗位进行投递（除个人简历照片外，其他附件请使用pdf格式）。",
+            "成绩单": "国外院校考生提供翻译过的专业课程目录及成绩单；"
+          }
+        }
+      }
+    },
+    "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261130_34114735.html": {
+      "status": "error",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "error": "timed out"
+    },
+    "https://rsj.sh.gov.cn/tzpgg_17408/20261126/t0035_1444905.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fields": {
+        "registrationStart": "2026-12-12",
+        "registrationEnd": "2026-12-12",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "报名时间：即日起至2026年12月12日",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {}
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "报名表",
+            "学历学位证明"
+          ],
+          "evidence": {
+            "报名表": "本次报名采取电子邮箱报名方式，请至单位官网（www.hdlyy.com）招聘专栏下载填报报名表，并将学历学位证书、及其他资格证书等扫描件（统一粘贴入报名表Word文档）发送至人事处邮箱，邮件标题格式为：“应聘岗位-姓名-所学专业-学历学位”",
+            "学历学位证明": "6、在2027年12月31日前，医师必须取得学历毕业证、学位证、执业医师证、住院医师规范化培训证，护士必须取得学历毕业证、学位证、执业护士证。"
+          }
+        }
+      }
+    },
+    "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261130_34114731.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fields": {
+        "registrationStart": "2026-12-31",
+        "registrationEnd": "2026-12-31",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "（二）报名 1.报名时间 自公告发布之日至2026年12月31日",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [
+            "2026"
+          ],
+          "evidence": {
+            "应届": "（4）招聘岗位对专业研究方向有要求的，毕业证专业与岗位要求专业一致的无需提供专业证明材料，暂未发放毕业证的应届毕业生及所学专业为上一级学科的应聘人员须提供就读学校出具的专业证明材料（导师签字且毕业学院盖章）；",
+            "2026届": "2.在读高校学生（指2027年及以后毕业的毕业生，2026届毕业生可根据条件报考）；"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "报名表",
+            "学历学位证明",
+            "学信网证明",
+            "就业推荐表"
+          ],
+          "evidence": {
+            "报名表": "（1）请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》（见附件2），须在承诺栏手写签名；",
+            "学历学位证明": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；",
+            "学信网证明": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；",
+            "就业推荐表": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；"
+          }
         }
       }
     }

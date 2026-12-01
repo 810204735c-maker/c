@@ -1,7 +1,242 @@
 {
-  "generatedAt": "2026-11-30T12:17:33+08:00",
-  "total": 51,
+  "generatedAt": "2026-12-01T19:54:14+08:00",
+  "total": 57,
   "jobs": [
+    {
+      "id": "e99eccddef2cc111",
+      "title": "首都医科大学附属北京积水潭医院面向2027年应届毕业生（含社会人员）公开招聘公告",
+      "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261201_4961794.html",
+      "source": "北京事业单位公开招聘",
+      "collector": "北京事业单位公开招聘",
+      "publishedAt": "2026-12-01",
+      "dateEstimated": false,
+      "category": "事业单位",
+      "location": "北京",
+      "audience": "应届",
+      "registrationStart": null,
+      "registrationEnd": null,
+      "deadlineConfidence": "unknown",
+      "deadlineEvidence": "",
+      "deadline": null,
+      "summary": "2026-12-01",
+      "official": true,
+      "collectedAt": "2026-12-01T19:54:14+08:00",
+      "profileHints": {
+        "schemaVersion": 3,
+        "roleTags": [],
+        "majorTags": [],
+        "qualificationTags": [
+          "应届"
+        ],
+        "englishRequirements": [
+          "英语四级",
+          "英语六级"
+        ],
+        "graduateYears": [],
+        "evidence": {
+          "应届": "首都医科大学附属北京积水潭医院面向2027年应届毕业生（含社会人员）公开招聘公告_",
+          "英语四级": "（三） 本科学历考生须具有国家英语四级证书（大于等于425分）；",
+          "英语六级": "研究生学历考生须具有国家英语六级证书（大于等于425分）；"
+        }
+      },
+      "applicationHints": {
+        "schemaVersion": 1,
+        "methods": [],
+        "materialTags": [
+          "个人简历",
+          "成绩单"
+        ],
+        "evidence": {
+          "个人简历": "2.在线注册、简历维护并选择一个岗位进行投递（除个人简历照片外，其他附件请使用pdf格式）。",
+          "成绩单": "国外院校考生提供翻译过的专业课程目录及成绩单；"
+        }
+      }
+    },
+    {
+      "id": "7a6bd6160bed4d73",
+      "title": "首都医科大学附属北京儿童医院2026年公开招聘公告（第五批）",
+      "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261201_4961802.html",
+      "source": "北京事业单位公开招聘",
+      "collector": "北京事业单位公开招聘",
+      "publishedAt": "2026-12-01",
+      "dateEstimated": false,
+      "category": "事业单位",
+      "location": "北京",
+      "audience": "不限",
+      "registrationStart": null,
+      "registrationEnd": "2026-12-10",
+      "deadlineConfidence": "high",
+      "deadlineEvidence": "报名截止时间：2026年12月10日",
+      "deadline": "2026-12-10",
+      "summary": "2026-12-01",
+      "official": true,
+      "collectedAt": "2026-12-01T19:54:14+08:00",
+      "applicationHints": {
+        "schemaVersion": 1,
+        "methods": [],
+        "materialTags": [
+          "成绩单"
+        ],
+        "evidence": {
+          "成绩单": "国外院校考生提供翻译过的专业课程目录及成绩单；"
+        }
+      }
+    },
+    {
+      "id": "ed4d5b03c61f42d0",
+      "title": "上海市工艺美术学校公开招聘公告",
+      "url": "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444913.html",
+      "source": "上海市事业单位招聘公告",
+      "collector": "上海市事业单位招聘公告",
+      "publishedAt": "2026-12-01",
+      "dateEstimated": false,
+      "category": "事业单位",
+      "location": "上海",
+      "audience": "不限",
+      "registrationStart": null,
+      "registrationEnd": null,
+      "deadlineConfidence": "unknown",
+      "deadlineEvidence": "",
+      "deadline": null,
+      "summary": "2026-12-01",
+      "official": true,
+      "collectedAt": "2026-12-01T19:54:14+08:00",
+      "profileHints": {
+        "schemaVersion": 3,
+        "roleTags": [],
+        "majorTags": [],
+        "qualificationTags": [
+          "应届"
+        ],
+        "englishRequirements": [],
+        "graduateYears": [],
+        "evidence": {
+          "应届": "附件1 上海市工艺美术学校招聘计划.xls"
+        }
+      },
+      "applicationHints": {
+        "schemaVersion": 1,
+        "methods": [],
+        "materialTags": [
+          "学历学位证明",
+          "资格证书"
+        ],
+        "evidence": {
+          "学历学位证明": "（1）提供简历中所涉及材料的佐证材料，包括且不限于身份证、居住证、学历学位证书（境外获学历学位须同时提交教育部认证材料）、职称证明、职业资格证书以及岗位要求相关的其他必要材料的扫描件。",
+          "资格证书": "（1）提供简历中所涉及材料的佐证材料，包括且不限于身份证、居住证、学历学位证书（境外获学历学位须同时提交教育部认证材料）、职称证明、职业资格证书以及岗位要求相关的其他必要材料的扫描件。"
+        }
+      }
+    },
+    {
+      "id": "cd3b14d6fdde199a",
+      "title": "上海工艺美术职业学院公开招聘公告",
+      "url": "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444911.html",
+      "source": "上海市事业单位招聘公告",
+      "collector": "上海市事业单位招聘公告",
+      "publishedAt": "2026-12-01",
+      "dateEstimated": false,
+      "category": "事业单位",
+      "location": "上海",
+      "audience": "不限",
+      "registrationStart": null,
+      "registrationEnd": null,
+      "deadlineConfidence": "unknown",
+      "deadlineEvidence": "",
+      "deadline": null,
+      "summary": "2026-12-01",
+      "official": true,
+      "collectedAt": "2026-12-01T19:54:14+08:00",
+      "applicationHints": {
+        "schemaVersion": 1,
+        "methods": [],
+        "materialTags": [
+          "学历学位证明",
+          "资格证书"
+        ],
+        "evidence": {
+          "学历学位证明": "（1）提供简历中所涉及材料的佐证材料，包括且不限于身份证、居住证、学历学位证书（境外获学历学位须同时提交教育部认证材料）、职称证明、职业资格证书以及岗位要求相关的其他必要材料的扫描件。",
+          "资格证书": "（1）提供简历中所涉及材料的佐证材料，包括且不限于身份证、居住证、学历学位证书（境外获学历学位须同时提交教育部认证材料）、职称证明、职业资格证书以及岗位要求相关的其他必要材料的扫描件。"
+        }
+      }
+    },
+    {
+      "id": "20ffaffbbf6baa4d",
+      "title": "上海对外经贸大学公开招聘国际商务外语学院院长公告",
+      "url": "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444915.html",
+      "source": "上海市事业单位招聘公告",
+      "collector": "上海市事业单位招聘公告",
+      "publishedAt": "2026-12-01",
+      "dateEstimated": false,
+      "category": "事业单位",
+      "location": "上海",
+      "audience": "不限",
+      "registrationStart": null,
+      "registrationEnd": null,
+      "deadlineConfidence": "unknown",
+      "deadlineEvidence": "",
+      "deadline": null,
+      "summary": "2026-12-01",
+      "official": true,
+      "collectedAt": "2026-12-01T19:54:14+08:00",
+      "profileHints": {
+        "schemaVersion": 3,
+        "roleTags": [
+          "中文教育"
+        ],
+        "majorTags": [],
+        "qualificationTags": [
+          "应届"
+        ],
+        "englishRequirements": [],
+        "graduateYears": [],
+        "evidence": {
+          "中文教育": "、理论经济学、统计学、马克思主义理论、区域国别学等8个一级学科硕士点，以及法律、工商管理、国际商务、会计、翻译、金融、应用统计、新闻与传播、公共管理、旅游管理、国际中文教育、税务、数字经济、知识产权、国际事务、审计等18个硕士专业学位类别。",
+          "应届": "请应聘者将个人简历等材料电子版发送至我校招聘邮箱：zhaopin@suibe.edu.cn，邮件主题请注明姓名及应聘岗位，如“张三+国际商务外语学院院长”，简历接收截至2027年1月10日。"
+        }
+      },
+      "applicationHints": {
+        "schemaVersion": 1,
+        "methods": [],
+        "materialTags": [
+          "个人简历"
+        ],
+        "evidence": {
+          "个人简历": "请应聘者将个人简历等材料电子版发送至我校招聘邮箱：zhaopin@suibe.edu.cn，邮件主题请注明姓名及应聘岗位，如“张三+国际商务外语学院院长”，简历接收截至2027年1月10日。"
+        }
+      }
+    },
+    {
+      "id": "3c4e8f0488dff740",
+      "title": "首都医科大学附属北京积水潭医院2026年公开招聘公告（第五批）",
+      "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202611/t20261130_4960101.html",
+      "source": "北京事业单位公开招聘",
+      "collector": "北京事业单位公开招聘",
+      "publishedAt": "2026-11-30",
+      "dateEstimated": false,
+      "category": "事业单位",
+      "location": "北京",
+      "audience": "不限",
+      "registrationStart": null,
+      "registrationEnd": null,
+      "deadlineConfidence": "unknown",
+      "deadlineEvidence": "",
+      "deadline": null,
+      "summary": "2026-11-30",
+      "official": true,
+      "collectedAt": "2026-12-01T19:54:14+08:00",
+      "applicationHints": {
+        "schemaVersion": 1,
+        "methods": [],
+        "materialTags": [
+          "个人简历",
+          "成绩单"
+        ],
+        "evidence": {
+          "个人简历": "2.在线注册、简历维护并选择一个岗位进行投递（除个人简历照片外，其他附件请使用pdf格式）。",
+          "成绩单": "国外院校考生提供翻译过的专业课程目录及成绩单；"
+        }
+      }
+    },
     {
       "id": "b3ded6304c34c6f0",
       "title": "中国融通集团2026年社会招聘",
@@ -20,7 +255,27 @@
       "deadline": null,
       "summary": "[11-30]",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
+    },
+    {
+      "id": "e70e4576c22691a7",
+      "title": "2026-11-30 湖南科技职业学院2026年公开招聘公告",
+      "url": "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261130_34114735.html",
+      "source": "湖南省事业单位招聘",
+      "collector": "湖南省事业单位招聘",
+      "publishedAt": "2026-11-30",
+      "dateEstimated": false,
+      "category": "事业单位",
+      "location": "湖南",
+      "audience": "不限",
+      "registrationStart": null,
+      "registrationEnd": null,
+      "deadlineConfidence": "unknown",
+      "deadlineEvidence": "",
+      "deadline": null,
+      "summary": "",
+      "official": true,
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "95f2a76c99db4e22",
@@ -40,7 +295,39 @@
       "deadline": null,
       "summary": "2026-11-27",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
+    },
+    {
+      "id": "0e9bb9d3005b6f1e",
+      "title": "上海市保健医疗中心工作人员招聘公告",
+      "url": "https://rsj.sh.gov.cn/tzpgg_17408/20261126/t0035_1444905.html",
+      "source": "上海市事业单位招聘公告",
+      "collector": "上海市事业单位招聘公告",
+      "publishedAt": "2026-11-27",
+      "dateEstimated": false,
+      "category": "事业单位",
+      "location": "上海",
+      "audience": "不限",
+      "registrationStart": "2026-12-12",
+      "registrationEnd": "2026-12-12",
+      "deadlineConfidence": "high",
+      "deadlineEvidence": "报名时间：即日起至2026年12月12日",
+      "deadline": "2026-12-12",
+      "summary": "2026-11-27",
+      "official": true,
+      "collectedAt": "2026-12-01T19:54:14+08:00",
+      "applicationHints": {
+        "schemaVersion": 1,
+        "methods": [],
+        "materialTags": [
+          "报名表",
+          "学历学位证明"
+        ],
+        "evidence": {
+          "报名表": "本次报名采取电子邮箱报名方式，请至单位官网（www.hdlyy.com）招聘专栏下载填报报名表，并将学历学位证书、及其他资格证书等扫描件（统一粘贴入报名表Word文档）发送至人事处邮箱，邮件标题格式为：“应聘岗位-姓名-所学专业-学历学位”",
+          "学历学位证明": "6、在2027年12月31日前，医师必须取得学历毕业证、学位证、执业医师证、住院医师规范化培训证，护士必须取得学历毕业证、学位证、执业护士证。"
+        }
+      }
     },
     {
       "id": "fe3680fbcce8f5cd",
@@ -60,7 +347,7 @@
       "deadline": null,
       "summary": "2026-11-26",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "4758871e9c5d8eaf",
@@ -80,7 +367,7 @@
       "deadline": null,
       "summary": "2026-11-26",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "3e09444bb45ca964",
@@ -100,7 +387,7 @@
       "deadline": null,
       "summary": "2026-11-25",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [
@@ -114,6 +401,58 @@
           "网上报名": "本次事业单位公开招聘采取网上报名方式，应聘人员请于 2026年11月30日9:00—12月4日16:00登录西城区政府网站卫生健康栏目（网址http://www.bjxch.gov.cn/xcfw/wsjk.html），进入“北京市西城区卫",
           "身份证": "3.本人身份证、户口簿（集体户口的需出示集体户口首页复印件和本人户口页）；",
           "学历学位证明": "4.学历学位证书，在职学历需提供学历在线认证证明；"
+        }
+      }
+    },
+    {
+      "id": "1fbc73a2470788e2",
+      "title": "2026-11-25 岳麓山工业创新中心2026年公开招聘公告",
+      "url": "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261130_34114731.html",
+      "source": "湖南省事业单位招聘",
+      "collector": "湖南省事业单位招聘",
+      "publishedAt": "2026-11-25",
+      "dateEstimated": false,
+      "category": "事业单位",
+      "location": "全国",
+      "audience": "不限",
+      "registrationStart": "2026-12-31",
+      "registrationEnd": "2026-12-31",
+      "deadlineConfidence": "high",
+      "deadlineEvidence": "（二）报名 1.报名时间 自公告发布之日至2026年12月31日",
+      "deadline": "2026-12-31",
+      "summary": "",
+      "official": true,
+      "collectedAt": "2026-12-01T19:54:14+08:00",
+      "profileHints": {
+        "schemaVersion": 3,
+        "roleTags": [],
+        "majorTags": [],
+        "qualificationTags": [
+          "应届"
+        ],
+        "englishRequirements": [],
+        "graduateYears": [
+          "2026"
+        ],
+        "evidence": {
+          "应届": "（4）招聘岗位对专业研究方向有要求的，毕业证专业与岗位要求专业一致的无需提供专业证明材料，暂未发放毕业证的应届毕业生及所学专业为上一级学科的应聘人员须提供就读学校出具的专业证明材料（导师签字且毕业学院盖章）；",
+          "2026届": "2.在读高校学生（指2027年及以后毕业的毕业生，2026届毕业生可根据条件报考）；"
+        }
+      },
+      "applicationHints": {
+        "schemaVersion": 1,
+        "methods": [],
+        "materialTags": [
+          "报名表",
+          "学历学位证明",
+          "学信网证明",
+          "就业推荐表"
+        ],
+        "evidence": {
+          "报名表": "（1）请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》（见附件2），须在承诺栏手写签名；",
+          "学历学位证明": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；",
+          "学信网证明": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；",
+          "就业推荐表": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；"
         }
       }
     },
@@ -135,7 +474,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "4f21d99f930be898",
@@ -155,7 +494,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "f172fb72b01e9160",
@@ -175,7 +514,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "759121aa45648c10",
@@ -195,7 +534,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "af1946d32fa08693",
@@ -215,7 +554,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "73335931eb55cfeb",
@@ -235,7 +574,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "c6d26ec4b04fdc48",
@@ -255,7 +594,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "b39bbb0d17b44cb8",
@@ -275,7 +614,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -325,7 +664,7 @@
       "deadline": "2026-12-08",
       "summary": "2026-11-20",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -374,7 +713,7 @@
       "deadline": null,
       "summary": "2026-11-20",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "bddb90a29e3c8b5c",
@@ -394,7 +733,7 @@
       "deadline": null,
       "summary": "[11-19]",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -426,7 +765,7 @@
       "deadline": null,
       "summary": "2026-11-19",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "e5fffa876199cf0b",
@@ -446,7 +785,7 @@
       "deadline": "2026-12-04",
       "summary": "2026-11-19",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -491,7 +830,7 @@
       "deadline": "2026-12-04",
       "summary": "[2026-11-19]",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -544,7 +883,7 @@
       "deadline": null,
       "summary": "2026-11-18",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "09ab790119a1c015",
@@ -564,7 +903,7 @@
       "deadline": null,
       "summary": "2026-11-18",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "6b714145199ed5e8",
@@ -584,7 +923,7 @@
       "deadline": "2027-12-31",
       "summary": "2026-11-17",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -630,7 +969,7 @@
       "deadline": null,
       "summary": "2026-11-16",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "8342191e5a4d10a1",
@@ -650,7 +989,7 @@
       "deadline": "2026-12-31",
       "summary": "2026-11-16",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -666,6 +1005,26 @@
           "中共党员": "3.中共党员，具有良好的道德品质、思想政治素质和政治理论水平，爱岗敬业，勤奋踏实。"
         }
       }
+    },
+    {
+      "id": "752e4664bb08959d",
+      "title": "2026-11-16 湖南省人民政府研究室2026年度公开遴选公务员公告",
+      "url": "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261116_34102641.html",
+      "source": "湖南省事业单位招聘",
+      "collector": "湖南省事业单位招聘",
+      "publishedAt": "2026-11-16",
+      "dateEstimated": false,
+      "category": "公务员",
+      "location": "湖南",
+      "audience": "不限",
+      "registrationStart": null,
+      "registrationEnd": null,
+      "deadlineConfidence": "unknown",
+      "deadlineEvidence": "",
+      "deadline": null,
+      "summary": "",
+      "official": true,
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "bf1bccc1443803cc",
@@ -685,7 +1044,7 @@
       "deadline": null,
       "summary": "[11-12]",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -721,7 +1080,7 @@
       "deadline": null,
       "summary": "2026-11-10",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -770,7 +1129,7 @@
       "deadline": null,
       "summary": "[11-10]",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "48d01f4dc3c8d4b7",
@@ -790,7 +1149,7 @@
       "deadline": null,
       "summary": "[11-09]",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -823,7 +1182,7 @@
       "deadline": null,
       "summary": "2026-11-09",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -871,67 +1230,7 @@
       "deadline": null,
       "summary": "[11-06]",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
-    },
-    {
-      "id": "c9a6ac8609c28a1f",
-      "title": "北京第二实验学校面向2027年应届毕业生和社会人员公开招聘公告",
-      "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202611/t20261105_4933871.html",
-      "source": "北京事业单位公开招聘",
-      "collector": "北京事业单位公开招聘",
-      "publishedAt": "2026-11-05",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "北京",
-      "audience": "应届",
-      "registrationStart": null,
-      "registrationEnd": null,
-      "deadlineConfidence": "unknown",
-      "deadlineEvidence": "",
-      "deadline": null,
-      "summary": "2026-11-05",
-      "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [],
-        "majorTags": [],
-        "qualificationTags": [
-          "硕士",
-          "应届",
-          "教师资格证"
-        ],
-        "englishRequirements": [],
-        "graduateYears": [],
-        "evidence": {
-          "硕士": "（三）报考人员须具有硕士研究生及以上学历，并取得相应学位。",
-          "应届": "北京第二实验学校面向2027年应届毕业生和社会人员公开招聘公告_",
-          "教师资格证": "已取得与招聘岗位相对应的教师资格证书或有效期内的《中小学教师资格考试合格证明》电子照片（岗位有要求的提供）；"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [
-          "网上报名"
-        ],
-        "materialTags": [
-          "报名表",
-          "身份证",
-          "学信网证明",
-          "个人简历",
-          "资格证书",
-          "成绩单"
-        ],
-        "evidence": {
-          "网上报名": "进入“北京第二实验学校2026年公开招聘报名系统”服务平台（以下简称“公招平台”），按系统提示，进行基本信息录入，选择相应报考单位、报考岗位进行报名。",
-          "报名表": "（三）考生应对本人在报名表中所填写的信息负责，凡提供虚假信息、报名信息不全、伪造材料者，一经核实，本人承担一切后果，同时取消参加本次应聘的资格。",
-          "身份证": "本人身份证（正反面）、户口簿（或户口卡）本人页及首页；",
-          "学信网证明": "2026年应届毕业生需同时提交学信网学历和学位验证。",
-          "个人简历": "个人简历；",
-          "资格证书": "已取得与招聘岗位相对应的教师资格证书或有效期内的《中小学教师资格考试合格证明》电子照片（岗位有要求的提供）；",
-          "成绩单": "留学生需提交毕业证书、成绩单及成绩单翻译件、教育部留学服务中心学历认定或学校开具的证明（含翻译件）等材料复印件；"
-        }
-      }
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "bd600f20ca54a0af",
@@ -951,7 +1250,7 @@
       "deadline": null,
       "summary": "[11-05]",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -963,63 +1262,6 @@
         "graduateYears": [],
         "evidence": {
           "应届": "中国煤炭地质总局2027年度应届高校毕业生招聘公告－国务院国有资产监督管理委员会"
-        }
-      }
-    },
-    {
-      "id": "7a96ce8a1c5ca414",
-      "title": "2026年福建省地质局系统事业单位公开招聘高层次人才方案",
-      "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202611/t20261105_7245409.htm",
-      "source": "福建省事业单位公开招聘",
-      "collector": "福建省事业单位公开招聘",
-      "publishedAt": "2026-11-05",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "福建",
-      "audience": "不限",
-      "registrationStart": "2026-11-09",
-      "registrationEnd": "2026-11-30",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "四、报名审核 1.报名时间：2026年11月9日至2026年11月30日",
-      "deadline": "2026-11-30",
-      "summary": "",
-      "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [
-          "新媒体"
-        ],
-        "majorTags": [],
-        "qualificationTags": [
-          "应届"
-        ],
-        "englishRequirements": [],
-        "graduateYears": [],
-        "evidence": {
-          "新媒体": "新媒体矩阵",
-          "应届": "5.现役军人、普通高等院校全日制在读的非应届毕业生；"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [
-          "网上报名"
-        ],
-        "materialTags": [
-          "报名表",
-          "身份证",
-          "学历学位证明",
-          "学信网证明",
-          "近期照片"
-        ],
-        "evidence": {
-          "网上报名": "事业单位公开招聘考试报名平台",
-          "报名表": "（1）《福建省地质局系统事业单位公开招聘高层次人才报名表》扫描件（需报考者本人签字并贴上近期正面免冠一寸彩色证件照）（附件2）。",
-          "身份证": "（2）身份证正反面扫描件。",
-          "学历学位证明": "取得境外学历学位证书报名者应提供教育部留学服务中心出具的学历学位认证书,其中，从港澳台、海外引进的博士研究生，原则上，本科阶段须为全日制本科，且博士研究生须毕业于国际知名四大世界大学排名之一最新排名前500的大学，或所学专业在国际知名四大世",
-          "学信网证明": "（3）报考岗位所要求的学历、学位、职称证书及其他条件相关证明的扫描件，学历、学位及学籍的网络查询验证报告（登录学信网https://www.chsi.com.cn/、中国学位与研究生教育信息网http://www.cdgdc.edu.cn/",
-          "近期照片": "（1）《福建省地质局系统事业单位公开招聘高层次人才报名表》扫描件（需报考者本人签字并贴上近期正面免冠一寸彩色证件照）（附件2）。"
         }
       }
     },
@@ -1041,7 +1283,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1094,7 +1336,7 @@
       "deadline": null,
       "summary": "[11-04]",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "1ed644056604304a",
@@ -1114,7 +1356,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-11-29T11:46:45+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1156,6 +1398,26 @@
       }
     },
     {
+      "id": "acf0dfc88482dd6b",
+      "title": "2026-11-03 湖南体育职业学院2026年公开招聘公告",
+      "url": "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261103_34093831.html",
+      "source": "湖南省事业单位招聘",
+      "collector": "湖南省事业单位招聘",
+      "publishedAt": "2026-11-03",
+      "dateEstimated": false,
+      "category": "事业单位",
+      "location": "湖南",
+      "audience": "不限",
+      "registrationStart": null,
+      "registrationEnd": null,
+      "deadlineConfidence": "unknown",
+      "deadlineEvidence": "",
+      "deadline": null,
+      "summary": "",
+      "official": true,
+      "collectedAt": "2026-12-01T19:54:14+08:00"
+    },
+    {
       "id": "16f9983bf449f05e",
       "title": "关于2026年吉林省省直事业单位公开招聘工作人员（含专项招聘高校毕业生）公告（12号）的补充公告",
       "url": "https://hrss.jl.gov.cn/gg/202611/t20261106_9740144.html",
@@ -1173,7 +1435,7 @@
       "deadline": null,
       "summary": "[2026-11-02]",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1203,7 +1465,7 @@
       "deadline": null,
       "summary": "[11-02]",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1239,7 +1501,7 @@
       "deadline": "2028-05-31",
       "summary": "能建绿色氢氨新能源（松原）有限公司（以下简称松原公司）是中能建氢能源有限公司（以下简称氢能公司）的控... 16 2026.10 10-16",
       "official": false,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1282,7 +1544,7 @@
       "deadline": null,
       "summary": "",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1348,7 +1610,7 @@
       "deadline": null,
       "summary": "[10-22] var purl=\"../../../n2588035/n2588325/n2588350/index_7325475\" var org= jQuery(\"#comp_7325475\").html(); function goPub(uu){ if(pageName==maxPageNum) { pageName=0;} if(pageNam",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00"
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "73856a3458f8cf3a",
@@ -1361,53 +1623,14 @@
       "category": "事业单位",
       "location": "湖南",
       "audience": "不限",
-      "registrationStart": "2026-12-31",
-      "registrationEnd": "2026-12-31",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "（二）报名 1.报名时间 自公告发布之日起至2026年12月31日",
-      "deadline": "2026-12-31",
+      "registrationStart": null,
+      "registrationEnd": null,
+      "deadlineConfidence": "unknown",
+      "deadlineEvidence": "",
+      "deadline": null,
       "summary": "",
       "official": true,
-      "collectedAt": "2026-11-29T11:46:45+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [],
-        "majorTags": [],
-        "qualificationTags": [
-          "应届"
-        ],
-        "englishRequirements": [],
-        "graduateYears": [
-          "2026"
-        ],
-        "evidence": {
-          "应届": "（4）招聘岗位对专业研究方向有要求的，毕业证专业与岗位要求专业一致的无需提供专业证明材料，暂未发放毕业证的应届毕业生及所学专业为上一级学科的应聘人员须提供就读学校出具的专业证明材料（导师签字且毕业学院盖章）；",
-          "2026届": "2.在读高校学生（指2027年及以后毕业的毕业生，2026届毕业生可根据条件报考）；"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [
-          "现场报名"
-        ],
-        "materialTags": [
-          "报名表",
-          "学历学位证明",
-          "学信网证明",
-          "个人简历",
-          "工作经历证明",
-          "就业推荐表"
-        ],
-        "evidence": {
-          "现场报名": "采取现场报名和邮箱报名相结合的方式。",
-          "报名表": "（1）请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》（见附件2），须在承诺栏手写签名；",
-          "学历学位证明": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及其他相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；",
-          "学信网证明": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及其他相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；",
-          "个人简历": "（7）应聘人员须提供个人自荐材料，含个人简历、科研成果代表论文、科研课题、各类代表性的奖励证书（不超过3份）等。",
-          "工作经历证明": "（5）招聘岗位明确要求有工作经历的，应聘人员须提供工作经历证明（加盖工作单位公章或人事部门公章）；",
-          "就业推荐表": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及其他相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；"
-        }
-      }
+      "collectedAt": "2026-12-01T19:54:14+08:00"
     },
     {
       "id": "c4f2f286c631cda9",
@@ -1427,7 +1650,7 @@
       "deadline": "2027-10-08",
       "summary": "能建绿氢新能源（松原）有限公司（以下简称松原绿氢公司）是中能建氢能源有限公司（以下简称氢能公司）的控... 27 2026.04 04-27",
       "official": false,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1436,70 +1659,6 @@
         ],
         "evidence": {
           "学历学位证明": "（松原）有限公司应聘人员统计表》（附件3），将应聘人员登记表（Word版本）、应聘人员统计表（Excel版本）、身份证、毕业证、学位证、学历验证报告、职称证书、职业资格证、工作履历证明材料等报名材料电子版整理为一个压缩文件，以“应聘岗位+姓"
-        }
-      }
-    },
-    {
-      "id": "2d818fbca82c1976",
-      "title": "2027年福建省福州第一中学校园公开招聘教师方案",
-      "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/202610/t20261016_7226730.htm",
-      "source": "福建省事业单位公开招聘",
-      "collector": "福建省事业单位公开招聘",
-      "publishedAt": "2026-10-16",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "福建",
-      "audience": "不限",
-      "registrationStart": null,
-      "registrationEnd": null,
-      "deadlineConfidence": "unknown",
-      "deadlineEvidence": "",
-      "deadline": null,
-      "summary": "",
-      "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [
-          "新媒体",
-          "中文教育"
-        ],
-        "majorTags": [
-          "中国语言文学"
-        ],
-        "qualificationTags": [
-          "硕士",
-          "应届",
-          "教师资格证"
-        ],
-        "englishRequirements": [],
-        "graduateYears": [],
-        "evidence": {
-          "新媒体": "新媒体矩阵",
-          "中文教育": "语文教师岗",
-          "中国语言文学": "汉语言文学（教育），汉语（言），中国语言文学（教育），汉语言文学，语言学及应用语言学，中国古代文学，中国现当代文学，学科教学（语文），语文教育",
-          "硕士": "5.具备研究生学历、硕士及以上学位。",
-          "应届": "）证书的复印件及对应的教育部学历证书电子注册备案表（需在有效期内，可扫码验证）、学位在线验证报告（学信网https://www.chsi.com.cn），暂未取得报考岗位要求的毕业证书或学位证书的应届毕业生应提供学籍在线验证报告（学信网）；",
-          "教师资格证": "2.身体健康，符合福建省教师资格认定体检标准。"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [
-          "网上报名"
-        ],
-        "materialTags": [
-          "学历学位证明",
-          "学信网证明",
-          "个人简历",
-          "资格证书"
-        ],
-        "evidence": {
-          "网上报名": "事业单位公开招聘考试报名平台",
-          "学历学位证明": "6.取得境外学历学位证书报考人员应提供教育部留学服务中心出具的学历学位认证书。",
-          "学信网证明": "（含前置学历到最高学历）证书的复印件及对应的教育部学历证书电子注册备案表（需在有效期内，可扫码验证）、学位在线验证报告（学信网https://www.chsi.com.cn），暂未取得报考岗位要求的毕业证书或学位证书的应届毕业生应提供学籍在",
-          "个人简历": "符合条件的报考人员微信扫描进入“2027年福建省福州第一中学校园公开招聘教师”小程序（附件1）预报名，选择一个岗位，按要求完成信息填写，并上传《福建省福州第一中学招聘报名登记表》（附件2）及个人简历。",
-          "资格证书": "7.学历证、学位证、认证书、教师资格证书等各项资格认定落款截止时间为2027年7月31日。"
         }
       }
     },
@@ -1521,7 +1680,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1566,60 +1725,6 @@
       }
     },
     {
-      "id": "94e0297cd999e2e1",
-      "title": "2026-10-12 湖南省农业科学院、岳麓山实验室2026年第二批公开招聘公告",
-      "url": "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202610/t20261020_34085033.html",
-      "source": "湖南省事业单位招聘",
-      "collector": "湖南省事业单位招聘",
-      "publishedAt": "2026-10-12",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "湖南",
-      "audience": "不限",
-      "registrationStart": "2026-12-31",
-      "registrationEnd": "2026-12-31",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "(二)报名 1.报名时间 自公告发布之日至2026年12月31日",
-      "deadline": "2026-12-31",
-      "summary": "",
-      "official": true,
-      "collectedAt": "2026-11-29T11:46:45+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [],
-        "majorTags": [],
-        "qualificationTags": [
-          "应届"
-        ],
-        "englishRequirements": [],
-        "graduateYears": [
-          "2026"
-        ],
-        "evidence": {
-          "应届": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及相关材料原件,应届毕业生还须提供毕业生就业推荐表(需盖学校公章);",
-          "2026届": "2.在读高校学生(指2027年及以后毕业的毕业生,2026届毕业生可根据条件报考);"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [],
-        "materialTags": [
-          "报名表",
-          "学历学位证明",
-          "学信网证明",
-          "工作经历证明",
-          "就业推荐表"
-        ],
-        "evidence": {
-          "报名表": "(1)请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》(见附件2),须在承诺栏手写签名;",
-          "学历学位证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及相关材料原件,应届毕业生还须提供毕业生就业推荐表(需盖学校公章);",
-          "学信网证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及相关材料原件,应届毕业生还须提供毕业生就业推荐表(需盖学校公章);",
-          "工作经历证明": "(4)招聘岗位明确要求有工作经历的,应聘人员须提供工作经历证明(加盖工作单位公章或人事部门公章);",
-          "就业推荐表": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及相关材料原件,应届毕业生还须提供毕业生就业推荐表(需盖学校公章);"
-        }
-      }
-    },
-    {
       "id": "2cca65a27468a2b7",
       "title": "2026年福建医科大学附属协和医院公开招聘博士学位人员方案",
       "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202610/t20261010_7222850.htm",
@@ -1637,7 +1742,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1689,7 +1794,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-11-29T11:46:45+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1738,7 +1843,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-11-30T12:17:33+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1779,65 +1884,6 @@
       }
     },
     {
-      "id": "a69b26f84be1fb7f",
-      "title": "2026-09-18 湖南第一师范学院2026年第二批公开招聘公告",
-      "url": "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202609/t20260918_34067702.html",
-      "source": "湖南省事业单位招聘",
-      "collector": "湖南省事业单位招聘",
-      "publishedAt": "2026-09-18",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "湖南",
-      "audience": "不限",
-      "registrationStart": "2026-12-31",
-      "registrationEnd": "2026-12-31",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "(二)报名 1.报名时间 自公告发布之日至2026年12月31日",
-      "deadline": "2026-12-31",
-      "summary": "",
-      "official": true,
-      "collectedAt": "2026-11-29T11:46:45+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [],
-        "majorTags": [],
-        "qualificationTags": [
-          "硕士",
-          "应届",
-          "中共党员"
-        ],
-        "englishRequirements": [],
-        "graduateYears": [
-          "2026"
-        ],
-        "evidence": {
-          "硕士": "学校前身为1161年创办的长沙城南书院,1903年始立为湖南师范馆,举办现代师范教育,2008年升格为本科,2019年列为湖南省本科第一批招生高校,2024年获批硕士学位授予单位。",
-          "应届": "(5)招聘岗位对专业研究方向有要求的,毕业证专业与岗位要求专业不一致或暂未有毕业证的应届毕业生或所学专业为上一级学科,须提供就读学校出具的专业证明材料(导师签字且毕业学院盖章);",
-          "中共党员": "(4)招聘岗位政治面貌要求是中共党员(含预备党员)的,应聘人员须提供所在基层党组织开具的党员身份证明(加盖党组织公章,自报名之日起前6个月内开具的党员身份证明有效);",
-          "2026届": "2.在读高校学生(指2027年及以后毕业的毕业生,2026届毕业生可根据条件报考);"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [
-          "网上报名"
-        ],
-        "materialTags": [
-          "报名表",
-          "学历学位证明",
-          "学信网证明",
-          "近期照片"
-        ],
-        "evidence": {
-          "网上报名": "(1)采取网上报名的方式,每人限报一个岗位,多报则取消应聘资格。",
-          "报名表": "(1)请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》(见附件2),须在承诺栏手写签名;",
-          "学历学位证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及其他相关证明材料原件;",
-          "学信网证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及其他相关证明材料原件;",
-          "近期照片": "范学院人才招聘网→点击右上角“登录”,登录报名系统→在菜单栏点击“我的应聘”→创建简历,并填写简历信息,上传近期清晰免冠证件照片及相关报名材料→在菜单栏点击“招聘岗位”,选择对应的岗位名称,仔细核对报名信息并确认后提交审核→等待审核,并关注"
-        }
-      }
-    },
-    {
       "id": "e8ad0797bf6311bf",
       "title": "2026-09-17 岳麓山实验室、湖南省农业科学院2026年公开招聘公告",
       "url": "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202609/t20260918_34067699.html",
@@ -1855,7 +1901,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-11-29T11:46:45+08:00",
+      "collectedAt": "2026-12-01T19:54:14+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1950,7 +1996,7 @@
     {
       "name": "北京事业单位公开招聘",
       "status": "ok",
-      "count": 4
+      "count": 6
     },
     {
       "name": "湖北事业单位招聘公告",
@@ -1964,9 +2010,8 @@
     },
     {
       "name": "湖南省事业单位招聘",
-      "status": "error",
-      "count": 0,
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "status": "ok",
+      "count": 8
     },
     {
       "name": "吉林省人社厅招聘公告",
@@ -1976,7 +2021,7 @@
     {
       "name": "福建省事业单位公开招聘",
       "status": "ok",
-      "count": 7
+      "count": 5
     },
     {
       "name": "广东省事业单位招聘公告",
@@ -1986,7 +2031,7 @@
     {
       "name": "上海市事业单位招聘公告",
       "status": "ok",
-      "count": 4
+      "count": 8
     }
   ]
 }
