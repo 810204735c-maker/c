@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T19:57:20+08:00",
-  "lastSuccessfulAt": "2026-12-01T19:57:20+08:00",
+  "generatedAt": "2026-12-03T02:16:26+08:00",
+  "lastSuccessfulAt": "2026-12-03T02:16:26+08:00",
   "currentTotal": 4,
   "activeTotal": 3,
   "expiredRetainedTotal": 1,
@@ -9,10 +9,10 @@
   "officialSourceRatio": 1.0,
   "registeredCompanyCount": 51,
   "pendingReviewCount": 0,
-  "sourceSuccessRate": 0.8571428571428571,
+  "sourceSuccessRate": 0.7142857142857143,
   "enabledSourceCount": 7,
   "disabledSourceCount": 2,
-  "failedSourceCount": 1,
+  "failedSourceCount": 2,
   "previousTotal": 4,
   "totalChangeRate": 0.0,
   "sources": [
@@ -20,7 +20,7 @@
       "name": "德勤中国 Graduate Program",
       "status": "ok",
       "count": 1,
-      "lastSuccessAt": "2026-12-01T19:57:20+08:00",
+      "lastSuccessAt": "2026-12-03T02:16:26+08:00",
       "lastFailureAt": null,
       "consecutiveFailures": 0
     },
@@ -29,15 +29,15 @@
       "status": "error",
       "count": 0,
       "lastSuccessAt": "2026-11-28T12:46:59+08:00",
-      "lastFailureAt": "2026-12-01T19:57:20+08:00",
-      "consecutiveFailures": 3,
+      "lastFailureAt": "2026-12-03T02:16:26+08:00",
+      "consecutiveFailures": 4,
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "德意志银行亚太毕业生项目",
       "status": "ok",
       "count": 1,
-      "lastSuccessAt": "2026-12-01T19:57:20+08:00",
+      "lastSuccessAt": "2026-12-03T02:16:26+08:00",
       "lastFailureAt": null,
       "consecutiveFailures": 0
     },
@@ -45,23 +45,24 @@
       "name": "罗氏制药中国 StartUp 人才发展项目",
       "status": "empty",
       "count": 0,
-      "lastSuccessAt": "2026-12-01T19:57:20+08:00",
+      "lastSuccessAt": "2026-12-03T02:16:26+08:00",
       "lastFailureAt": null,
       "consecutiveFailures": 0
     },
     {
       "name": "Shell Graduate Programme 2027 - China",
-      "status": "ok",
-      "count": 1,
+      "status": "error",
+      "count": 0,
       "lastSuccessAt": "2026-12-01T19:57:20+08:00",
-      "lastFailureAt": null,
-      "consecutiveFailures": 0
+      "lastFailureAt": "2026-12-03T02:16:26+08:00",
+      "consecutiveFailures": 1,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "外企官网公开搜索",
       "status": "empty",
       "count": 0,
-      "lastSuccessAt": "2026-12-01T19:57:20+08:00",
+      "lastSuccessAt": "2026-12-03T02:16:26+08:00",
       "lastFailureAt": null,
       "consecutiveFailures": 0
     },
@@ -78,7 +79,7 @@
       "name": "应届生求职网公开信息",
       "status": "empty",
       "count": 0,
-      "lastSuccessAt": "2026-12-01T19:57:20+08:00",
+      "lastSuccessAt": "2026-12-03T02:16:26+08:00",
       "lastFailureAt": null,
       "consecutiveFailures": 0
     },
@@ -97,7 +98,7 @@
       "code": "foreign_source_failure_streak",
       "severity": "warning",
       "source": "普华永道中国学生招聘",
-      "message": "外企来源连续失败 3 次"
+      "message": "外企来源连续失败 4 次"
     }
   ]
 }
