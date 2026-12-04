@@ -14911,7 +14911,7 @@
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261112/t0035_1444688.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-27T13:05:05+08:00",
+      "fetchedAt": "2026-12-04T19:33:40+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": "2026-11-22",
@@ -15302,7 +15302,7 @@
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261118/t0035_1444802.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-27T13:05:05+08:00",
+      "fetchedAt": "2026-12-04T19:33:40+08:00",
       "fields": {
         "registrationStart": "2026-12-04",
         "registrationEnd": "2026-12-04",
@@ -16182,7 +16182,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261126_601218.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-27T13:05:05+08:00",
+      "fetchedAt": "2026-12-04T19:33:40+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -16208,7 +16208,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261125_601008.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-27T13:05:05+08:00",
+      "fetchedAt": "2026-12-04T19:33:40+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -16234,7 +16234,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261125_601056.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-27T13:05:05+08:00",
+      "fetchedAt": "2026-12-04T19:33:40+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -16815,6 +16815,275 @@
           "methods": [],
           "materialTags": [],
           "evidence": {}
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261204_4966614.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-04T19:33:40+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "首都医科大学附属北京世纪坛医院面向2027年应届毕业生公开招聘公告_"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "成绩单"
+          ],
+          "evidence": {
+            "成绩单": "国外院校考生提供翻译过的专业课程目录及成绩单；"
+          }
+        }
+      }
+    },
+    "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444964.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-04T19:33:40+08:00",
+      "fields": {
+        "registrationStart": "2026-12-21",
+        "registrationEnd": "2026-12-21",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "报名时间：即日起至2026年12月21日",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [
+            "高校行政"
+          ],
+          "majorTags": [],
+          "qualificationTags": [],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "高校行政": "辅导员岗位和其他岗位的考核内容包括笔试、面试等，笔试成绩占考试总成绩比例为40%，进入面试的最低合格分数线为参加本次笔试考生的平均成绩，按笔试成绩由高到低排列，以招聘岗位总数1:5的比例确定面试人选。"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [
+            "网上报名"
+          ],
+          "materialTags": [],
+          "evidence": {
+            "网上报名": "本次报名采取网上报名方式，申请人登录上海音乐学院人才招聘网（https://zp.shcmusic.edu.cn），注册或登录账号后，根据网站要求进行报名。"
+          }
+        }
+      }
+    },
+    "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444962.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-04T19:33:40+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": "2026-12-31",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "报名时间截至2026年12月31日（周四）",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [
+            "高校行政"
+          ],
+          "majorTags": [],
+          "qualificationTags": [
+            "硕士",
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "高校行政": "上海电力大学辅导员招聘公告_招聘公告_上海市人力资源和社会保障局",
+            "硕士": "2.研究生毕业，具有硕士及以上学位，具体专业不限。",
+            "应届": "从外省市引进的高级专业技术人员、符合条件的留学回国人员、应届毕业生可不受居住证满一年的限制。"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "学历学位证明",
+            "个人简历"
+          ],
+          "evidence": {
+            "学历学位证明": "表》和《上海电力大学辅导员应聘信息统计表》，将信息登记表（本人签名，PDF格式）、信息统计表和相关材料（个人简历、学生干部任职证明、所获荣誉称号、学历学位证书、居住证（如有）等证明材料）发至联系信箱dlfdyzhaopin@126.com。",
+            "个人简历": "导员应聘信息登记表》和《上海电力大学辅导员应聘信息统计表》，将信息登记表（本人签名，PDF格式）、信息统计表和相关材料（个人简历、学生干部任职证明、所获荣誉称号、学历学位证书、居住证（如有）等证明材料）发至联系信箱dlfdyzhaopin@"
+          }
+        }
+      }
+    },
+    "https://rsj.sh.gov.cn/tzpgg_17408/20261202/t0035_1445032.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-04T19:33:40+08:00",
+      "fields": {
+        "registrationStart": "2026-12-14",
+        "registrationEnd": "2026-12-14",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "报名时间从即日起至2026年12月14日止",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届",
+            "教师资格证"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "3.非应届毕业生的外省市社会人员，须持有上海市居住证（在有效期内）一年以上，计算截止时间为2026年12月31日。",
+            "教师资格证": "报名表》）（下载附件2），连同个人简历、近期免冠正面证件电子照片、身份证（正反面）、居住证（正反面）、学历（学位）证书、教师资格证书、专业技术职称证明、学历验证报告、其他相关资格证书等材料，发送至电子邮箱：hdzxzzrsb@shqzx.c"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "报名表",
+            "个人简历",
+            "资格证书",
+            "近期照片"
+          ],
+          "evidence": {
+            "报名表": "和社会保障局网站或市青少年活动中心微信公众号招聘公告内下载并填写《上海市青少年活动中心（上海市青年发展服务中心）应聘人员报名表》（以下简称《报名表》）（下载附件2），连同个人简历、近期免冠正面证件电子照片、身份证（正反面）、居住证（正反面）",
+            "个人简历": "告内下载并填写《上海市青少年活动中心（上海市青年发展服务中心）应聘人员报名表》（以下简称《报名表》）（下载附件2），连同个人简历、近期免冠正面证件电子照片、身份证（正反面）、居住证（正反面）、学历（学位）证书、教师资格证书、专业技术职称证明",
+            "资格证书": "报名表》）（下载附件2），连同个人简历、近期免冠正面证件电子照片、身份证（正反面）、居住证（正反面）、学历（学位）证书、教师资格证书、专业技术职称证明、学历验证报告、其他相关资格证书等材料，发送至电子邮箱：hdzxzzrsb@shqzx.c",
+            "近期照片": "填写《上海市青少年活动中心（上海市青年发展服务中心）应聘人员报名表》（以下简称《报名表》）（下载附件2），连同个人简历、近期免冠正面证件电子照片、身份证（正反面）、居住证（正反面）、学历（学位）证书、教师资格证书、专业技术职称证明、学历验证"
+          }
+        }
+      }
+    },
+    "https://rsj.sh.gov.cn/tzpgg_17408/20261201/t0035_1445008.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-04T19:33:40+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": "2026-12-14",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "报名截止时间：2026年12月14日",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "硕士"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "硕士": "4.科研岗位：具有硕士研究生以上学历或学位，临床医学、生命科学、免疫学等相关专业，有强烈的事业心和奉献精神，具备团队合作能力，有三甲医院类似工作经历者优先考虑。"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "个人简历",
+            "资格证书"
+          ],
+          "evidence": {
+            "个人简历": "应聘者请将个人简历、学历学位、职称资格、科研论文等材料发送人力资源部邮箱：szyrsc2019@163.com。",
+            "资格证书": "3. 医技岗位：具有医疗技术相关专业研究生学历或学位，持有相应专业技术资格证书，独立工作能力强，有良好的沟通能力、团队协作精神，有三甲医院工作经历者优先考虑。"
+          }
+        }
+      }
+    },
+    "https://rsj.sh.gov.cn/tzpgg_17408/20261204/t0035_1445051.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-04T19:33:40+08:00",
+      "fields": {
+        "registrationStart": "2026-12-17",
+        "registrationEnd": "2026-12-17",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "三、招聘办法 （一）报名时间 自公告发布之日起至2026年12月17日17∶00止",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {}
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [
+            "网上报名"
+          ],
+          "materialTags": [
+            "学信网证明",
+            "作品材料"
+          ],
+          "evidence": {
+            "网上报名": "本次报名采取网上报名方式进行，请关注“东方文化人才”微信公众号，点击“人才考试”菜单栏，选择“公开招聘考试”进入报名系统。",
+            "学信网证明": "（1）国内院校毕业人员：《教育部学历证书电子注册备案表》（详见“学信网”），并同时提供所有学历证明、学位证明。",
+            "作品材料": "应聘人员如有博士后科研项目经历，请撰写一份相关项目的简介或说明（包括项目课题方向、项目周期、成果应用等内容，以PDF格式上传），并提交“博士后研究人员进站备案证明” 或“博士后证书”（请上传至报名系统中“电子文件”的“作品集”项）。"
+          }
+        }
+      }
+    },
+    "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4989075.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-04T19:33:40+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届",
+            "教师资格证"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [
+            "2027"
+          ],
+          "evidence": {
+            "应届": "2027年应届毕业生。",
+            "教师资格证": "（2）教师资格证书、普通话等级证书、英语专业八级证书、专业技术资格证书、获奖证书和业绩成果等。",
+            "2027届": "2027届境外毕业留学生，报名时未取得学历和学位证书的，提供学习成绩单和在读证明。"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "学历学位证明",
+            "资格证书",
+            "近期照片",
+            "成绩单",
+            "就业推荐表"
+          ],
+          "evidence": {
+            "学历学位证明": "3.毕业证、学位证书（PDF格式，毕业证、学位证书各1个文件，国（境）外留学回国人员还需提供教育部留学服务中心国（境）外学历、学位认证书）；",
+            "资格证书": "（2）教师资格证书、普通话等级证书、英语专业八级证书、专业技术资格证书、获奖证书和业绩成果等。",
+            "近期照片": "1.本人彩色证件照（JPEG或JPG格式）；",
+            "成绩单": "国内普通高校2027年应届毕业生报名时未取得最高学历和学位证书的，须提交相应的就业推荐表（表中内容要信息完备）和学习成绩单；",
+            "就业推荐表": "国内普通高校2027年应届毕业生报名时未取得最高学历和学位证书的，须提交相应的就业推荐表（表中内容要信息完备）和学习成绩单；"
+          }
         }
       }
     }
