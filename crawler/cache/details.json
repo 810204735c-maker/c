@@ -573,7 +573,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c35428690/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": "2026-05-29",
@@ -639,7 +639,7 @@
     },
     "https://www.stats.gov.cn/fw/gwyzl/sydwzl/202604/t20260416_1963335.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": "2026-04-22",
@@ -669,7 +669,7 @@
     },
     "https://www.stats.gov.cn/fw/gwyzl/sydwzl/202604/t20260403_1962991.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": "2026-04-20",
         "registrationEnd": "2026-04-20",
@@ -740,7 +740,7 @@
     },
     "http://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/202607/t20260723_5981936.shtml": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": "2026-07-24",
         "registrationEnd": "2026-07-31",
@@ -803,7 +803,7 @@
     },
     "https://www.stats.gov.cn/fw/gwyzl/sydwzl/202602/t20260210_1962581.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": "2026-02-24",
         "registrationEnd": "2026-02-24",
@@ -1050,7 +1050,7 @@
     },
     "http://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/202607/t20260727_5984486.shtml": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": "2026-07-29",
         "registrationEnd": "2026-08-07",
@@ -1221,7 +1221,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c35714069/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": "2026-08-24",
@@ -1747,7 +1747,7 @@
     },
     "http://rst.hubei.gov.cn/bmdt/ztzl/ywzl/hbsszsydwgkzp/zpgg/202608/t20260803_5987944.shtml": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": "2026-08-04",
         "registrationEnd": "2026-08-13",
@@ -1784,7 +1784,7 @@
     },
     "http://www.ceehe.ceec.net.cn/art/2026/4/27/art_60241_1926.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": "2026-05-20",
@@ -1823,7 +1823,7 @@
     },
     "https://www.tsinghua.edu.cn/rsc/info/1044/2013.htm": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": "2026-04-29",
         "registrationEnd": "2026-04-29",
@@ -1898,7 +1898,7 @@
     },
     "https://www.tsinghua.edu.cn/rsc/info/1044/2012.htm": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": "2026-05-07",
         "registrationEnd": "2026-05-07",
@@ -1963,7 +1963,7 @@
     },
     "https://www.tsinghua.edu.cn/rsc/info/1044/1983.htm": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": "2025-12-29",
         "registrationEnd": "2025-12-29",
@@ -2013,7 +2013,7 @@
     },
     "https://www.tsinghua.edu.cn/rsc/info/1044/1953.htm": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": "2025-05-06",
         "registrationEnd": "2025-05-06",
@@ -2053,7 +2053,7 @@
     },
     "http://www.ceehe.ceec.net.cn/art/2026/3/13/art_60241_1883.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": "2026-04-12",
@@ -5068,7 +5068,7 @@
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4848983.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": "2026-02-02",
         "registrationEnd": "2026-02-04",
@@ -5904,7 +5904,7 @@
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4946438.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": "2026-08-31",
         "registrationEnd": "2026-09-04",
@@ -11089,7 +11089,7 @@
     },
     "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202609/t20260930_7220872.htm": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": "2026-10-08",
         "registrationEnd": "2026-10-15",
@@ -12107,7 +12107,7 @@
     },
     "http://www.ceehe.ceec.net.cn/art/2026/10/16/art_60241_2066.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": "2027-10-08",
@@ -12192,7 +12192,7 @@
     },
     "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202610/t20261016_7237044.htm": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -14271,7 +14271,7 @@
     },
     "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202611/t20261105_7245409.htm": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": "2026-11-09",
         "registrationEnd": "2026-11-30",
@@ -14319,7 +14319,7 @@
     },
     "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202611/t20261105_7245418.htm": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -15338,7 +15338,7 @@
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4982450.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-28T12:45:32+08:00",
+      "fetchedAt": "2026-12-06T11:59:53+08:00",
       "fields": {
         "registrationStart": "2026-11-25",
         "registrationEnd": "2026-12-08",
