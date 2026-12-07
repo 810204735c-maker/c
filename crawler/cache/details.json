@@ -609,7 +609,7 @@
     },
     "https://www.stats.gov.cn/fw/gwyzl/sydwzl/202604/t20260424_1963395.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -777,7 +777,7 @@
     },
     "https://www.stats.gov.cn/fw/gwyzl/sydwzl/202603/t20260316_1962788.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -1937,7 +1937,7 @@
     },
     "https://zwgk.mct.gov.cn/zfxxgkml/rsxx/gwyzkly/202507/t20250704_960996.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -3272,7 +3272,7 @@
     },
     "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zc/202603/t20260321_7114300.htm": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -5042,7 +5042,7 @@
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4878994.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -6766,7 +6766,7 @@
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4949166.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -7861,53 +7861,9 @@
       }
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4953420.html": {
-      "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
-      "fields": {
-        "registrationStart": "2026-09-14",
-        "registrationEnd": "2026-09-18",
-        "deadlineConfidence": "high",
-        "deadlineEvidence": "（三）打印准考证 报名成功的应聘人员请于2026年10月8日9:00起登录报名系统“全国事业单位招聘网”（网址https://www.qgsydw.com）",
-        "registrationWindowSchemaVersion": 3,
-        "profileHints": {
-          "schemaVersion": 3,
-          "roleTags": [],
-          "majorTags": [],
-          "qualificationTags": [
-            "应届",
-            "中共党员"
-          ],
-          "englishRequirements": [],
-          "graduateYears": [],
-          "evidence": {
-            "应届": "2026年应届毕业生和社会上具有国家承认学历的人员。",
-            "中共党员": "（3）政治面貌要求为中共党员的，由现党组织关系所在的党委或党总支（党支部）出具党员身份证明，开具时间离报名首日不超过1个月。"
-          }
-        },
-        "applicationHints": {
-          "schemaVersion": 1,
-          "methods": [
-            "网上报名"
-          ],
-          "materialTags": [
-            "报名表",
-            "学历学位证明",
-            "资格证书",
-            "工作经历证明",
-            "近期照片",
-            "成绩单"
-          ],
-          "evidence": {
-            "网上报名": "应聘人员请于2026年9月14日0:00至2026年9月18日23:59登录报名系统“全国事业单位招聘网”（网址https://www.qgsydw.com）报名。",
-            "报名表": "1.《广东省事业单位公开招聘人员报名表》；",
-            "学历学位证明": "4.毕业证、学位证书（PDF格式，毕业证、学位证书各1个文件，国（境）外留学回国人员还需提供教育部留学服务中心国（境）外学历、学位认证书）；",
-            "资格证书": "（1）报考岗位要求的专业技术资格证书（从初级起各个层级的）、执业证书（PDF格式）；",
-            "工作经历证明": "（2）报考岗位要求的工作经历佐证材料（劳动合同或单位开具的工作证明等，及相对应的社会保险缴费证明）；",
-            "近期照片": "2.本人彩色证件照（JPEG或JPG格式）；",
-            "成绩单": "列入专业目录（没有专业代码）的，可选择招聘专业中相近专业报考，所学专业必修课程须与报考岗位要求的专业主要课程基本一致，并在资格审核时提供毕业证书、所学专业课程成绩单（须教务处盖章）、院校出具的课程对比情况说明及毕业院校设置专业的依据等材料。"
-          }
-        }
-      }
+      "status": "error",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20260908/t0035_1443551.html": {
       "status": "ok",
@@ -12942,7 +12898,7 @@
     },
     "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/202610/t20261023_7239842.htm": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -13752,7 +13708,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36126081/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -13817,7 +13773,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36130336/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -14046,7 +14002,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36125967/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -14393,7 +14349,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36148630/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -14584,7 +14540,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36165273/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -14730,7 +14686,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36176853/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -14985,7 +14941,7 @@
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261113/t0035_1444699.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -15069,7 +15025,7 @@
     },
     "https://hudong.moe.gov.cn/jyb_xwfb/moe_2082/siju/rss/jggwyzl/202610/t20261014_1455803.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15136,7 +15092,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261117_599699.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15218,7 +15174,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36212308/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15250,7 +15206,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261118_599809.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15276,7 +15232,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261119_599950.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -16260,7 +16216,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36256596/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-11-30T12:17:33+08:00",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -17084,6 +17040,129 @@
             "成绩单": "国内普通高校2027年应届毕业生报名时未取得最高学历和学位证书的，须提交相应的就业推荐表（表中内容要信息完备）和学习成绩单；",
             "就业推荐表": "国内普通高校2027年应届毕业生报名时未取得最高学历和学位证书的，须提交相应的就业推荐表（表中内容要信息完备）和学习成绩单；"
           }
+        }
+      }
+    },
+    "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4990272.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fields": {
+        "registrationStart": "2026-12-10",
+        "registrationEnd": "2026-12-16",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "应聘人员请于2026年12月10日9:00至2026年12月16日17:00登录报名系统（https://www.sydwzk.cn/gdspypzyxyzpbs2026）报名",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "2026年应届毕业生和社会上具有国家承认学历的人员。"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [
+            "网上报名"
+          ],
+          "materialTags": [
+            "报名表",
+            "学历学位证明",
+            "近期照片",
+            "成绩单",
+            "就业推荐表"
+          ],
+          "evidence": {
+            "网上报名": "应聘人员请于2026年12月10日9:00至2026年12月16日17:00登录报名系统（https://www.sydwzk.cn/gdspypzyxyzpbs2026）报名。",
+            "报名表": "1.《广东省事业单位公开招聘人员报名表》；",
+            "学历学位证明": "4.毕业证、学位证书（PDF格式，毕业证、学位证书各1个文件，国（境）外留学回国人员还需提供教育部留学服务中心国（境）外学历、学位认证书）；",
+            "近期照片": "2.本人彩色证件照（JPEG或JPG格式）；",
+            "成绩单": "列入专业目录（没有专业代码）的，可选择招聘专业中相近专业报考，所学专业必修课程须与报考岗位要求的专业主要课程基本一致，并在资格审核时提供毕业证书、所学专业课程成绩单（须教务处盖章）、院校出具的课程对比情况说明及毕业院校设置专业的依据等材料。",
+            "就业推荐表": "①未拿到学历、学位证书的应届博士毕业生须提交《毕业生就业推荐表》复印件；"
+          }
+        }
+      }
+    },
+    "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261204_602243.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {}
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [],
+          "evidence": {}
+        }
+      }
+    },
+    "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261204_602217.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {}
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [],
+          "evidence": {}
+        }
+      }
+    },
+    "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36294960/content.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {}
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [],
+          "evidence": {}
         }
       }
     }
