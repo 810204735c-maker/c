@@ -9488,7 +9488,7 @@
     },
     "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/202609/t20260917_7214858.htm": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": "2026-09-18",
         "registrationEnd": "2026-09-28",
@@ -11617,7 +11617,7 @@
     },
     "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202610/t20261010_7222850.htm": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -12137,7 +12137,7 @@
     },
     "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/202610/t20261016_7226730.htm": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15099,7 +15099,7 @@
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261116/t0035_1444751.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": "2027-12-31",
         "registrationEnd": "2027-12-31",
@@ -15419,7 +15419,7 @@
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261103_34093826.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -15469,7 +15469,7 @@
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261103_34093834.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": "2026-11-02",
         "registrationEnd": "2026-11-10",
@@ -15650,7 +15650,7 @@
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202609/t20260930_34075233.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -15740,7 +15740,7 @@
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202609/t20260918_34067699.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -15783,7 +15783,7 @@
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202609/t20260902_34055310.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15848,7 +15848,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600179.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15874,7 +15874,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600180.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15900,7 +15900,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600182.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15926,7 +15926,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600173.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15952,7 +15952,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600158.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15978,7 +15978,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600169.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -16004,7 +16004,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600170.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -16030,7 +16030,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36238371/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": "2026-11-14",
         "registrationEnd": "2026-11-29",
@@ -16357,7 +16357,7 @@
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444913.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -16393,7 +16393,7 @@
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444911.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -16425,7 +16425,7 @@
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444915.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -16542,7 +16542,7 @@
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261126/t0035_1444905.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": "2026-12-12",
         "registrationEnd": "2026-12-12",
@@ -16574,7 +16574,7 @@
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261130_34114731.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T19:54:14+08:00",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -17368,6 +17368,125 @@
           ],
           "evidence": {
             "成绩单": "国外院校毕业生提供翻译过的专业课程目录及成绩单；"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261209_4978389.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": "2026-12-18",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "报名截止到2026年12月18日",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [
+            "英语六级"
+          ],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "首都医科大学附属北京朝阳医院面向2027年应届毕业生（含社会人员）公开招聘公告_",
+            "英语六级": "（六）应届研究生须具有国家英语六级证书（大于等于425分）或托福、GRE等同等水平测试成绩，留学回国人员提供相应的外语成绩证明。"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "成绩单",
+            "语言成绩"
+          ],
+          "evidence": {
+            "成绩单": "国外院校考生提供翻译过的专业课程目录及成绩单；",
+            "语言成绩": "（六）应届研究生须具有国家英语六级证书（大于等于425分）或托福、GRE等同等水平测试成绩，留学回国人员提供相应的外语成绩证明。"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261209_4978465.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "首都医科大学附属北京安定医院面向2027年应届毕业生（含社会人员）公开招聘公告_"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "学历学位证明",
+            "个人简历",
+            "成绩单",
+            "就业推荐表"
+          ],
+          "evidence": {
+            "学历学位证明": "（五）招聘岗位为应届毕业生的，应聘者需按时取得相应学历学位证书，且不能有补考记录，否则不予接收；",
+            "个人简历": "参加医院综合考察者需提交个人简历（纸质版）、身份证（复印件）、论文成果奖励证书（原件及复印件），应届毕业生还需提供成绩单（原件及复印件）及毕业生就业推荐表（原件及复印件）。",
+            "成绩单": "参加医院综合考察者需提交个人简历（纸质版）、身份证（复印件）、论文成果奖励证书（原件及复印件），应届毕业生还需提供成绩单（原件及复印件）及毕业生就业推荐表（原件及复印件）。",
+            "就业推荐表": "参加医院综合考察者需提交个人简历（纸质版）、身份证（复印件）、论文成果奖励证书（原件及复印件），应届毕业生还需提供成绩单（原件及复印件）及毕业生就业推荐表（原件及复印件）。"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261209_4978422.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-09T15:43:01+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": "2026-12-20",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "报名截止时间：2026 年12 月20日",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [
+            "英语六级"
+          ],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "北京清华长庚医院面向2027年应届毕业生（含社会人员）第一批公开招聘公告_",
+            "英语六级": "（四）应届毕业生需满足全国大学英语六级成绩在425分（含）以上，海外院校英语水平不作要求；"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [
+            "网上报名"
+          ],
+          "materialTags": [
+            "成绩单"
+          ],
+          "evidence": {
+            "网上报名": "此次招聘采取网上报名方式。",
+            "成绩单": "国外院校考生提供附有中文翻译的专业课程目录及成绩单；"
           }
         }
       }
