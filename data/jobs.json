@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-09T15:43:01+08:00",
-  "total": 65,
+  "generatedAt": "2026-12-10T19:19:36+08:00",
+  "total": 66,
   "jobs": [
+    {
+      "id": "0a2ca2e2af5d11e3",
+      "title": "中国民用航空局所属事业单位（民航上海医院）2026年度公开招聘工作人员公告",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261209_602770.html",
+      "source": "人力资源社会保障部",
+      "collector": "中国公共招聘网事业单位",
+      "publishedAt": "2026-12-10",
+      "dateEstimated": false,
+      "category": "事业单位",
+      "location": "上海",
+      "audience": "不限",
+      "registrationStart": null,
+      "registrationEnd": null,
+      "deadlineConfidence": "unknown",
+      "deadlineEvidence": "",
+      "deadline": null,
+      "summary": "2026-12-10",
+      "official": true,
+      "collectedAt": "2026-12-10T19:19:36+08:00"
+    },
     {
       "id": "b577579108ca0815",
       "title": "首都医科大学附属北京朝阳医院面向2027年应届毕业生（含社会人员）公开招聘公告",
@@ -20,7 +40,7 @@
       "deadline": "2026-12-18",
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -68,7 +88,7 @@
       "deadline": null,
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -117,7 +137,7 @@
       "deadline": "2026-12-20",
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -149,6 +169,38 @@
       }
     },
     {
+      "id": "d1a049b378c233bd",
+      "title": "上海申康医院发展中心2026年度公开招聘工作人员公告",
+      "url": "https://rsj.sh.gov.cn/tzpgg_17408/20261208/t0035_1445107.html",
+      "source": "上海市事业单位招聘公告",
+      "collector": "上海市事业单位招聘公告",
+      "publishedAt": "2026-12-09",
+      "dateEstimated": false,
+      "category": "事业单位",
+      "location": "上海",
+      "audience": "不限",
+      "registrationStart": "2027-02-26",
+      "registrationEnd": "2027-02-26",
+      "deadlineConfidence": "high",
+      "deadlineEvidence": "三、报名、考试等办法 1、报名：意向者请于2027年2月26日前填写报名表",
+      "deadline": "2027-02-26",
+      "summary": "2026-12-09",
+      "official": true,
+      "collectedAt": "2026-12-10T19:19:36+08:00",
+      "applicationHints": {
+        "schemaVersion": 1,
+        "methods": [],
+        "materialTags": [
+          "报名表",
+          "个人简历"
+        ],
+        "evidence": {
+          "报名表": "1、报名：意向者请于2027年2月26日前填写报名表，并同时将报名表、个人简历及相关资格证书、支撑材料等电子版材料发送至邮箱skrsb209@163.com。",
+          "个人简历": "1、报名：意向者请于2027年2月26日前填写报名表，并同时将报名表、个人简历及相关资格证书、支撑材料等电子版材料发送至邮箱skrsb209@163.com。"
+        }
+      }
+    },
+    {
       "id": "a7cdfb8e53e85b8e",
       "title": "中国有研所属有研鼎盛投资发展有限公司公开招聘",
       "url": "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36311013/content.html",
@@ -166,7 +218,7 @@
       "deadline": "2026-12-20",
       "summary": "[12-08]",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -209,7 +261,7 @@
       "deadline": "2026-12-21",
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -252,7 +304,7 @@
       "deadline": null,
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -282,7 +334,7 @@
       "deadline": "2026-12-17",
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -312,7 +364,7 @@
       "deadline": "2026-12-16",
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -366,7 +418,7 @@
       "deadline": null,
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "d55fa3254f29d645",
@@ -386,7 +438,7 @@
       "deadline": null,
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "b3fdafbfa55115a4",
@@ -406,7 +458,7 @@
       "deadline": "2026-12-21",
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -449,7 +501,7 @@
       "deadline": null,
       "summary": "[12-07]",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "89a33602053651bb",
@@ -469,7 +521,7 @@
       "deadline": null,
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -512,7 +564,7 @@
       "deadline": "2026-12-21",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -555,7 +607,7 @@
       "deadline": "2026-12-31",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -605,7 +657,7 @@
       "deadline": "2026-12-14",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -656,7 +708,7 @@
       "deadline": "2026-12-14",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -701,7 +753,7 @@
       "deadline": "2026-12-17",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [
@@ -736,7 +788,7 @@
       "deadline": "2027-02-28",
       "summary": "2026-12-03",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -766,7 +818,7 @@
       "deadline": "2026-12-17",
       "summary": "2026-12-03",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -812,7 +864,7 @@
       "deadline": null,
       "summary": "2026-12-03",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -868,7 +920,7 @@
       "deadline": null,
       "summary": "[12-03]",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "b96f7bdcfabc451a",
@@ -888,7 +940,7 @@
       "deadline": "2026-12-15",
       "summary": "2026-12-03",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -928,7 +980,7 @@
       "deadline": "2026-12-15",
       "summary": "2026-12-03",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "ed4d5b03c61f42d0",
@@ -948,7 +1000,7 @@
       "deadline": null,
       "summary": "2026-12-01",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -993,7 +1045,7 @@
       "deadline": null,
       "summary": "2026-12-01",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1025,7 +1077,7 @@
       "deadline": null,
       "summary": "2026-12-01",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1052,26 +1104,6 @@
           "个人简历": "请应聘者将个人简历等材料电子版发送至我校招聘邮箱：zhaopin@suibe.edu.cn，邮件主题请注明姓名及应聘岗位，如“张三+国际商务外语学院院长”，简历接收截至2027年1月10日。"
         }
       }
-    },
-    {
-      "id": "b3ded6304c34c6f0",
-      "title": "中国融通集团2026年社会招聘",
-      "url": "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36256596/content.html",
-      "source": "国务院国资委",
-      "collector": "国务院国资委招聘",
-      "publishedAt": "2026-11-30",
-      "dateEstimated": false,
-      "category": "央国企",
-      "location": "全国",
-      "audience": "社会",
-      "registrationStart": null,
-      "registrationEnd": null,
-      "deadlineConfidence": "unknown",
-      "deadlineEvidence": "",
-      "deadline": null,
-      "summary": "[11-30]",
-      "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
     },
     {
       "id": "e70e4576c22691a7",
@@ -1131,6 +1163,26 @@
       }
     },
     {
+      "id": "b3ded6304c34c6f0",
+      "title": "中国融通集团2026年社会招聘",
+      "url": "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36256596/content.html",
+      "source": "国务院国资委",
+      "collector": "国务院国资委招聘",
+      "publishedAt": "2026-11-30",
+      "dateEstimated": false,
+      "category": "央国企",
+      "location": "全国",
+      "audience": "社会",
+      "registrationStart": null,
+      "registrationEnd": null,
+      "deadlineConfidence": "unknown",
+      "deadlineEvidence": "",
+      "deadline": null,
+      "summary": "[11-30]",
+      "official": true,
+      "collectedAt": "2026-12-10T19:19:36+08:00"
+    },
+    {
       "id": "95f2a76c99db4e22",
       "title": "中央办公厅所属事业单位2027年度公开招聘工作人员公告",
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261126_601218.html",
@@ -1148,7 +1200,7 @@
       "deadline": null,
       "summary": "2026-11-27",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "0e9bb9d3005b6f1e",
@@ -1168,7 +1220,7 @@
       "deadline": "2026-12-12",
       "summary": "2026-11-27",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1200,7 +1252,7 @@
       "deadline": null,
       "summary": "2026-11-26",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "4758871e9c5d8eaf",
@@ -1220,7 +1272,7 @@
       "deadline": null,
       "summary": "2026-11-26",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "1fbc73a2470788e2",
@@ -1292,7 +1344,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "4f21d99f930be898",
@@ -1312,7 +1364,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "f172fb72b01e9160",
@@ -1332,7 +1384,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "759121aa45648c10",
@@ -1352,7 +1404,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "af1946d32fa08693",
@@ -1372,7 +1424,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "73335931eb55cfeb",
@@ -1392,7 +1444,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "c6d26ec4b04fdc48",
@@ -1412,7 +1464,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "67b9c915f5b7918b",
@@ -1432,7 +1484,7 @@
       "deadline": null,
       "summary": "2026-11-20",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "bddb90a29e3c8b5c",
@@ -1452,7 +1504,7 @@
       "deadline": null,
       "summary": "[11-19]",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1484,27 +1536,7 @@
       "deadline": null,
       "summary": "2026-11-19",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
-    },
-    {
-      "id": "9132268c11e21b2d",
-      "title": "应急管理部所属单位2027年度第一批次公开招聘公告",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261117_599699.html",
-      "source": "人力资源社会保障部",
-      "collector": "中国公共招聘网事业单位",
-      "publishedAt": "2026-11-18",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "全国",
-      "audience": "不限",
-      "registrationStart": null,
-      "registrationEnd": null,
-      "deadlineConfidence": "unknown",
-      "deadlineEvidence": "",
-      "deadline": null,
-      "summary": "2026-11-18",
-      "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "6b714145199ed5e8",
@@ -1524,7 +1556,7 @@
       "deadline": "2027-12-31",
       "summary": "2026-11-17",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1570,7 +1602,7 @@
       "deadline": "2026-12-31",
       "summary": "2026-11-16",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1605,7 +1637,7 @@
       "deadline": null,
       "summary": "[11-12]",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1641,7 +1673,7 @@
       "deadline": null,
       "summary": "[11-10]",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "48d01f4dc3c8d4b7",
@@ -1661,7 +1693,7 @@
       "deadline": null,
       "summary": "[11-09]",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1694,7 +1726,7 @@
       "deadline": null,
       "summary": "[11-06]",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "bd600f20ca54a0af",
@@ -1714,7 +1746,7 @@
       "deadline": null,
       "summary": "[11-05]",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1747,7 +1779,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1800,7 +1832,7 @@
       "deadline": null,
       "summary": "[11-04] var purl=\"../../../n2588035/n2588325/n2588350/index_7325475\" var org= jQuery(\"#comp_7325475\").html(); function goPub(uu){ if(pageName==maxPageNum) { pageName=0;} if(pageNam",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00"
+      "collectedAt": "2026-12-10T19:19:36+08:00"
     },
     {
       "id": "1ed644056604304a",
@@ -2011,7 +2043,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -2127,7 +2159,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -2228,7 +2260,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-09T15:43:01+08:00",
+      "collectedAt": "2026-12-10T19:19:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -2413,8 +2445,9 @@
     },
     {
       "name": "中国能建所属企业招聘",
-      "status": "ok",
-      "count": 2
+      "status": "error",
+      "count": 0,
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "国家公务员局年度专题",
@@ -2454,8 +2487,9 @@
     },
     {
       "name": "湖南省事业单位招聘",
-      "status": "ok",
-      "count": 8
+      "status": "error",
+      "count": 0,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "吉林省人社厅招聘公告",
@@ -2475,7 +2509,7 @@
     {
       "name": "上海市事业单位招聘公告",
       "status": "ok",
-      "count": 13
+      "count": 14
     }
   ]
 }
