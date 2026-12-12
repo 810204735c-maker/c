@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:06:11+08:00",
+  "generatedAt": "2026-12-12T20:20:36+08:00",
   "total": 65,
   "jobs": [
     {
@@ -20,7 +20,7 @@
       "deadline": "2026-12-23",
       "summary": "2026-12-11",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -66,7 +66,7 @@
       "deadline": null,
       "summary": "2026-12-10",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "b577579108ca0815",
@@ -86,7 +86,7 @@
       "deadline": "2026-12-18",
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -134,7 +134,7 @@
       "deadline": null,
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -183,7 +183,7 @@
       "deadline": "2026-12-20",
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -232,7 +232,7 @@
       "deadline": "2027-02-26",
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -264,7 +264,7 @@
       "deadline": "2026-12-20",
       "summary": "[12-08]",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -307,7 +307,7 @@
       "deadline": "2026-12-21",
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -350,7 +350,7 @@
       "deadline": null,
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -380,7 +380,7 @@
       "deadline": "2026-12-17",
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -410,7 +410,7 @@
       "deadline": "2026-12-16",
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -464,7 +464,7 @@
       "deadline": null,
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "d55fa3254f29d645",
@@ -484,7 +484,7 @@
       "deadline": null,
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "b3fdafbfa55115a4",
@@ -504,7 +504,7 @@
       "deadline": "2026-12-21",
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -547,7 +547,7 @@
       "deadline": null,
       "summary": "[12-07]",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "89a33602053651bb",
@@ -567,7 +567,7 @@
       "deadline": null,
       "summary": "2026-12-04 var NowChnl = '事业单位公开招聘'; var ParNowChnl='信息公开栏目'; var GparNowChnl='事业单位公开招聘'; document.getElementById(NowChnl).className = \"nav_li\"; document.getElementById(ParNowChnl)",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -610,7 +610,7 @@
       "deadline": "2026-12-21",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -653,7 +653,7 @@
       "deadline": "2026-12-31",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -703,7 +703,7 @@
       "deadline": "2026-12-14",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -754,7 +754,7 @@
       "deadline": "2026-12-14",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -799,7 +799,7 @@
       "deadline": "2026-12-17",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [
@@ -834,7 +834,7 @@
       "deadline": null,
       "summary": "2026-12-03",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -890,7 +890,7 @@
       "deadline": null,
       "summary": "[12-03]",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "b96f7bdcfabc451a",
@@ -910,7 +910,7 @@
       "deadline": "2026-12-15",
       "summary": "2026-12-03",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -950,7 +950,7 @@
       "deadline": "2026-12-15",
       "summary": "2026-12-03",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "ed4d5b03c61f42d0",
@@ -970,7 +970,7 @@
       "deadline": null,
       "summary": "2026-12-01",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1015,7 +1015,7 @@
       "deadline": null,
       "summary": "2026-12-01",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1047,7 +1047,7 @@
       "deadline": null,
       "summary": "2026-12-01",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1093,7 +1093,7 @@
       "deadline": null,
       "summary": "[11-30]",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "e70e4576c22691a7",
@@ -1113,7 +1113,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1170,7 +1170,7 @@
       "deadline": null,
       "summary": "2026-11-27",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "0e9bb9d3005b6f1e",
@@ -1190,7 +1190,7 @@
       "deadline": "2026-12-12",
       "summary": "2026-11-27",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1222,7 +1222,7 @@
       "deadline": null,
       "summary": "2026-11-26",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "4758871e9c5d8eaf",
@@ -1242,7 +1242,7 @@
       "deadline": null,
       "summary": "2026-11-26",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "1fbc73a2470788e2",
@@ -1262,7 +1262,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1314,7 +1314,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "4f21d99f930be898",
@@ -1334,7 +1334,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "f172fb72b01e9160",
@@ -1354,7 +1354,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "759121aa45648c10",
@@ -1374,7 +1374,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "af1946d32fa08693",
@@ -1394,7 +1394,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "73335931eb55cfeb",
@@ -1414,7 +1414,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "c6d26ec4b04fdc48",
@@ -1434,7 +1434,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "67b9c915f5b7918b",
@@ -1454,7 +1454,7 @@
       "deadline": null,
       "summary": "2026-11-20",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "bddb90a29e3c8b5c",
@@ -1474,7 +1474,7 @@
       "deadline": null,
       "summary": "[11-19]",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1506,7 +1506,7 @@
       "deadline": null,
       "summary": "2026-11-19",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "6b714145199ed5e8",
@@ -1526,7 +1526,7 @@
       "deadline": "2027-12-31",
       "summary": "2026-11-17",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1572,7 +1572,7 @@
       "deadline": "2026-12-31",
       "summary": "2026-11-16",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1607,7 +1607,7 @@
       "deadline": null,
       "summary": "[11-12]",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1643,7 +1643,7 @@
       "deadline": null,
       "summary": "[11-10]",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "48d01f4dc3c8d4b7",
@@ -1663,7 +1663,7 @@
       "deadline": null,
       "summary": "[11-09]",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1696,7 +1696,7 @@
       "deadline": null,
       "summary": "[11-06]",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "bd600f20ca54a0af",
@@ -1716,7 +1716,7 @@
       "deadline": null,
       "summary": "[11-05]",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1749,7 +1749,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1802,7 +1802,7 @@
       "deadline": null,
       "summary": "[11-04] var purl=\"../../../n2588035/n2588325/n2588350/index_7325475\" var org= jQuery(\"#comp_7325475\").html(); function goPub(uu){ if(pageName==maxPageNum) { pageName=0;} if(pageNam",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00"
+      "collectedAt": "2026-12-12T20:20:36+08:00"
     },
     {
       "id": "1ed644056604304a",
@@ -1822,7 +1822,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1881,7 +1881,7 @@
       "deadline": "2028-05-31",
       "summary": "能建绿色氢氨新能源（松原）有限公司（以下简称松原公司）是中能建氢能源有限公司（以下简称氢能公司）的控... 16 2026.10 10-16",
       "official": false,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1924,7 +1924,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1983,7 +1983,7 @@
       "deadline": "2027-10-08",
       "summary": "能建绿氢新能源（松原）有限公司（以下简称松原绿氢公司）是中能建氢能源有限公司（以下简称氢能公司）的控... 27 2026.04 04-27",
       "official": false,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -2013,7 +2013,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -2075,7 +2075,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -2129,7 +2129,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -2181,7 +2181,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -2230,7 +2230,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -2288,7 +2288,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -2347,7 +2347,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-11T20:06:11+08:00",
+      "collectedAt": "2026-12-12T20:20:36+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
