@@ -1,7 +1,100 @@
 {
-  "generatedAt": "2026-12-13T18:02:13+08:00",
+  "generatedAt": "2026-12-14T18:50:03+08:00",
   "total": 64,
   "jobs": [
+    {
+      "id": "84d1e3b7fdc02300",
+      "title": "首都医科大学附属北京中医医院面向2027年度应届毕业生（含社会人员）公开招聘公告",
+      "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261214_4989950.html",
+      "source": "北京事业单位公开招聘",
+      "collector": "北京事业单位公开招聘",
+      "publishedAt": "2026-12-14",
+      "dateEstimated": false,
+      "category": "事业单位",
+      "location": "北京",
+      "audience": "应届",
+      "registrationStart": "2026-12-27",
+      "registrationEnd": "2026-12-27",
+      "deadlineConfidence": "high",
+      "deadlineEvidence": "三、招聘程序 （一）报名时间 即日起至2026年12月27日 （二）报名流程 应聘者须保证所填信息真实、完整、准确",
+      "deadline": "2026-12-27",
+      "summary": "2026-12-14",
+      "official": true,
+      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "profileHints": {
+        "schemaVersion": 3,
+        "roleTags": [],
+        "majorTags": [],
+        "qualificationTags": [
+          "应届"
+        ],
+        "englishRequirements": [],
+        "graduateYears": [],
+        "evidence": {
+          "应届": "首都医科大学附属北京中医医院面向2027年度应届毕业生（含社会人员）公开招聘公告_"
+        }
+      },
+      "applicationHints": {
+        "schemaVersion": 1,
+        "methods": [],
+        "materialTags": [
+          "学历学位证明",
+          "成绩单"
+        ],
+        "evidence": {
+          "学历学位证明": "（六）应届毕业生须在报到前取得相应学历学位证书，否则不予接收。",
+          "成绩单": "国外院校考生提供翻译过的专业课程目录及成绩单；"
+        }
+      }
+    },
+    {
+      "id": "6a1af20ae77ad525",
+      "title": "北京市体育局所属事业单位2026年下半年第二次公开招聘教练员、运动员公告",
+      "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261214_4990846.html",
+      "source": "北京事业单位公开招聘",
+      "collector": "北京事业单位公开招聘",
+      "publishedAt": "2026-12-14",
+      "dateEstimated": false,
+      "category": "事业单位",
+      "location": "北京",
+      "audience": "不限",
+      "registrationStart": "2026-12-17",
+      "registrationEnd": "2026-12-23",
+      "deadlineConfidence": "high",
+      "deadlineEvidence": "1.报名时间：2026年12月17日至2026年12月23日",
+      "deadline": "2026-12-23",
+      "summary": "2026-12-14",
+      "official": true,
+      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "profileHints": {
+        "schemaVersion": 3,
+        "roleTags": [],
+        "majorTags": [],
+        "qualificationTags": [
+          "应届"
+        ],
+        "englishRequirements": [],
+        "graduateYears": [],
+        "evidence": {
+          "应届": "2.应届毕业生：指列入国家统一招生计划（不含定向、委培）按时毕业并取得相应学历学位的普通高等院校应届毕业生（毕业证书落款年度为2025年、2026年的高校毕业生）、2024年离校未就业毕业生（指列入国家统一招生计划的普通高校2024年毕业生"
+        }
+      },
+      "applicationHints": {
+        "schemaVersion": 1,
+        "methods": [
+          "现场报名"
+        ],
+        "materialTags": [
+          "报名表",
+          "近期照片"
+        ],
+        "evidence": {
+          "现场报名": "报名原则上采用现场报名形式。",
+          "报名表": "（1）《北京市体育局所属事业单位2026年下半年第二次公开招聘教练员、运动员报名表》（表内信息须逐项填写、无内容项要注明“无”，报名表右上角粘贴或打印近期免冠彩色2寸照片，“本人签字”栏内须本人签字）；",
+          "近期照片": "（1）《北京市体育局所属事业单位2026年下半年第二次公开招聘教练员、运动员报名表》（表内信息须逐项填写、无内容项要注明“无”，报名表右上角粘贴或打印近期免冠彩色2寸照片，“本人签字”栏内须本人签字）；"
+        }
+      }
+    },
     {
       "id": "6d894eeef6a991a1",
       "title": "首都医科大学附属北京安贞医院2027年第一批面向应届毕业生（含社会人员）公开招聘公告",
@@ -20,7 +113,7 @@
       "deadline": "2026-12-23",
       "summary": "2026-12-11",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -66,7 +159,7 @@
       "deadline": null,
       "summary": "2026-12-10",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "b577579108ca0815",
@@ -86,7 +179,7 @@
       "deadline": "2026-12-18",
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -134,7 +227,7 @@
       "deadline": null,
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -183,7 +276,7 @@
       "deadline": "2026-12-20",
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -232,7 +325,7 @@
       "deadline": "2027-02-26",
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -264,7 +357,7 @@
       "deadline": "2026-12-20",
       "summary": "[12-08]",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -290,49 +383,6 @@
       }
     },
     {
-      "id": "3aba1212bcaa50ef",
-      "title": "首都医科大学附属北京胸科医院面向2027年应届毕业生（含社会人员）公开招聘公告",
-      "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
-      "source": "北京事业单位公开招聘",
-      "collector": "北京事业单位公开招聘",
-      "publishedAt": "2026-12-07",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "北京",
-      "audience": "应届",
-      "registrationStart": null,
-      "registrationEnd": "2026-12-21",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "三、报名时间及方法 （一）报名时间截止到 2026年12月21日",
-      "deadline": "2026-12-21",
-      "summary": "2026-12-07",
-      "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [],
-        "majorTags": [],
-        "qualificationTags": [
-          "应届"
-        ],
-        "englishRequirements": [],
-        "graduateYears": [],
-        "evidence": {
-          "应届": "首都医科大学附属北京胸科医院面向2027年应届毕业生（含社会人员）公开招聘公告_"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [],
-        "materialTags": [
-          "成绩单"
-        ],
-        "evidence": {
-          "成绩单": "国外院校毕业生提供翻译过的专业课程目录及成绩单；"
-        }
-      }
-    },
-    {
       "id": "d85617b00a114b88",
       "title": "首都医科大学附属北京友谊医院2026年公开招聘工作人员公告",
       "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973891.html",
@@ -350,7 +400,7 @@
       "deadline": null,
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -380,7 +430,7 @@
       "deadline": "2026-12-17",
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -410,7 +460,7 @@
       "deadline": "2026-12-16",
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -464,7 +514,7 @@
       "deadline": null,
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "d55fa3254f29d645",
@@ -484,7 +534,7 @@
       "deadline": null,
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "b3fdafbfa55115a4",
@@ -502,9 +552,9 @@
       "deadlineConfidence": "high",
       "deadlineEvidence": "三、报名时间及方法 （一）报名时间截止到 2026年12月21日",
       "deadline": "2026-12-21",
-      "summary": "2026-12-07",
+      "summary": "2026-12-07 var NowChnl = '事业单位公开招聘'; var ParNowChnl='信息公开栏目'; var GparNowChnl='事业单位公开招聘'; document.getElementById(NowChnl).className = \"nav_li\"; document.getElementById(ParNowChnl)",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -547,50 +597,7 @@
       "deadline": null,
       "summary": "[12-07]",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
-    },
-    {
-      "id": "89a33602053651bb",
-      "title": "首都医科大学附属北京世纪坛医院面向2027年应届毕业生公开招聘公告",
-      "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261204_4966614.html",
-      "source": "北京事业单位公开招聘",
-      "collector": "北京事业单位公开招聘",
-      "publishedAt": "2026-12-04",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "北京",
-      "audience": "应届",
-      "registrationStart": null,
-      "registrationEnd": null,
-      "deadlineConfidence": "unknown",
-      "deadlineEvidence": "",
-      "deadline": null,
-      "summary": "2026-12-04 var NowChnl = '事业单位公开招聘'; var ParNowChnl='信息公开栏目'; var GparNowChnl='事业单位公开招聘'; document.getElementById(NowChnl).className = \"nav_li\"; document.getElementById(ParNowChnl)",
-      "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [],
-        "majorTags": [],
-        "qualificationTags": [
-          "应届"
-        ],
-        "englishRequirements": [],
-        "graduateYears": [],
-        "evidence": {
-          "应届": "首都医科大学附属北京世纪坛医院面向2027年应届毕业生公开招聘公告_"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [],
-        "materialTags": [
-          "成绩单"
-        ],
-        "evidence": {
-          "成绩单": "国外院校考生提供翻译过的专业课程目录及成绩单；"
-        }
-      }
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "26d09c150c49e544",
@@ -610,7 +617,7 @@
       "deadline": "2026-12-21",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -653,7 +660,7 @@
       "deadline": "2026-12-31",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -703,7 +710,7 @@
       "deadline": "2026-12-14",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -754,7 +761,7 @@
       "deadline": "2026-12-14",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -799,7 +806,7 @@
       "deadline": "2026-12-17",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [
@@ -834,7 +841,7 @@
       "deadline": null,
       "summary": "2026-12-03",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -890,7 +897,7 @@
       "deadline": null,
       "summary": "[12-03]",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "b96f7bdcfabc451a",
@@ -910,7 +917,7 @@
       "deadline": "2026-12-15",
       "summary": "2026-12-03",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -950,7 +957,7 @@
       "deadline": "2026-12-15",
       "summary": "2026-12-03",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "ed4d5b03c61f42d0",
@@ -970,7 +977,7 @@
       "deadline": null,
       "summary": "2026-12-01",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1015,7 +1022,7 @@
       "deadline": null,
       "summary": "2026-12-01",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1047,7 +1054,7 @@
       "deadline": null,
       "summary": "2026-12-01",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1076,6 +1083,26 @@
       }
     },
     {
+      "id": "b3ded6304c34c6f0",
+      "title": "中国融通集团2026年社会招聘",
+      "url": "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36256596/content.html",
+      "source": "国务院国资委",
+      "collector": "国务院国资委招聘",
+      "publishedAt": "2026-11-30",
+      "dateEstimated": false,
+      "category": "央国企",
+      "location": "全国",
+      "audience": "社会",
+      "registrationStart": null,
+      "registrationEnd": null,
+      "deadlineConfidence": "unknown",
+      "deadlineEvidence": "",
+      "deadline": null,
+      "summary": "[11-30]",
+      "official": true,
+      "collectedAt": "2026-12-14T18:50:03+08:00"
+    },
+    {
       "id": "e70e4576c22691a7",
       "title": "2026-11-30 湖南科技职业学院2026年公开招聘公告",
       "url": "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261130_34114735.html",
@@ -1093,7 +1120,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-12T20:20:36+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1133,26 +1160,6 @@
       }
     },
     {
-      "id": "b3ded6304c34c6f0",
-      "title": "中国融通集团2026年社会招聘",
-      "url": "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36256596/content.html",
-      "source": "国务院国资委",
-      "collector": "国务院国资委招聘",
-      "publishedAt": "2026-11-30",
-      "dateEstimated": false,
-      "category": "央国企",
-      "location": "全国",
-      "audience": "社会",
-      "registrationStart": null,
-      "registrationEnd": null,
-      "deadlineConfidence": "unknown",
-      "deadlineEvidence": "",
-      "deadline": null,
-      "summary": "[11-30]",
-      "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
-    },
-    {
       "id": "95f2a76c99db4e22",
       "title": "中央办公厅所属事业单位2027年度公开招聘工作人员公告",
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261126_601218.html",
@@ -1170,7 +1177,7 @@
       "deadline": null,
       "summary": "2026-11-27",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "fe3680fbcce8f5cd",
@@ -1190,7 +1197,7 @@
       "deadline": null,
       "summary": "2026-11-26",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "4758871e9c5d8eaf",
@@ -1210,7 +1217,7 @@
       "deadline": null,
       "summary": "2026-11-26",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "1fbc73a2470788e2",
@@ -1230,7 +1237,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-12T20:20:36+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1282,7 +1289,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "4f21d99f930be898",
@@ -1302,7 +1309,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "f172fb72b01e9160",
@@ -1322,7 +1329,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "759121aa45648c10",
@@ -1342,7 +1349,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "af1946d32fa08693",
@@ -1362,7 +1369,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "73335931eb55cfeb",
@@ -1382,7 +1389,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "c6d26ec4b04fdc48",
@@ -1402,7 +1409,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "67b9c915f5b7918b",
@@ -1422,7 +1429,7 @@
       "deadline": null,
       "summary": "2026-11-20",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "bddb90a29e3c8b5c",
@@ -1442,7 +1449,7 @@
       "deadline": null,
       "summary": "[11-19]",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1474,7 +1481,7 @@
       "deadline": null,
       "summary": "2026-11-19",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "6b714145199ed5e8",
@@ -1494,7 +1501,7 @@
       "deadline": "2027-12-31",
       "summary": "2026-11-17",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1540,7 +1547,7 @@
       "deadline": "2026-12-31",
       "summary": "2026-11-16",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1575,7 +1582,7 @@
       "deadline": null,
       "summary": "[11-12]",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1611,7 +1618,7 @@
       "deadline": null,
       "summary": "[11-10]",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "48d01f4dc3c8d4b7",
@@ -1631,7 +1638,7 @@
       "deadline": null,
       "summary": "[11-09]",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1664,7 +1671,7 @@
       "deadline": null,
       "summary": "[11-06]",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "bd600f20ca54a0af",
@@ -1684,7 +1691,7 @@
       "deadline": null,
       "summary": "[11-05]",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1717,7 +1724,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1770,7 +1777,7 @@
       "deadline": null,
       "summary": "[11-04] var purl=\"../../../n2588035/n2588325/n2588350/index_7325475\" var org= jQuery(\"#comp_7325475\").html(); function goPub(uu){ if(pageName==maxPageNum) { pageName=0;} if(pageNam",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00"
+      "collectedAt": "2026-12-14T18:50:03+08:00"
     },
     {
       "id": "1ed644056604304a",
@@ -1790,7 +1797,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-12T20:20:36+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1849,7 +1856,7 @@
       "deadline": "2028-05-31",
       "summary": "能建绿色氢氨新能源（松原）有限公司（以下简称松原公司）是中能建氢能源有限公司（以下简称氢能公司）的控... 16 2026.10 10-16",
       "official": false,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1892,7 +1899,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-12T20:20:36+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1951,7 +1958,7 @@
       "deadline": "2027-10-08",
       "summary": "能建绿氢新能源（松原）有限公司（以下简称松原绿氢公司）是中能建氢能源有限公司（以下简称氢能公司）的控... 27 2026.04 04-27",
       "official": false,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1981,7 +1988,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -2043,7 +2050,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-12T20:20:36+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -2097,7 +2104,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -2149,7 +2156,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-12T20:20:36+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -2198,7 +2205,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-13T18:02:13+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -2256,7 +2263,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-12T20:20:36+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -2315,7 +2322,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-12T20:20:36+08:00",
+      "collectedAt": "2026-12-14T18:50:03+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -2424,9 +2431,8 @@
     },
     {
       "name": "湖南省事业单位招聘",
-      "status": "error",
-      "count": 0,
-      "error": "timed out"
+      "status": "ok",
+      "count": 8
     },
     {
       "name": "吉林省人社厅招聘公告",

@@ -609,7 +609,7 @@
     },
     "https://www.stats.gov.cn/fw/gwyzl/sydwzl/202604/t20260424_1963395.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -777,7 +777,7 @@
     },
     "https://www.stats.gov.cn/fw/gwyzl/sydwzl/202603/t20260316_1962788.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -1937,7 +1937,7 @@
     },
     "https://zwgk.mct.gov.cn/zfxxgkml/rsxx/gwyzkly/202507/t20250704_960996.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -3272,7 +3272,7 @@
     },
     "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zc/202603/t20260321_7114300.htm": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -5042,7 +5042,7 @@
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4878994.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -6766,7 +6766,7 @@
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4949166.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -12942,7 +12942,7 @@
     },
     "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/202610/t20261023_7239842.htm": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -13752,7 +13752,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36126081/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -13817,7 +13817,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36130336/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -14046,7 +14046,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36125967/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -14393,7 +14393,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36148630/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -14584,7 +14584,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36165273/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -14730,7 +14730,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36176853/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -14799,7 +14799,7 @@
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261111/t0035_1444607.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-04T06:08:42+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": "2026-11-20",
@@ -14985,7 +14985,7 @@
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261113/t0035_1444699.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -15069,7 +15069,7 @@
     },
     "https://hudong.moe.gov.cn/jyb_xwfb/moe_2082/siju/rss/jggwyzl/202610/t20261014_1455803.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15218,7 +15218,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36212308/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15250,7 +15250,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261118_599809.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15276,7 +15276,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261119_599950.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -16260,7 +16260,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36256596/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -17089,7 +17089,7 @@
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4990272.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": "2026-12-10",
         "registrationEnd": "2026-12-16",
@@ -17134,7 +17134,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261204_602243.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -17160,7 +17160,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261204_602217.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -17186,7 +17186,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36294960/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-07T12:18:48+08:00",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -17582,6 +17582,81 @@
           ],
           "evidence": {
             "成绩单": "（四）应届毕业生最高学历在校期间成绩优秀，成绩单无不及格科目；"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261214_4989950.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
+      "fields": {
+        "registrationStart": "2026-12-27",
+        "registrationEnd": "2026-12-27",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "三、招聘程序 （一）报名时间 即日起至2026年12月27日 （二）报名流程 应聘者须保证所填信息真实、完整、准确",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "首都医科大学附属北京中医医院面向2027年度应届毕业生（含社会人员）公开招聘公告_"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "学历学位证明",
+            "成绩单"
+          ],
+          "evidence": {
+            "学历学位证明": "（六）应届毕业生须在报到前取得相应学历学位证书，否则不予接收。",
+            "成绩单": "国外院校考生提供翻译过的专业课程目录及成绩单；"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261214_4990846.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-14T18:50:03+08:00",
+      "fields": {
+        "registrationStart": "2026-12-17",
+        "registrationEnd": "2026-12-23",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "1.报名时间：2026年12月17日至2026年12月23日",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "2.应届毕业生：指列入国家统一招生计划（不含定向、委培）按时毕业并取得相应学历学位的普通高等院校应届毕业生（毕业证书落款年度为2025年、2026年的高校毕业生）、2024年离校未就业毕业生（指列入国家统一招生计划的普通高校2024年毕业生"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [
+            "现场报名"
+          ],
+          "materialTags": [
+            "报名表",
+            "近期照片"
+          ],
+          "evidence": {
+            "现场报名": "报名原则上采用现场报名形式。",
+            "报名表": "（1）《北京市体育局所属事业单位2026年下半年第二次公开招聘教练员、运动员报名表》（表内信息须逐项填写、无内容项要注明“无”，报名表右上角粘贴或打印近期免冠彩色2寸照片，“本人签字”栏内须本人签字）；",
+            "近期照片": "（1）《北京市体育局所属事业单位2026年下半年第二次公开招聘教练员、运动员报名表》（表内信息须逐项填写、无内容项要注明“无”，报名表右上角粘贴或打印近期免冠彩色2寸照片，“本人签字”栏内须本人签字）；"
           }
         }
       }
