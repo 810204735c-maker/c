@@ -7862,7 +7862,7 @@
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4953420.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T16:16:45+08:00",
+      "fetchedAt": "2026-12-16T00:50:48+08:00",
       "fields": {
         "registrationStart": "2026-09-14",
         "registrationEnd": "2026-09-18",
@@ -17212,7 +17212,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36311013/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T16:16:45+08:00",
+      "fetchedAt": "2026-12-16T00:50:48+08:00",
       "fields": {
         "registrationStart": "2026-12-20",
         "registrationEnd": "2026-12-20",
@@ -17280,7 +17280,7 @@
     },
     "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973891.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T16:16:45+08:00",
+      "fetchedAt": "2026-12-16T00:50:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -17310,7 +17310,7 @@
     },
     "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973860.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T16:16:45+08:00",
+      "fetchedAt": "2026-12-16T00:50:48+08:00",
       "fields": {
         "registrationStart": "2026-12-17",
         "registrationEnd": "2026-12-17",
@@ -17340,7 +17340,7 @@
     },
     "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973423.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T16:16:45+08:00",
+      "fetchedAt": "2026-12-16T00:50:48+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": "2026-12-21",
@@ -17657,6 +17657,104 @@
             "现场报名": "报名原则上采用现场报名形式。",
             "报名表": "（1）《北京市体育局所属事业单位2026年下半年第二次公开招聘教练员、运动员报名表》（表内信息须逐项填写、无内容项要注明“无”，报名表右上角粘贴或打印近期免冠彩色2寸照片，“本人签字”栏内须本人签字）；",
             "近期照片": "（1）《北京市体育局所属事业单位2026年下半年第二次公开招聘教练员、运动员报名表》（表内信息须逐项填写、无内容项要注明“无”，报名表右上角粘贴或打印近期免冠彩色2寸照片，“本人签字”栏内须本人签字）；"
+          }
+        }
+      }
+    },
+    "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4993671.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-16T00:50:48+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [
+            "高校行政"
+          ],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "高校行政": "（2）报考辅导员岗位的应聘人员须提交学生干部经历证明（具体要求详见岗位表）；",
+            "应届": "2026年应届毕业生和社会上具有国家承认学历的人员。"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "报名表",
+            "学历学位证明",
+            "党员证明",
+            "工作经历证明",
+            "近期照片",
+            "成绩单"
+          ],
+          "evidence": {
+            "报名表": "1.《广东省事业单位公开招聘人员报名表》；",
+            "学历学位证明": "4.毕业证、学位证书（PDF格式，毕业证、学位证书各1个文件，港澳台学习、国外留学人员还需提供教育部中国留学服务中心国（境）外学历、学位认证书、成绩单）；",
+            "党员证明": "（1）党员证明材料（例如，组织关系隶属的党组织出具的证明等）；",
+            "工作经历证明": "（3）岗位需求表中对相关工作经历有要求的，应聘人员需提交劳动合同、社保缴纳证明和岗位要求的工作经历证明材料；",
+            "近期照片": "2.本人彩色证件照（JPEG或JPG格式）；",
+            "成绩单": "4.毕业证、学位证书（PDF格式，毕业证、学位证书各1个文件，港澳台学习、国外留学人员还需提供教育部中国留学服务中心国（境）外学历、学位认证书、成绩单）；"
+          }
+        }
+      }
+    },
+    "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-16T00:50:48+08:00",
+      "fields": {
+        "registrationStart": "2026-12-28",
+        "registrationEnd": "2026-12-28",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "四、招聘办法 （一）报名时间 自公告发布之日起至2026年12月28日17：00止",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [
+            "宣传文化",
+            "新媒体"
+          ],
+          "majorTags": [
+            "中国语言文学"
+          ],
+          "qualificationTags": [
+            "硕士",
+            "应届",
+            "中共党员"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "宣传文化": "（4）统筹全渠道媒体对接与名录库运维，跟踪分析传播数据优化宣传策略，招募平台达人拓展本馆品牌传播边界与公众影响力；",
+            "新媒体": "（1）负责博物馆全平台官微新媒体账号图文短视频编辑发布，完成馆内活动摄录、归档与短视频剪辑，搭建维护馆内统一影像素材库；",
+            "中国语言文学": "（1）38周岁及以下（1988年11月之后出生），大学本科学历，学士及以上学位，本科专业：汉语言文学（050101）、新闻学（050301）、传播学（050304）、网络与新媒体（050306T）；",
+            "硕士": "（1）38周岁及以下（1988年11月之后出生），研究生学历，硕士及以上学位，研究生专业：设计（1357）、设计学（1370）；",
+            "应届": "（2）外省市户籍非应届毕业人员还需提交一年以上且在有效期内的上海市居住证，2026年应届毕业生或根据相关规定可视作为应届毕业生的外省市人员无需提交。",
+            "中共党员": "（2）中共党员；"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [
+            "网上报名"
+          ],
+          "materialTags": [
+            "学信网证明",
+            "个人简历"
+          ],
+          "evidence": {
+            "网上报名": "本次报名采取网上报名方式进行，请关注“东方文化人才”微信公众号，点击“人才考试”菜单栏，选择“公开招聘考试”进入报名系统，为保证及时获取报名审核结果及后续相关通知，请允许报名小程序的“通知发送功能”。",
+            "学信网证明": "（1）国内院校毕业人员：《教育部学历证书电子注册备案表》（详见“学信网”），并同时提供所有学历证明、学位证明；",
+            "个人简历": "1.为提高报名成功率，建议应聘人员先行检查报名系统中个人简历完整性及相关证明材料是否已全部上传成功，确认无误后再点击报名。"
           }
         }
       }

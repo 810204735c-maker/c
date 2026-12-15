@@ -1,7 +1,123 @@
 {
-  "generatedAt": "2026-12-14T18:50:03+08:00",
-  "total": 64,
+  "generatedAt": "2026-12-16T00:50:48+08:00",
+  "total": 62,
   "jobs": [
+    {
+      "id": "4bea718bf4621a3b",
+      "title": "广东交通职业技术学院2026年第三批公开招聘事业单位工作人员公告",
+      "url": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4993671.html",
+      "source": "广东省事业单位招聘公告",
+      "collector": "广东省事业单位招聘公告",
+      "publishedAt": "2026-12-15",
+      "dateEstimated": false,
+      "category": "事业单位",
+      "location": "广东",
+      "audience": "不限",
+      "registrationStart": null,
+      "registrationEnd": null,
+      "deadlineConfidence": "unknown",
+      "deadlineEvidence": "",
+      "deadline": null,
+      "summary": "2026-12-15",
+      "official": true,
+      "collectedAt": "2026-12-16T00:50:48+08:00",
+      "profileHints": {
+        "schemaVersion": 3,
+        "roleTags": [
+          "高校行政"
+        ],
+        "majorTags": [],
+        "qualificationTags": [
+          "应届"
+        ],
+        "englishRequirements": [],
+        "graduateYears": [],
+        "evidence": {
+          "高校行政": "（2）报考辅导员岗位的应聘人员须提交学生干部经历证明（具体要求详见岗位表）；",
+          "应届": "2026年应届毕业生和社会上具有国家承认学历的人员。"
+        }
+      },
+      "applicationHints": {
+        "schemaVersion": 1,
+        "methods": [],
+        "materialTags": [
+          "报名表",
+          "学历学位证明",
+          "党员证明",
+          "工作经历证明",
+          "近期照片",
+          "成绩单"
+        ],
+        "evidence": {
+          "报名表": "1.《广东省事业单位公开招聘人员报名表》；",
+          "学历学位证明": "4.毕业证、学位证书（PDF格式，毕业证、学位证书各1个文件，港澳台学习、国外留学人员还需提供教育部中国留学服务中心国（境）外学历、学位认证书、成绩单）；",
+          "党员证明": "（1）党员证明材料（例如，组织关系隶属的党组织出具的证明等）；",
+          "工作经历证明": "（3）岗位需求表中对相关工作经历有要求的，应聘人员需提交劳动合同、社保缴纳证明和岗位要求的工作经历证明材料；",
+          "近期照片": "2.本人彩色证件照（JPEG或JPG格式）；",
+          "成绩单": "4.毕业证、学位证书（PDF格式，毕业证、学位证书各1个文件，港澳台学习、国外留学人员还需提供教育部中国留学服务中心国（境）外学历、学位认证书、成绩单）；"
+        }
+      }
+    },
+    {
+      "id": "57f23583292b385d",
+      "title": "上海市历史博物馆（上海革命历史博物馆）2026年公开招聘工作人员公告",
+      "url": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+      "source": "上海市事业单位招聘公告",
+      "collector": "上海市事业单位招聘公告",
+      "publishedAt": "2026-12-15",
+      "dateEstimated": false,
+      "category": "事业单位",
+      "location": "上海",
+      "audience": "不限",
+      "registrationStart": "2026-12-28",
+      "registrationEnd": "2026-12-28",
+      "deadlineConfidence": "high",
+      "deadlineEvidence": "四、招聘办法 （一）报名时间 自公告发布之日起至2026年12月28日17：00止",
+      "deadline": "2026-12-28",
+      "summary": "2026-12-15",
+      "official": true,
+      "collectedAt": "2026-12-16T00:50:48+08:00",
+      "profileHints": {
+        "schemaVersion": 3,
+        "roleTags": [
+          "宣传文化",
+          "新媒体"
+        ],
+        "majorTags": [
+          "中国语言文学"
+        ],
+        "qualificationTags": [
+          "硕士",
+          "应届",
+          "中共党员"
+        ],
+        "englishRequirements": [],
+        "graduateYears": [],
+        "evidence": {
+          "宣传文化": "（4）统筹全渠道媒体对接与名录库运维，跟踪分析传播数据优化宣传策略，招募平台达人拓展本馆品牌传播边界与公众影响力；",
+          "新媒体": "（1）负责博物馆全平台官微新媒体账号图文短视频编辑发布，完成馆内活动摄录、归档与短视频剪辑，搭建维护馆内统一影像素材库；",
+          "中国语言文学": "（1）38周岁及以下（1988年11月之后出生），大学本科学历，学士及以上学位，本科专业：汉语言文学（050101）、新闻学（050301）、传播学（050304）、网络与新媒体（050306T）；",
+          "硕士": "（1）38周岁及以下（1988年11月之后出生），研究生学历，硕士及以上学位，研究生专业：设计（1357）、设计学（1370）；",
+          "应届": "（2）外省市户籍非应届毕业人员还需提交一年以上且在有效期内的上海市居住证，2026年应届毕业生或根据相关规定可视作为应届毕业生的外省市人员无需提交。",
+          "中共党员": "（2）中共党员；"
+        }
+      },
+      "applicationHints": {
+        "schemaVersion": 1,
+        "methods": [
+          "网上报名"
+        ],
+        "materialTags": [
+          "学信网证明",
+          "个人简历"
+        ],
+        "evidence": {
+          "网上报名": "本次报名采取网上报名方式进行，请关注“东方文化人才”微信公众号，点击“人才考试”菜单栏，选择“公开招聘考试”进入报名系统，为保证及时获取报名审核结果及后续相关通知，请允许报名小程序的“通知发送功能”。",
+          "学信网证明": "（1）国内院校毕业人员：《教育部学历证书电子注册备案表》（详见“学信网”），并同时提供所有学历证明、学位证明；",
+          "个人简历": "1.为提高报名成功率，建议应聘人员先行检查报名系统中个人简历完整性及相关证明材料是否已全部上传成功，确认无误后再点击报名。"
+        }
+      }
+    },
     {
       "id": "84d1e3b7fdc02300",
       "title": "首都医科大学附属北京中医医院面向2027年度应届毕业生（含社会人员）公开招聘公告",
@@ -20,7 +136,7 @@
       "deadline": "2026-12-27",
       "summary": "2026-12-14",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -65,7 +181,7 @@
       "deadline": "2026-12-23",
       "summary": "2026-12-14",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -113,7 +229,7 @@
       "deadline": "2026-12-23",
       "summary": "2026-12-11",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -159,7 +275,7 @@
       "deadline": null,
       "summary": "2026-12-10",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "b577579108ca0815",
@@ -179,7 +295,7 @@
       "deadline": "2026-12-18",
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -227,7 +343,7 @@
       "deadline": null,
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -276,7 +392,7 @@
       "deadline": "2026-12-20",
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -325,7 +441,7 @@
       "deadline": "2027-02-26",
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -357,7 +473,7 @@
       "deadline": "2026-12-20",
       "summary": "[12-08]",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -400,7 +516,7 @@
       "deadline": null,
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -430,7 +546,7 @@
       "deadline": "2026-12-17",
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -460,7 +576,7 @@
       "deadline": "2026-12-16",
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -514,7 +630,7 @@
       "deadline": null,
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "d55fa3254f29d645",
@@ -534,7 +650,7 @@
       "deadline": null,
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "b3fdafbfa55115a4",
@@ -554,7 +670,7 @@
       "deadline": "2026-12-21",
       "summary": "2026-12-07 var NowChnl = '事业单位公开招聘'; var ParNowChnl='信息公开栏目'; var GparNowChnl='事业单位公开招聘'; document.getElementById(NowChnl).className = \"nav_li\"; document.getElementById(ParNowChnl)",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -597,7 +713,7 @@
       "deadline": null,
       "summary": "[12-07]",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "26d09c150c49e544",
@@ -617,7 +733,7 @@
       "deadline": "2026-12-21",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -660,7 +776,7 @@
       "deadline": "2026-12-31",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -693,102 +809,6 @@
       }
     },
     {
-      "id": "726d9bc248be94a2",
-      "title": "上海市青少年活动中心（上海市青年发展服务中心）2026年度工作人员公开招聘（第二批）公告",
-      "url": "https://rsj.sh.gov.cn/tzpgg_17408/20261202/t0035_1445032.html",
-      "source": "上海市事业单位招聘公告",
-      "collector": "上海市事业单位招聘公告",
-      "publishedAt": "2026-12-04",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "上海",
-      "audience": "不限",
-      "registrationStart": "2026-12-14",
-      "registrationEnd": "2026-12-14",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "报名时间从即日起至2026年12月14日止",
-      "deadline": "2026-12-14",
-      "summary": "2026-12-04",
-      "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [],
-        "majorTags": [],
-        "qualificationTags": [
-          "应届",
-          "教师资格证"
-        ],
-        "englishRequirements": [],
-        "graduateYears": [],
-        "evidence": {
-          "应届": "3.非应届毕业生的外省市社会人员，须持有上海市居住证（在有效期内）一年以上，计算截止时间为2026年12月31日。",
-          "教师资格证": "报名表》）（下载附件2），连同个人简历、近期免冠正面证件电子照片、身份证（正反面）、居住证（正反面）、学历（学位）证书、教师资格证书、专业技术职称证明、学历验证报告、其他相关资格证书等材料，发送至电子邮箱：hdzxzzrsb@shqzx.c"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [],
-        "materialTags": [
-          "报名表",
-          "个人简历",
-          "资格证书",
-          "近期照片"
-        ],
-        "evidence": {
-          "报名表": "和社会保障局网站或市青少年活动中心微信公众号招聘公告内下载并填写《上海市青少年活动中心（上海市青年发展服务中心）应聘人员报名表》（以下简称《报名表》）（下载附件2），连同个人简历、近期免冠正面证件电子照片、身份证（正反面）、居住证（正反面）",
-          "个人简历": "告内下载并填写《上海市青少年活动中心（上海市青年发展服务中心）应聘人员报名表》（以下简称《报名表》）（下载附件2），连同个人简历、近期免冠正面证件电子照片、身份证（正反面）、居住证（正反面）、学历（学位）证书、教师资格证书、专业技术职称证明",
-          "资格证书": "报名表》）（下载附件2），连同个人简历、近期免冠正面证件电子照片、身份证（正反面）、居住证（正反面）、学历（学位）证书、教师资格证书、专业技术职称证明、学历验证报告、其他相关资格证书等材料，发送至电子邮箱：hdzxzzrsb@shqzx.c",
-          "近期照片": "填写《上海市青少年活动中心（上海市青年发展服务中心）应聘人员报名表》（以下简称《报名表》）（下载附件2），连同个人简历、近期免冠正面证件电子照片、身份证（正反面）、居住证（正反面）、学历（学位）证书、教师资格证书、专业技术职称证明、学历验证"
-        }
-      }
-    },
-    {
-      "id": "924a965c6230ee54",
-      "title": "上海市中医医院工作人员公开招聘公告",
-      "url": "https://rsj.sh.gov.cn/tzpgg_17408/20261201/t0035_1445008.html",
-      "source": "上海市事业单位招聘公告",
-      "collector": "上海市事业单位招聘公告",
-      "publishedAt": "2026-12-04",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "上海",
-      "audience": "不限",
-      "registrationStart": null,
-      "registrationEnd": "2026-12-14",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "报名截止时间：2026年12月14日",
-      "deadline": "2026-12-14",
-      "summary": "2026-12-04",
-      "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [],
-        "majorTags": [],
-        "qualificationTags": [
-          "硕士"
-        ],
-        "englishRequirements": [],
-        "graduateYears": [],
-        "evidence": {
-          "硕士": "4.科研岗位：具有硕士研究生以上学历或学位，临床医学、生命科学、免疫学等相关专业，有强烈的事业心和奉献精神，具备团队合作能力，有三甲医院类似工作经历者优先考虑。"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [],
-        "materialTags": [
-          "个人简历",
-          "资格证书"
-        ],
-        "evidence": {
-          "个人简历": "应聘者请将个人简历、学历学位、职称资格、科研论文等材料发送人力资源部邮箱：szyrsc2019@163.com。",
-          "资格证书": "3. 医技岗位：具有医疗技术相关专业研究生学历或学位，持有相应专业技术资格证书，独立工作能力强，有良好的沟通能力、团队协作精神，有三甲医院工作经历者优先考虑。"
-        }
-      }
-    },
-    {
       "id": "a3845976430ef5c9",
       "title": "上海世界技能博物馆公开招聘工作人员公告",
       "url": "https://rsj.sh.gov.cn/tzpgg_17408/20261204/t0035_1445051.html",
@@ -806,7 +826,7 @@
       "deadline": "2026-12-17",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [
@@ -841,7 +861,7 @@
       "deadline": null,
       "summary": "2026-12-03",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -897,67 +917,7 @@
       "deadline": null,
       "summary": "[12-03]",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
-    },
-    {
-      "id": "b96f7bdcfabc451a",
-      "title": "上海师范大学公开招聘工作人员公告",
-      "url": "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444959.html",
-      "source": "上海市事业单位招聘公告",
-      "collector": "上海市事业单位招聘公告",
-      "publishedAt": "2026-12-03",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "上海",
-      "audience": "不限",
-      "registrationStart": null,
-      "registrationEnd": "2026-12-15",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "报名时间自即日起至2026年12月15日17:00截止",
-      "deadline": "2026-12-15",
-      "summary": "2026-12-03",
-      "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [
-          "高校行政"
-        ],
-        "majorTags": [],
-        "qualificationTags": [
-          "硕士",
-          "应届",
-          "中共党员"
-        ],
-        "englishRequirements": [],
-        "graduateYears": [],
-        "evidence": {
-          "高校行政": "专职辅导员岗位",
-          "硕士": "（2）学历：研究生毕业（含应届毕业生），具有硕士及以上学位，海外学历须通过教育部认证。",
-          "应届": "（2）学历：研究生毕业（含应届毕业生），具有硕士及以上学位，海外学历须通过教育部认证。",
-          "中共党员": "（1）政治面貌：中共党员。"
-        }
-      }
-    },
-    {
-      "id": "a1e66a0b88ececb8",
-      "title": "上海交通大学医学院2026年工作人员公开招聘公告（三）",
-      "url": "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444960.html",
-      "source": "上海市事业单位招聘公告",
-      "collector": "上海市事业单位招聘公告",
-      "publishedAt": "2026-12-03",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "上海",
-      "audience": "不限",
-      "registrationStart": "2026-12-15",
-      "registrationEnd": "2026-12-15",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "报名时间: 即日起至2026年12月15日",
-      "deadline": "2026-12-15",
-      "summary": "2026-12-03",
-      "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "ed4d5b03c61f42d0",
@@ -977,7 +937,7 @@
       "deadline": null,
       "summary": "2026-12-01",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1022,7 +982,7 @@
       "deadline": null,
       "summary": "2026-12-01",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1054,7 +1014,7 @@
       "deadline": null,
       "summary": "2026-12-01",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1100,7 +1060,7 @@
       "deadline": null,
       "summary": "[11-30]",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "e70e4576c22691a7",
@@ -1120,7 +1080,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1177,7 +1137,7 @@
       "deadline": null,
       "summary": "2026-11-27",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "fe3680fbcce8f5cd",
@@ -1197,7 +1157,7 @@
       "deadline": null,
       "summary": "2026-11-26",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "4758871e9c5d8eaf",
@@ -1217,7 +1177,7 @@
       "deadline": null,
       "summary": "2026-11-26",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "1fbc73a2470788e2",
@@ -1237,7 +1197,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1289,7 +1249,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "4f21d99f930be898",
@@ -1309,7 +1269,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "f172fb72b01e9160",
@@ -1329,7 +1289,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "759121aa45648c10",
@@ -1349,7 +1309,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "af1946d32fa08693",
@@ -1369,7 +1329,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "73335931eb55cfeb",
@@ -1389,7 +1349,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "c6d26ec4b04fdc48",
@@ -1409,7 +1369,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "67b9c915f5b7918b",
@@ -1429,7 +1389,7 @@
       "deadline": null,
       "summary": "2026-11-20",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "bddb90a29e3c8b5c",
@@ -1449,7 +1409,7 @@
       "deadline": null,
       "summary": "[11-19]",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1481,7 +1441,7 @@
       "deadline": null,
       "summary": "2026-11-19",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "6b714145199ed5e8",
@@ -1501,7 +1461,7 @@
       "deadline": "2027-12-31",
       "summary": "2026-11-17",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1547,7 +1507,7 @@
       "deadline": "2026-12-31",
       "summary": "2026-11-16",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1582,7 +1542,7 @@
       "deadline": null,
       "summary": "[11-12]",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1618,7 +1578,7 @@
       "deadline": null,
       "summary": "[11-10]",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "48d01f4dc3c8d4b7",
@@ -1638,7 +1598,7 @@
       "deadline": null,
       "summary": "[11-09]",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1671,7 +1631,7 @@
       "deadline": null,
       "summary": "[11-06]",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "bd600f20ca54a0af",
@@ -1691,7 +1651,7 @@
       "deadline": null,
       "summary": "[11-05]",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1724,7 +1684,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1777,7 +1737,7 @@
       "deadline": null,
       "summary": "[11-04] var purl=\"../../../n2588035/n2588325/n2588350/index_7325475\" var org= jQuery(\"#comp_7325475\").html(); function goPub(uu){ if(pageName==maxPageNum) { pageName=0;} if(pageNam",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00"
+      "collectedAt": "2026-12-16T00:50:48+08:00"
     },
     {
       "id": "1ed644056604304a",
@@ -1797,7 +1757,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1856,7 +1816,7 @@
       "deadline": "2028-05-31",
       "summary": "能建绿色氢氨新能源（松原）有限公司（以下简称松原公司）是中能建氢能源有限公司（以下简称氢能公司）的控... 16 2026.10 10-16",
       "official": false,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1899,7 +1859,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1958,7 +1918,7 @@
       "deadline": "2027-10-08",
       "summary": "能建绿氢新能源（松原）有限公司（以下简称松原绿氢公司）是中能建氢能源有限公司（以下简称氢能公司）的控... 27 2026.04 04-27",
       "official": false,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1988,7 +1948,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -2050,7 +2010,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -2104,7 +2064,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -2156,7 +2116,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -2205,7 +2165,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -2263,7 +2223,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -2322,7 +2282,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-14T18:50:03+08:00",
+      "collectedAt": "2026-12-16T00:50:48+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -2447,12 +2407,12 @@
     {
       "name": "广东省事业单位招聘公告",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "name": "上海市事业单位招聘公告",
       "status": "ok",
-      "count": 13
+      "count": 10
     }
   ]
 }
