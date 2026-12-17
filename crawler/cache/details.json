@@ -17820,6 +17820,45 @@
           "evidence": {}
         }
       }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261217_4997882.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-17T11:18:09+08:00",
+      "fields": {
+        "registrationStart": "2026-12-18",
+        "registrationEnd": "2027-01-08",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "三、招聘流程 （一）网上报名及资格初审 1.报名时间：2026年12月18日（星期五）至2027年1月8日（星期五）17:30",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "教师资格证"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "教师资格证": "应聘学校+应聘岗位名称”命名发送至招聘邮箱（jywrsk@bjhr.gov.cn）：报名表（附件2），身份证，户口簿，国家承认的学历证书、学位证书，教师资格证，符合岗位报名条件的相关证明材料，与教育教学相关的获奖证书及科研成果等材料扫描件。"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [
+            "网上报名"
+          ],
+          "materialTags": [
+            "报名表",
+            "资格证书"
+          ],
+          "evidence": {
+            "网上报名": "（一）网上报名及资格初审",
+            "报名表": "外，考生还应将以下报名材料以“姓名+应聘学校+应聘岗位名称”命名发送至招聘邮箱（jywrsk@bjhr.gov.cn）：报名表（附件2），身份证，户口簿，国家承认的学历证书、学位证书，教师资格证，符合岗位报名条件的相关证明材料，与教育教学相",
+            "资格证书": "应聘学校+应聘岗位名称”命名发送至招聘邮箱（jywrsk@bjhr.gov.cn）：报名表（附件2），身份证，户口簿，国家承认的学历证书、学位证书，教师资格证，符合岗位报名条件的相关证明材料，与教育教学相关的获奖证书及科研成果等材料扫描件。"
+          }
+        }
+      }
     }
   }
 }
