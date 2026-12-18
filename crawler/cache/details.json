@@ -15419,7 +15419,7 @@
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261103_34093826.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-09T15:43:01+08:00",
+      "fetchedAt": "2026-12-18T10:27:51+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -15469,7 +15469,7 @@
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261103_34093834.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-09T15:43:01+08:00",
+      "fetchedAt": "2026-12-18T10:27:51+08:00",
       "fields": {
         "registrationStart": "2026-11-02",
         "registrationEnd": "2026-11-10",
@@ -15649,44 +15649,9 @@
       }
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202609/t20260930_34075233.html": {
-      "status": "ok",
-      "fetchedAt": "2026-12-09T15:43:01+08:00",
-      "fields": {
-        "registrationStart": "2026-12-31",
-        "registrationEnd": "2026-12-31",
-        "deadlineConfidence": "high",
-        "deadlineEvidence": "(二)报名 1.报名时间 自公告发布之日至2026年12月31日",
-        "registrationWindowSchemaVersion": 3,
-        "profileHints": {
-          "schemaVersion": 3,
-          "roleTags": [],
-          "majorTags": [],
-          "qualificationTags": [],
-          "englishRequirements": [],
-          "graduateYears": [
-            "2026"
-          ],
-          "evidence": {
-            "2026届": "2.在读高校学生(指2027年及以后毕业的毕业生,2026届毕业生可根据条件报考);"
-          }
-        },
-        "applicationHints": {
-          "schemaVersion": 1,
-          "methods": [],
-          "materialTags": [
-            "报名表",
-            "学历学位证明",
-            "学信网证明",
-            "工作经历证明"
-          ],
-          "evidence": {
-            "报名表": "(1)请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》(见附件2),须在承诺栏手写签名;",
-            "学历学位证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及其他相关证明材料原件;",
-            "学信网证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及其他相关证明材料原件;",
-            "工作经历证明": "(4)招聘岗位明确要求有工作经历的,应聘人员须提供工作经历证明(加盖工作单位公章或人事部门公章);"
-          }
-        }
-      }
+      "status": "error",
+      "fetchedAt": "2026-12-18T10:27:51+08:00",
+      "error": "timed out"
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202609/t20260918_34067702.html": {
       "status": "ok",
@@ -15740,7 +15705,7 @@
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202609/t20260918_34067699.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-09T15:43:01+08:00",
+      "fetchedAt": "2026-12-18T10:27:51+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -15782,43 +15747,9 @@
       }
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202609/t20260902_34055310.html": {
-      "status": "ok",
-      "fetchedAt": "2026-12-09T15:43:01+08:00",
-      "fields": {
-        "registrationStart": null,
-        "registrationEnd": null,
-        "deadlineConfidence": "unknown",
-        "deadlineEvidence": "",
-        "registrationWindowSchemaVersion": 3,
-        "profileHints": {
-          "schemaVersion": 3,
-          "roleTags": [],
-          "majorTags": [],
-          "qualificationTags": [
-            "工作经历"
-          ],
-          "englishRequirements": [],
-          "graduateYears": [],
-          "evidence": {
-            "工作经历": "3.具有2年以上基层工作经历和2年以上公务员（或参照公务员法管理机关、单位工作人员）工作经历（含试用期）。"
-          }
-        },
-        "applicationHints": {
-          "schemaVersion": 1,
-          "methods": [
-            "网上报名"
-          ],
-          "materialTags": [
-            "身份证",
-            "学历学位证明"
-          ],
-          "evidence": {
-            "网上报名": "报名人员应将审核盖章后的《报名推荐表》制作成电子文档（扫描或拍摄，电子文档须处理为jpg格式），上传至网上报名系统。",
-            "身份证": "复审材料包括本人身份证、准考证、《报名推荐表》原件、学历学位证书原件等。",
-            "学历学位证明": "复审材料包括本人身份证、准考证、《报名推荐表》原件、学历学位证书原件等。"
-          }
-        }
-      }
+      "status": "error",
+      "fetchedAt": "2026-12-18T10:27:51+08:00",
+      "error": "timed out"
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202608/t20260812_34043691.html": {
       "status": "ok",
@@ -16573,51 +16504,13 @@
       }
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261130_34114731.html": {
-      "status": "ok",
-      "fetchedAt": "2026-12-09T15:43:01+08:00",
-      "fields": {
-        "registrationStart": "2026-12-31",
-        "registrationEnd": "2026-12-31",
-        "deadlineConfidence": "high",
-        "deadlineEvidence": "（二）报名 1.报名时间 自公告发布之日至2026年12月31日",
-        "registrationWindowSchemaVersion": 3,
-        "profileHints": {
-          "schemaVersion": 3,
-          "roleTags": [],
-          "majorTags": [],
-          "qualificationTags": [
-            "应届"
-          ],
-          "englishRequirements": [],
-          "graduateYears": [
-            "2026"
-          ],
-          "evidence": {
-            "应届": "（4）招聘岗位对专业研究方向有要求的，毕业证专业与岗位要求专业一致的无需提供专业证明材料，暂未发放毕业证的应届毕业生及所学专业为上一级学科的应聘人员须提供就读学校出具的专业证明材料（导师签字且毕业学院盖章）；",
-            "2026届": "2.在读高校学生（指2027年及以后毕业的毕业生，2026届毕业生可根据条件报考）；"
-          }
-        },
-        "applicationHints": {
-          "schemaVersion": 1,
-          "methods": [],
-          "materialTags": [
-            "报名表",
-            "学历学位证明",
-            "学信网证明",
-            "就业推荐表"
-          ],
-          "evidence": {
-            "报名表": "（1）请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》（见附件2），须在承诺栏手写签名；",
-            "学历学位证明": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；",
-            "学信网证明": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；",
-            "就业推荐表": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；"
-          }
-        }
-      }
+      "status": "error",
+      "fetchedAt": "2026-12-18T10:27:51+08:00",
+      "error": "timed out"
     },
     "https://www.tsinghua.edu.cn/rsc/info/1044/2032.htm": {
       "status": "ok",
-      "fetchedAt": "2026-12-10T19:19:36+08:00",
+      "fetchedAt": "2026-12-18T10:27:51+08:00",
       "fields": {
         "registrationStart": "2026-12-13",
         "registrationEnd": "2026-12-13",
@@ -17493,7 +17386,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261209_602770.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-10T19:19:36+08:00",
+      "fetchedAt": "2026-12-18T10:27:51+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -17519,7 +17412,7 @@
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261208/t0035_1445107.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-10T19:19:36+08:00",
+      "fetchedAt": "2026-12-18T10:27:51+08:00",
       "fields": {
         "registrationStart": "2027-02-26",
         "registrationEnd": "2027-02-26",
@@ -17856,6 +17749,46 @@
             "网上报名": "（一）网上报名及资格初审",
             "报名表": "外，考生还应将以下报名材料以“姓名+应聘学校+应聘岗位名称”命名发送至招聘邮箱（jywrsk@bjhr.gov.cn）：报名表（附件2），身份证，户口簿，国家承认的学历证书、学位证书，教师资格证，符合岗位报名条件的相关证明材料，与教育教学相",
             "资格证书": "应聘学校+应聘岗位名称”命名发送至招聘邮箱（jywrsk@bjhr.gov.cn）：报名表（附件2），身份证，户口簿，国家承认的学历证书、学位证书，教师资格证，符合岗位报名条件的相关证明材料，与教育教学相关的获奖证书及科研成果等材料扫描件。"
+          }
+        }
+      }
+    },
+    "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4995086.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-18T10:27:51+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "2026年应届毕业生和社会上具有国家承认学历的人员。"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "学历学位证明",
+            "工作经历证明",
+            "近期照片",
+            "成绩单"
+          ],
+          "evidence": {
+            "学历学位证明": "3.毕业证、学位证书（PDF格式，毕业证、学位证书各1个文件，国（境）外留学回国人员还需提供教育部留学服务中心国（境）外学历、学位认证书）；",
+            "工作经历证明": "医师、护士执业证，医师规范化培训证，专业技术职称证书，工作经历证明材料。",
+            "近期照片": "1.本人彩色证件照（JPEG或JPG格式）；",
+            "成绩单": "列入专业目录（没有专业代码）的，可选择招聘专业中相近专业报考，所学专业必修课程须与报考岗位要求的专业主要课程基本一致，并在资格审核时提供毕业证书、所学专业课程成绩单（须教务处盖章）、院校出具的课程对比情况说明及毕业院校设置专业的依据等材料。"
           }
         }
       }

@@ -1,7 +1,56 @@
 {
-  "generatedAt": "2026-12-17T11:18:09+08:00",
-  "total": 61,
+  "generatedAt": "2026-12-18T10:27:51+08:00",
+  "total": 60,
   "jobs": [
+    {
+      "id": "048a2dd95479a462",
+      "title": "广东省退役军人事务厅直属事业单位2026年公开招聘工作人员公告",
+      "url": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4995086.html",
+      "source": "广东省事业单位招聘公告",
+      "collector": "广东省事业单位招聘公告",
+      "publishedAt": "2026-12-17",
+      "dateEstimated": false,
+      "category": "事业单位",
+      "location": "广东",
+      "audience": "不限",
+      "registrationStart": null,
+      "registrationEnd": null,
+      "deadlineConfidence": "unknown",
+      "deadlineEvidence": "",
+      "deadline": null,
+      "summary": "2026-12-17",
+      "official": true,
+      "collectedAt": "2026-12-18T10:27:51+08:00",
+      "profileHints": {
+        "schemaVersion": 3,
+        "roleTags": [],
+        "majorTags": [],
+        "qualificationTags": [
+          "应届"
+        ],
+        "englishRequirements": [],
+        "graduateYears": [],
+        "evidence": {
+          "应届": "2026年应届毕业生和社会上具有国家承认学历的人员。"
+        }
+      },
+      "applicationHints": {
+        "schemaVersion": 1,
+        "methods": [],
+        "materialTags": [
+          "学历学位证明",
+          "工作经历证明",
+          "近期照片",
+          "成绩单"
+        ],
+        "evidence": {
+          "学历学位证明": "3.毕业证、学位证书（PDF格式，毕业证、学位证书各1个文件，国（境）外留学回国人员还需提供教育部留学服务中心国（境）外学历、学位认证书）；",
+          "工作经历证明": "医师、护士执业证，医师规范化培训证，专业技术职称证书，工作经历证明材料。",
+          "近期照片": "1.本人彩色证件照（JPEG或JPG格式）；",
+          "成绩单": "列入专业目录（没有专业代码）的，可选择招聘专业中相近专业报考，所学专业必修课程须与报考岗位要求的专业主要课程基本一致，并在资格审核时提供毕业证书、所学专业课程成绩单（须教务处盖章）、院校出具的课程对比情况说明及毕业院校设置专业的依据等材料。"
+        }
+      }
+    },
     {
       "id": "848a2d86eed71d37",
       "title": "北京市怀柔区教育委员会所属事业单位2026年第二批面向全国公开招聘教育人才公告",
@@ -20,7 +69,7 @@
       "deadline": "2027-01-08",
       "summary": "2026-12-17",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -68,7 +117,7 @@
       "deadline": "2026-12-29",
       "summary": "2026-12-16",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -113,7 +162,7 @@
       "deadline": null,
       "summary": "[12-16]",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "4bea718bf4621a3b",
@@ -133,7 +182,7 @@
       "deadline": null,
       "summary": "2026-12-15",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -189,7 +238,7 @@
       "deadline": "2026-12-28",
       "summary": "2026-12-15",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -249,7 +298,7 @@
       "deadline": "2026-12-27",
       "summary": "2026-12-14",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -294,7 +343,7 @@
       "deadline": "2026-12-23",
       "summary": "2026-12-14",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -342,7 +391,7 @@
       "deadline": "2026-12-23",
       "summary": "2026-12-11",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -388,7 +437,7 @@
       "deadline": null,
       "summary": "2026-12-10",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "b577579108ca0815",
@@ -408,7 +457,7 @@
       "deadline": "2026-12-18",
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -456,7 +505,7 @@
       "deadline": null,
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -505,7 +554,7 @@
       "deadline": "2026-12-20",
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -554,7 +603,7 @@
       "deadline": "2027-02-26",
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -586,7 +635,7 @@
       "deadline": "2026-12-20",
       "summary": "[12-08]",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -629,7 +678,7 @@
       "deadline": null,
       "summary": "2026-12-07 var NowChnl = '事业单位公开招聘'; var ParNowChnl='信息公开栏目'; var GparNowChnl='事业单位公开招聘'; document.getElementById(NowChnl).className = \"nav_li\"; document.getElementById(ParNowChnl)",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -659,7 +708,7 @@
       "deadline": null,
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "d55fa3254f29d645",
@@ -679,7 +728,7 @@
       "deadline": null,
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "46f5598438f370a3",
@@ -699,7 +748,7 @@
       "deadline": null,
       "summary": "[12-07]",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "26d09c150c49e544",
@@ -719,7 +768,7 @@
       "deadline": "2026-12-21",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -762,7 +811,7 @@
       "deadline": "2026-12-31",
       "summary": "2026-12-04",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -795,41 +844,6 @@
       }
     },
     {
-      "id": "a3845976430ef5c9",
-      "title": "上海世界技能博物馆公开招聘工作人员公告",
-      "url": "https://rsj.sh.gov.cn/tzpgg_17408/20261204/t0035_1445051.html",
-      "source": "上海市事业单位招聘公告",
-      "collector": "上海市事业单位招聘公告",
-      "publishedAt": "2026-12-04",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "上海",
-      "audience": "不限",
-      "registrationStart": "2026-12-17",
-      "registrationEnd": "2026-12-17",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "三、招聘办法 （一）报名时间 自公告发布之日起至2026年12月17日17∶00止",
-      "deadline": "2026-12-17",
-      "summary": "2026-12-04",
-      "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [
-          "网上报名"
-        ],
-        "materialTags": [
-          "学信网证明",
-          "作品材料"
-        ],
-        "evidence": {
-          "网上报名": "本次报名采取网上报名方式进行，请关注“东方文化人才”微信公众号，点击“人才考试”菜单栏，选择“公开招聘考试”进入报名系统。",
-          "学信网证明": "（1）国内院校毕业人员：《教育部学历证书电子注册备案表》（详见“学信网”），并同时提供所有学历证明、学位证明。",
-          "作品材料": "应聘人员如有博士后科研项目经历，请撰写一份相关项目的简介或说明（包括项目课题方向、项目周期、成果应用等内容，以PDF格式上传），并提交“博士后研究人员进站备案证明” 或“博士后证书”（请上传至报名系统中“电子文件”的“作品集”项）。"
-        }
-      }
-    },
-    {
       "id": "6837b8b7c1084629",
       "title": "广东实验中学2026年公开招聘工作人员（第二批）公告",
       "url": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4989075.html",
@@ -847,7 +861,7 @@
       "deadline": null,
       "summary": "2026-12-03",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -903,7 +917,7 @@
       "deadline": null,
       "summary": "[12-03]",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "ed4d5b03c61f42d0",
@@ -923,7 +937,7 @@
       "deadline": null,
       "summary": "2026-12-01",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -968,7 +982,7 @@
       "deadline": null,
       "summary": "2026-12-01",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1000,7 +1014,7 @@
       "deadline": null,
       "summary": "2026-12-01",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1029,6 +1043,26 @@
       }
     },
     {
+      "id": "b3ded6304c34c6f0",
+      "title": "中国融通集团2026年社会招聘",
+      "url": "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36256596/content.html",
+      "source": "国务院国资委",
+      "collector": "国务院国资委招聘",
+      "publishedAt": "2026-11-30",
+      "dateEstimated": false,
+      "category": "央国企",
+      "location": "全国",
+      "audience": "社会",
+      "registrationStart": null,
+      "registrationEnd": null,
+      "deadlineConfidence": "unknown",
+      "deadlineEvidence": "",
+      "deadline": null,
+      "summary": "[11-30]",
+      "official": true,
+      "collectedAt": "2026-12-18T10:27:51+08:00"
+    },
+    {
       "id": "e70e4576c22691a7",
       "title": "2026-11-30 湖南科技职业学院2026年公开招聘公告",
       "url": "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261130_34114735.html",
@@ -1046,7 +1080,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-16T00:50:48+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1086,26 +1120,6 @@
       }
     },
     {
-      "id": "b3ded6304c34c6f0",
-      "title": "中国融通集团2026年社会招聘",
-      "url": "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36256596/content.html",
-      "source": "国务院国资委",
-      "collector": "国务院国资委招聘",
-      "publishedAt": "2026-11-30",
-      "dateEstimated": false,
-      "category": "央国企",
-      "location": "全国",
-      "audience": "社会",
-      "registrationStart": null,
-      "registrationEnd": null,
-      "deadlineConfidence": "unknown",
-      "deadlineEvidence": "",
-      "deadline": null,
-      "summary": "[11-30]",
-      "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
-    },
-    {
       "id": "95f2a76c99db4e22",
       "title": "中央办公厅所属事业单位2027年度公开招聘工作人员公告",
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261126_601218.html",
@@ -1123,7 +1137,7 @@
       "deadline": null,
       "summary": "2026-11-27",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "fe3680fbcce8f5cd",
@@ -1143,7 +1157,7 @@
       "deadline": null,
       "summary": "2026-11-26",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "4758871e9c5d8eaf",
@@ -1163,7 +1177,7 @@
       "deadline": null,
       "summary": "2026-11-26",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "1fbc73a2470788e2",
@@ -1176,46 +1190,14 @@
       "category": "事业单位",
       "location": "全国",
       "audience": "不限",
-      "registrationStart": "2026-12-31",
-      "registrationEnd": "2026-12-31",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "（二）报名 1.报名时间 自公告发布之日至2026年12月31日",
-      "deadline": "2026-12-31",
+      "registrationStart": null,
+      "registrationEnd": null,
+      "deadlineConfidence": "unknown",
+      "deadlineEvidence": "",
+      "deadline": null,
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-16T00:50:48+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [],
-        "majorTags": [],
-        "qualificationTags": [
-          "应届"
-        ],
-        "englishRequirements": [],
-        "graduateYears": [
-          "2026"
-        ],
-        "evidence": {
-          "应届": "（4）招聘岗位对专业研究方向有要求的，毕业证专业与岗位要求专业一致的无需提供专业证明材料，暂未发放毕业证的应届毕业生及所学专业为上一级学科的应聘人员须提供就读学校出具的专业证明材料（导师签字且毕业学院盖章）；",
-          "2026届": "2.在读高校学生（指2027年及以后毕业的毕业生，2026届毕业生可根据条件报考）；"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [],
-        "materialTags": [
-          "报名表",
-          "学历学位证明",
-          "学信网证明",
-          "就业推荐表"
-        ],
-        "evidence": {
-          "报名表": "（1）请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》（见附件2），须在承诺栏手写签名；",
-          "学历学位证明": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；",
-          "学信网证明": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；",
-          "就业推荐表": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；"
-        }
-      }
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "2e73841da6330a6b",
@@ -1235,7 +1217,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "4f21d99f930be898",
@@ -1255,7 +1237,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "f172fb72b01e9160",
@@ -1275,7 +1257,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "759121aa45648c10",
@@ -1295,7 +1277,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "af1946d32fa08693",
@@ -1315,7 +1297,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "73335931eb55cfeb",
@@ -1335,7 +1317,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "c6d26ec4b04fdc48",
@@ -1355,7 +1337,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "67b9c915f5b7918b",
@@ -1375,7 +1357,7 @@
       "deadline": null,
       "summary": "2026-11-20",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "bddb90a29e3c8b5c",
@@ -1395,7 +1377,7 @@
       "deadline": null,
       "summary": "[11-19]",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1427,7 +1409,7 @@
       "deadline": null,
       "summary": "2026-11-19",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "6b714145199ed5e8",
@@ -1447,7 +1429,7 @@
       "deadline": "2027-12-31",
       "summary": "2026-11-17",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1493,7 +1475,7 @@
       "deadline": "2026-12-31",
       "summary": "2026-11-16",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1528,7 +1510,7 @@
       "deadline": null,
       "summary": "[11-12]",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1564,7 +1546,7 @@
       "deadline": null,
       "summary": "[11-10]",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "48d01f4dc3c8d4b7",
@@ -1584,7 +1566,7 @@
       "deadline": null,
       "summary": "[11-09]",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1617,7 +1599,7 @@
       "deadline": null,
       "summary": "[11-06]",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00"
+      "collectedAt": "2026-12-18T10:27:51+08:00"
     },
     {
       "id": "bd600f20ca54a0af",
@@ -1637,7 +1619,7 @@
       "deadline": null,
       "summary": "[11-05] var purl=\"../../../n2588035/n2588325/n2588350/index_7325475\" var org= jQuery(\"#comp_7325475\").html(); function goPub(uu){ if(pageName==maxPageNum) { pageName=0;} if(pageNam",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1670,7 +1652,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1723,7 +1705,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-16T00:50:48+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1825,7 +1807,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-16T00:50:48+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1914,7 +1896,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1976,7 +1958,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-16T00:50:48+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -2030,7 +2012,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -2065,55 +2047,6 @@
       }
     },
     {
-      "id": "eb59970edf930cdf",
-      "title": "2026-09-29 长沙师范学院附属第一幼儿园2026年骨干教师公开招聘公告",
-      "url": "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202609/t20260930_34075233.html",
-      "source": "湖南省事业单位招聘",
-      "collector": "湖南省事业单位招聘",
-      "publishedAt": "2026-09-29",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "全国",
-      "audience": "不限",
-      "registrationStart": "2026-12-31",
-      "registrationEnd": "2026-12-31",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "(二)报名 1.报名时间 自公告发布之日至2026年12月31日",
-      "deadline": "2026-12-31",
-      "summary": "",
-      "official": true,
-      "collectedAt": "2026-12-16T00:50:48+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [],
-        "majorTags": [],
-        "qualificationTags": [],
-        "englishRequirements": [],
-        "graduateYears": [
-          "2026"
-        ],
-        "evidence": {
-          "2026届": "2.在读高校学生(指2027年及以后毕业的毕业生,2026届毕业生可根据条件报考);"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [],
-        "materialTags": [
-          "报名表",
-          "学历学位证明",
-          "学信网证明",
-          "工作经历证明"
-        ],
-        "evidence": {
-          "报名表": "(1)请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》(见附件2),须在承诺栏手写签名;",
-          "学历学位证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及其他相关证明材料原件;",
-          "学信网证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及其他相关证明材料原件;",
-          "工作经历证明": "(4)招聘岗位明确要求有工作经历的,应聘人员须提供工作经历证明(加盖工作单位公章或人事部门公章);"
-        }
-      }
-    },
-    {
       "id": "b742ffe08fcfcc6b",
       "title": "2026年福建中医药大学附属第二人民医院招聘高层次人才方案（二）",
       "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202609/t20260928_7219040.htm",
@@ -2131,7 +2064,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-17T11:18:09+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -2189,7 +2122,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-16T00:50:48+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -2248,7 +2181,7 @@
       "deadline": "2026-12-31",
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-16T00:50:48+08:00",
+      "collectedAt": "2026-12-18T10:27:51+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -2316,8 +2249,9 @@
     },
     {
       "name": "中国能建所属企业招聘",
-      "status": "ok",
-      "count": 2
+      "status": "error",
+      "count": 0,
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "国家公务员局年度专题",
@@ -2357,9 +2291,8 @@
     },
     {
       "name": "湖南省事业单位招聘",
-      "status": "error",
-      "count": 0,
-      "error": "timed out"
+      "status": "ok",
+      "count": 7
     },
     {
       "name": "吉林省人社厅招聘公告",
@@ -2374,12 +2307,12 @@
     {
       "name": "广东省事业单位招聘公告",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "name": "上海市事业单位招聘公告",
       "status": "ok",
-      "count": 10
+      "count": 9
     }
   ]
 }

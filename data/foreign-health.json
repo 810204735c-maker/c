@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T11:19:14+08:00",
-  "lastSuccessfulAt": "2026-12-17T11:19:14+08:00",
-  "currentTotal": 4,
+  "generatedAt": "2026-12-18T10:29:48+08:00",
+  "lastSuccessfulAt": "2026-12-18T10:29:48+08:00",
+  "currentTotal": 3,
   "activeTotal": 3,
-  "expiredRetainedTotal": 1,
+  "expiredRetainedTotal": 0,
   "staleTotal": 0,
   "newToday": 0,
   "officialSourceRatio": 1.0,
@@ -14,13 +14,13 @@
   "disabledSourceCount": 2,
   "failedSourceCount": 1,
   "previousTotal": 4,
-  "totalChangeRate": 0.0,
+  "totalChangeRate": -0.25,
   "sources": [
     {
       "name": "德勤中国 Graduate Program",
       "status": "ok",
       "count": 1,
-      "lastSuccessAt": "2026-12-17T11:19:14+08:00",
+      "lastSuccessAt": "2026-12-18T10:29:48+08:00",
       "lastFailureAt": null,
       "consecutiveFailures": 0
     },
@@ -28,15 +28,15 @@
       "name": "普华永道中国学生招聘",
       "status": "ok",
       "count": 1,
-      "lastSuccessAt": "2026-12-17T11:19:14+08:00",
+      "lastSuccessAt": "2026-12-18T10:29:48+08:00",
       "lastFailureAt": "2026-12-11T20:06:50+08:00",
       "consecutiveFailures": 0
     },
     {
       "name": "德意志银行亚太毕业生项目",
       "status": "ok",
-      "count": 1,
-      "lastSuccessAt": "2026-12-17T11:19:14+08:00",
+      "count": 0,
+      "lastSuccessAt": "2026-12-18T10:29:48+08:00",
       "lastFailureAt": null,
       "consecutiveFailures": 0
     },
@@ -44,7 +44,7 @@
       "name": "罗氏制药中国 StartUp 人才发展项目",
       "status": "empty",
       "count": 0,
-      "lastSuccessAt": "2026-12-17T11:19:14+08:00",
+      "lastSuccessAt": "2026-12-18T10:29:48+08:00",
       "lastFailureAt": null,
       "consecutiveFailures": 0
     },
@@ -53,15 +53,15 @@
       "status": "error",
       "count": 0,
       "lastSuccessAt": "2026-12-13T18:03:55+08:00",
-      "lastFailureAt": "2026-12-17T11:19:14+08:00",
-      "consecutiveFailures": 4,
+      "lastFailureAt": "2026-12-18T10:29:48+08:00",
+      "consecutiveFailures": 5,
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "外企官网公开搜索",
       "status": "empty",
       "count": 0,
-      "lastSuccessAt": "2026-12-17T11:19:14+08:00",
+      "lastSuccessAt": "2026-12-18T10:29:48+08:00",
       "lastFailureAt": null,
       "consecutiveFailures": 0
     },
@@ -78,7 +78,7 @@
       "name": "应届生求职网公开信息",
       "status": "empty",
       "count": 0,
-      "lastSuccessAt": "2026-12-17T11:19:14+08:00",
+      "lastSuccessAt": "2026-12-18T10:29:48+08:00",
       "lastFailureAt": null,
       "consecutiveFailures": 0
     },
@@ -97,7 +97,7 @@
       "code": "foreign_source_failure_streak",
       "severity": "warning",
       "source": "Shell Graduate Programme 2027 - China",
-      "message": "外企来源连续失败 4 次"
+      "message": "外企来源连续失败 5 次"
     }
   ]
 }

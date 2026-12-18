@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "channel": "foreign-campus",
-  "generatedAt": "2026-12-17T11:19:14+08:00",
+  "generatedAt": "2026-12-18T10:29:48+08:00",
   "targetGraduateYear": "2027",
-  "total": 4,
+  "total": 3,
   "campaigns": [
     {
       "id": "foreign_b77b138acbdea8011306",
@@ -29,7 +29,7 @@
       },
       "alternateSources": [],
       "official": true,
-      "publishedAt": "2026-12-17",
+      "publishedAt": "2026-12-18",
       "dateEstimated": true,
       "graduateYears": [
         "2027"
@@ -52,7 +52,7 @@
       "summary": "2027 graduates with a bachelor’s degree or above, and all majors are eligible. Apply now Application journey Online application Online assessment Meet with PwC PwC Superday Receiving your offer Offer celebration Start from August 2026 Submi",
       "status": "deadline_unknown",
       "collector": "普华永道中国学生招聘",
-      "collectedAt": "2026-12-17T11:19:14+08:00",
+      "collectedAt": "2026-12-18T10:29:48+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [
@@ -64,56 +64,7 @@
         }
       },
       "firstSeenAt": "2026-08-23T00:39:44+08:00",
-      "lastSeenAt": "2026-12-17T11:19:14+08:00"
-    },
-    {
-      "id": "foreign_e481419c0e156efecd7a",
-      "campaignKey": "deutsche-bank|2027|graduate_program|annual|general",
-      "channel": "foreign",
-      "company": {
-        "id": "deutsche-bank",
-        "name": "德意志银行",
-        "nameEn": "Deutsche Bank",
-        "ownership": "foreign_owned",
-        "homeCountryOrRegion": "德国",
-        "industryTags": [
-          "金融"
-        ]
-      },
-      "title": "Deutsche Bank China 2027 Graduate Programme",
-      "titleLanguage": "en",
-      "url": "https://careers.db.com/students-graduates/your-application/",
-      "source": {
-        "id": "deutsche-bank-apac-graduates",
-        "name": "德意志银行亚太毕业生项目",
-        "tier": "official_verified"
-      },
-      "alternateSources": [],
-      "official": true,
-      "publishedAt": "2026-12-17",
-      "dateEstimated": true,
-      "graduateYears": [
-        "2027"
-      ],
-      "campaignType": "graduate_program",
-      "season": "annual",
-      "employmentType": "full_time",
-      "cities": [],
-      "jobFunctions": [],
-      "educationLevels": [],
-      "industryTags": [
-        "金融"
-      ],
-      "englishRequirements": [],
-      "deadline": "2026-10-18",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "7 Sep - 18 Oct 2026",
-      "summary": "China 2027 Graduate Programme Investment Bank: Fixed Income & Currencies Corporate Bank 7 Sep - 18 Oct 2026 To be eligible for the 2027 Graduate Programme, you must: Complete your studies (all final exams, coursework and have no outstanding",
-      "status": "expired",
-      "collector": "德意志银行亚太毕业生项目",
-      "collectedAt": "2026-12-17T11:19:14+08:00",
-      "firstSeenAt": "2026-08-23T00:39:44+08:00",
-      "lastSeenAt": "2026-12-17T11:19:14+08:00"
+      "lastSeenAt": "2026-12-18T10:29:48+08:00"
     },
     {
       "id": "foreign_2b0bb5d7a93cc275361e",
@@ -139,7 +90,7 @@
       },
       "alternateSources": [],
       "official": true,
-      "publishedAt": "2026-12-17",
+      "publishedAt": "2026-12-18",
       "dateEstimated": true,
       "graduateYears": [
         "2027"
@@ -163,9 +114,9 @@
       "summary": "2027 Graduate Recruitment is now live — Join Us and Make Your Impact Print Share Our 2027 graduate program provides first-hand exposure to our culture, people, and society. As a graduate, you'll have a wealth of career paths and possibiliti",
       "status": "deadline_unknown",
       "collector": "德勤中国 Graduate Program",
-      "collectedAt": "2026-12-17T11:19:14+08:00",
+      "collectedAt": "2026-12-18T10:29:48+08:00",
       "firstSeenAt": "2026-08-23T00:39:44+08:00",
-      "lastSeenAt": "2026-12-17T11:19:14+08:00"
+      "lastSeenAt": "2026-12-18T10:29:48+08:00"
     },
     {
       "id": "foreign_d787c34744edd2daf9e1",
@@ -223,13 +174,20 @@
     }
   ],
   "todaySummary": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "bootstrap": false,
     "addedCount": 0,
     "baselineCount": 0,
     "items": []
   },
   "summaryHistory": [
+    {
+      "date": "2026-12-18",
+      "bootstrap": false,
+      "addedCount": 0,
+      "baselineCount": 0,
+      "items": []
+    },
     {
       "date": "2026-12-17",
       "bootstrap": false,
@@ -264,13 +222,6 @@
       "addedCount": 0,
       "baselineCount": 0,
       "items": []
-    },
-    {
-      "date": "2026-12-11",
-      "bootstrap": false,
-      "addedCount": 0,
-      "baselineCount": 0,
-      "items": []
     }
   ],
   "sourceStatus": [
@@ -295,7 +246,7 @@
       "name": "德意志银行亚太毕业生项目",
       "tier": "official_verified",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "pendingReviewCount": 0
     },
     {
