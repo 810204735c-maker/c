@@ -15378,7 +15378,7 @@
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261116_34102641.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-11T20:06:11+08:00",
+      "fetchedAt": "2026-12-20T09:58:50+08:00",
       "fields": {
         "registrationStart": "2026-11-19",
         "registrationEnd": "2026-11-24",
@@ -15515,7 +15515,7 @@
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261103_34093831.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-11T20:06:11+08:00",
+      "fetchedAt": "2026-12-20T09:58:50+08:00",
       "fields": {
         "registrationStart": "2026-10-30",
         "registrationEnd": "2026-11-09",
@@ -15555,7 +15555,7 @@
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202610/t20261026_34088644.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-11T20:06:11+08:00",
+      "fetchedAt": "2026-12-20T09:58:50+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -15605,7 +15605,7 @@
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202610/t20261020_34085033.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-11T20:06:11+08:00",
+      "fetchedAt": "2026-12-20T09:58:50+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -15649,13 +15649,48 @@
       }
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202609/t20260930_34075233.html": {
-      "status": "error",
-      "fetchedAt": "2026-12-18T10:27:51+08:00",
-      "error": "timed out"
+      "status": "ok",
+      "fetchedAt": "2026-12-20T09:58:50+08:00",
+      "fields": {
+        "registrationStart": "2026-12-31",
+        "registrationEnd": "2026-12-31",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "(二)报名 1.报名时间 自公告发布之日至2026年12月31日",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [],
+          "englishRequirements": [],
+          "graduateYears": [
+            "2026"
+          ],
+          "evidence": {
+            "2026届": "2.在读高校学生(指2027年及以后毕业的毕业生,2026届毕业生可根据条件报考);"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "报名表",
+            "学历学位证明",
+            "学信网证明",
+            "工作经历证明"
+          ],
+          "evidence": {
+            "报名表": "(1)请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》(见附件2),须在承诺栏手写签名;",
+            "学历学位证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及其他相关证明材料原件;",
+            "学信网证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及其他相关证明材料原件;",
+            "工作经历证明": "(4)招聘岗位明确要求有工作经历的,应聘人员须提供工作经历证明(加盖工作单位公章或人事部门公章);"
+          }
+        }
+      }
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202609/t20260918_34067702.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-11T20:06:11+08:00",
+      "fetchedAt": "2026-12-20T09:58:50+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -15747,9 +15782,43 @@
       }
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202609/t20260902_34055310.html": {
-      "status": "error",
-      "fetchedAt": "2026-12-18T10:27:51+08:00",
-      "error": "timed out"
+      "status": "ok",
+      "fetchedAt": "2026-12-20T09:58:50+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "工作经历"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "工作经历": "3.具有2年以上基层工作经历和2年以上公务员（或参照公务员法管理机关、单位工作人员）工作经历（含试用期）。"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [
+            "网上报名"
+          ],
+          "materialTags": [
+            "身份证",
+            "学历学位证明"
+          ],
+          "evidence": {
+            "网上报名": "报名人员应将审核盖章后的《报名推荐表》制作成电子文档（扫描或拍摄，电子文档须处理为jpg格式），上传至网上报名系统。",
+            "身份证": "复审材料包括本人身份证、准考证、《报名推荐表》原件、学历学位证书原件等。",
+            "学历学位证明": "复审材料包括本人身份证、准考证、《报名推荐表》原件、学历学位证书原件等。"
+          }
+        }
+      }
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202608/t20260812_34043691.html": {
       "status": "ok",
@@ -16068,9 +16137,48 @@
       }
     },
     "https://hrss.jl.gov.cn/gg/202611/t20261125_9750751.html": {
-      "status": "error",
-      "fetchedAt": "2026-12-19T10:17:09+08:00",
-      "error": "HTTP Error 502: Bad Gateway"
+      "status": "ok",
+      "fetchedAt": "2026-12-20T09:58:50+08:00",
+      "fields": {
+        "registrationStart": "2026-11-30",
+        "registrationEnd": "2026-12-04",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "（二）报名时间 2026年11月30日至12月4日",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "1.定向、委培应届毕业生报考，须征得定向、委培单位同意；"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "报名表",
+            "学历学位证明",
+            "学信网证明",
+            "党员证明",
+            "成绩单",
+            "就业推荐表"
+          ],
+          "evidence": {
+            "报名表": "报名人员需填写《2026年吉林省省直事业单位公开招聘工作人员报名表》（附件2）；",
+            "学历学位证明": "高校各学习阶段的学历学位证书及认证（国内学历学位认证在“学信网”查询生成；",
+            "学信网证明": "高校各学习阶段的学历学位证书及认证（国内学历学位认证在“学信网”查询生成；",
+            "党员证明": "岗位要求的相关资格证、工作经历、党员证明等佐证材料。",
+            "成绩单": "证书专业为一级学科的，须上传成绩单和毕业论文等佐证材料。",
+            "就业推荐表": "2026年毕业生尚未取得学历学位证书的，提供学校核发的就业推荐表；"
+          }
+        }
+      }
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261126_601218.html": {
       "status": "ok",
@@ -16386,7 +16494,7 @@
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261130_34114735.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-11T20:06:11+08:00",
+      "fetchedAt": "2026-12-20T09:58:50+08:00",
       "fields": {
         "registrationStart": "2026-12-31",
         "registrationEnd": "2026-12-31",
@@ -16934,7 +17042,7 @@
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4989075.html": {
       "status": "error",
-      "fetchedAt": "2026-12-19T10:17:09+08:00",
+      "fetchedAt": "2026-12-20T09:58:50+08:00",
       "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4990272.html": {
