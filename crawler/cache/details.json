@@ -17042,7 +17042,7 @@
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4989075.html": {
       "status": "error",
-      "fetchedAt": "2026-12-22T11:57:26+08:00",
+      "fetchedAt": "2026-12-23T11:22:30+08:00",
       "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4990272.html": {
@@ -17170,7 +17170,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36311013/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-16T00:50:48+08:00",
+      "fetchedAt": "2026-12-23T11:22:30+08:00",
       "fields": {
         "registrationStart": "2026-12-20",
         "registrationEnd": "2026-12-20",
@@ -17620,55 +17620,13 @@
       }
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4993671.html": {
-      "status": "ok",
-      "fetchedAt": "2026-12-16T00:50:48+08:00",
-      "fields": {
-        "registrationStart": null,
-        "registrationEnd": null,
-        "deadlineConfidence": "unknown",
-        "deadlineEvidence": "",
-        "registrationWindowSchemaVersion": 3,
-        "profileHints": {
-          "schemaVersion": 3,
-          "roleTags": [
-            "高校行政"
-          ],
-          "majorTags": [],
-          "qualificationTags": [
-            "应届"
-          ],
-          "englishRequirements": [],
-          "graduateYears": [],
-          "evidence": {
-            "高校行政": "（2）报考辅导员岗位的应聘人员须提交学生干部经历证明（具体要求详见岗位表）；",
-            "应届": "2026年应届毕业生和社会上具有国家承认学历的人员。"
-          }
-        },
-        "applicationHints": {
-          "schemaVersion": 1,
-          "methods": [],
-          "materialTags": [
-            "报名表",
-            "学历学位证明",
-            "党员证明",
-            "工作经历证明",
-            "近期照片",
-            "成绩单"
-          ],
-          "evidence": {
-            "报名表": "1.《广东省事业单位公开招聘人员报名表》；",
-            "学历学位证明": "4.毕业证、学位证书（PDF格式，毕业证、学位证书各1个文件，港澳台学习、国外留学人员还需提供教育部中国留学服务中心国（境）外学历、学位认证书、成绩单）；",
-            "党员证明": "（1）党员证明材料（例如，组织关系隶属的党组织出具的证明等）；",
-            "工作经历证明": "（3）岗位需求表中对相关工作经历有要求的，应聘人员需提交劳动合同、社保缴纳证明和岗位要求的工作经历证明材料；",
-            "近期照片": "2.本人彩色证件照（JPEG或JPG格式）；",
-            "成绩单": "4.毕业证、学位证书（PDF格式，毕业证、学位证书各1个文件，港澳台学习、国外留学人员还需提供教育部中国留学服务中心国（境）外学历、学位认证书、成绩单）；"
-          }
-        }
-      }
+      "status": "error",
+      "fetchedAt": "2026-12-23T11:22:30+08:00",
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-16T00:50:48+08:00",
+      "fetchedAt": "2026-12-23T11:22:30+08:00",
       "fields": {
         "registrationStart": "2026-12-28",
         "registrationEnd": "2026-12-28",
@@ -18086,6 +18044,196 @@
           "evidence": {
             "报名表": "本次报名采用电子邮件或邮寄的方式，有应聘意向者将报名表格及演出视频发送至电子邮箱：",
             "学历学位证明": "（2）所获所有学历学位证书（国外学历学位应提供教育部留学服务中心出具的《国（境）外学历学位认证书》）；"
+          }
+        }
+      }
+    },
+    "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36391620/content.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-23T11:22:30+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {}
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [],
+          "evidence": {}
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261222_5010316.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-23T11:22:30+08:00",
+      "fields": {
+        "registrationStart": "2027-01-05",
+        "registrationEnd": "2027-01-05",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "（二）报名时间：即日起至2027年1月5日",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [
+            "英语六级"
+          ],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "首都医科大学附属北京妇产医院面向2027年应届毕业生（含社会人员）公开招聘公告_",
+            "英语六级": "（六）应届研究生须通过大学英语六级考试（≥425分）或托福80分及以上、雅思6分及以上，留学回国人员提供相应的外语成绩证明；"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "学历学位证明",
+            "学信网证明",
+            "个人简历",
+            "成绩单",
+            "语言成绩"
+          ],
+          "evidence": {
+            "学历学位证明": "（一）应聘人员填写应聘人员情况登记表（附件2）和诚信承诺书（附件3），同时发送个人简历、学历学位证书或学信网验证报告及其他支撑材料电子扫描版至fcyyrlzyc2026@126.com，邮件名为“应聘岗位-姓名-所学专业-毕业学校-学历学位",
+            "学信网证明": "（一）应聘人员填写应聘人员情况登记表（附件2）和诚信承诺书（附件3），同时发送个人简历、学历学位证书或学信网验证报告及其他支撑材料电子扫描版至fcyyrlzyc2026@126.com，邮件名为“应聘岗位-姓名-所学专业-毕业学校-学历学位",
+            "个人简历": "（一）应聘人员填写应聘人员情况登记表（附件2）和诚信承诺书（附件3），同时发送个人简历、学历学位证书或学信网验证报告及其他支撑材料电子扫描版至fcyyrlzyc2026@126.com，邮件名为“应聘岗位-姓名-所学专业-毕业学校-学历学位",
+            "成绩单": "国外院校考生提供翻译过的专业课程目录及成绩单；",
+            "语言成绩": "（六）应届研究生须通过大学英语六级考试（≥425分）或托福80分及以上、雅思6分及以上，留学回国人员提供相应的外语成绩证明；"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261222_5010177.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-23T11:22:30+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "硕士",
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "硕士": "（三）原则上学历为硕士研究生及以上学历，紧缺岗位为本科及以上学历；",
+            "应届": "首都医科大学附属北京地坛医院面向2027年应届毕业生（含社会人员）公开招聘公告_"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "个人简历",
+            "成绩单"
+          ],
+          "evidence": {
+            "个人简历": "截止时间为2027年1月6日，请符合条件的应聘者登录https://www.jobmd.cn/company/3501557.htm网址，在系统中注册基本信息，并填报个人简历，确保信息真实准确无误。",
+            "成绩单": "国外院校考生提供专业课程目录及成绩单（中文译文）；"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261222_5010226.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-23T11:22:30+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "北京市感染性疾病研究中心面向2027年应届毕业生（含社会人员）公开招聘公告_"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "个人简历",
+            "成绩单"
+          ],
+          "evidence": {
+            "个人简历": "截止时间为2027年1月6日，请符合条件的应聘者登录https://www.jobmd.cn/company/3501557.htm网址，在系统中注册基本信息，并填报个人简历，确保信息真实准确无误。",
+            "成绩单": "国外院校考生提供专业课程目录及成绩单（中文译文）；"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261222_5010284.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-23T11:22:30+08:00",
+      "fields": {
+        "registrationStart": "2027-01-05",
+        "registrationEnd": "2027-01-05",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "（二）报名时间：即日起至2027年1月5日",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [
+            "英语六级"
+          ],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "北京妇幼保健院面向2027年应届毕业生（含社会人员）公开招聘公告_",
+            "英语六级": "（六）应届研究生须通过大学英语六级考试（≥425分）或托福80分及以上、雅思6分及以上，留学回国人员提供相应的外语成绩证明；"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "学历学位证明",
+            "学信网证明",
+            "个人简历",
+            "成绩单",
+            "语言成绩"
+          ],
+          "evidence": {
+            "学历学位证明": "（一）应聘人员填写应聘人员情况登记表（附件2）和诚信承诺书（附件3），同时发送个人简历、学历学位证书或学信网验证报告及其他支撑材料电子扫描版至fcyyrlzyc2026@126.com，邮件名为“应聘岗位-姓名-所学专业-毕业学校-学历学位",
+            "学信网证明": "（一）应聘人员填写应聘人员情况登记表（附件2）和诚信承诺书（附件3），同时发送个人简历、学历学位证书或学信网验证报告及其他支撑材料电子扫描版至fcyyrlzyc2026@126.com，邮件名为“应聘岗位-姓名-所学专业-毕业学校-学历学位",
+            "个人简历": "（一）应聘人员填写应聘人员情况登记表（附件2）和诚信承诺书（附件3），同时发送个人简历、学历学位证书或学信网验证报告及其他支撑材料电子扫描版至fcyyrlzyc2026@126.com，邮件名为“应聘岗位-姓名-所学专业-毕业学校-学历学位",
+            "成绩单": "国外院校考生提供翻译过的专业课程目录及成绩单；",
+            "语言成绩": "（六）应届研究生须通过大学英语六级考试（≥425分）或托福80分及以上、雅思6分及以上，留学回国人员提供相应的外语成绩证明；"
           }
         }
       }
