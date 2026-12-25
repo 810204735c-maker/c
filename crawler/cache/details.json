@@ -5904,7 +5904,7 @@
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4946438.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-13T18:02:13+08:00",
+      "fetchedAt": "2026-12-25T11:12:07+08:00",
       "fields": {
         "registrationStart": "2026-08-31",
         "registrationEnd": "2026-09-04",
@@ -6766,7 +6766,7 @@
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4949166.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-14T18:50:03+08:00",
+      "fetchedAt": "2026-12-25T11:12:07+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -7862,7 +7862,7 @@
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4953420.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-16T00:50:48+08:00",
+      "fetchedAt": "2026-12-25T11:12:07+08:00",
       "fields": {
         "registrationStart": "2026-09-14",
         "registrationEnd": "2026-09-18",
@@ -15338,7 +15338,7 @@
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4982450.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-13T18:02:13+08:00",
+      "fetchedAt": "2026-12-25T11:12:07+08:00",
       "fields": {
         "registrationStart": "2026-11-25",
         "registrationEnd": "2026-12-08",
@@ -16617,7 +16617,7 @@
     },
     "https://www.tsinghua.edu.cn/rsc/info/1044/2032.htm": {
       "status": "ok",
-      "fetchedAt": "2026-12-18T10:27:51+08:00",
+      "fetchedAt": "2026-12-25T11:12:07+08:00",
       "fields": {
         "registrationStart": "2026-12-13",
         "registrationEnd": "2026-12-13",
@@ -17041,13 +17041,55 @@
       }
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4989075.html": {
-      "status": "error",
-      "fetchedAt": "2026-12-24T11:25:32+08:00",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "status": "ok",
+      "fetchedAt": "2026-12-25T11:12:07+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届",
+            "教师资格证"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [
+            "2027"
+          ],
+          "evidence": {
+            "应届": "2027年应届毕业生。",
+            "教师资格证": "（2）教师资格证书、普通话等级证书、英语专业八级证书、专业技术资格证书、获奖证书和业绩成果等。",
+            "2027届": "2027届境外毕业留学生，报名时未取得学历和学位证书的，提供学习成绩单和在读证明。"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "学历学位证明",
+            "资格证书",
+            "近期照片",
+            "成绩单",
+            "就业推荐表"
+          ],
+          "evidence": {
+            "学历学位证明": "3.毕业证、学位证书（PDF格式，毕业证、学位证书各1个文件，国（境）外留学回国人员还需提供教育部留学服务中心国（境）外学历、学位认证书）；",
+            "资格证书": "（2）教师资格证书、普通话等级证书、英语专业八级证书、专业技术资格证书、获奖证书和业绩成果等。",
+            "近期照片": "1.本人彩色证件照（JPEG或JPG格式）；",
+            "成绩单": "国内普通高校2027年应届毕业生报名时未取得最高学历和学位证书的，须提交相应的就业推荐表（表中内容要信息完备）和学习成绩单；",
+            "就业推荐表": "国内普通高校2027年应届毕业生报名时未取得最高学历和学位证书的，须提交相应的就业推荐表（表中内容要信息完备）和学习成绩单；"
+          }
+        }
+      }
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4990272.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-14T18:50:03+08:00",
+      "fetchedAt": "2026-12-25T11:12:07+08:00",
       "fields": {
         "registrationStart": "2026-12-10",
         "registrationEnd": "2026-12-16",
@@ -17451,7 +17493,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261209_602770.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-18T10:27:51+08:00",
+      "fetchedAt": "2026-12-25T11:12:07+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -17477,7 +17519,7 @@
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261208/t0035_1445107.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-18T10:27:51+08:00",
+      "fetchedAt": "2026-12-25T11:12:07+08:00",
       "fields": {
         "registrationStart": "2027-02-26",
         "registrationEnd": "2027-02-26",
@@ -17620,9 +17662,51 @@
       }
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4993671.html": {
-      "status": "error",
-      "fetchedAt": "2026-12-24T11:25:32+08:00",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "status": "ok",
+      "fetchedAt": "2026-12-25T11:12:07+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [
+            "高校行政"
+          ],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "高校行政": "（2）报考辅导员岗位的应聘人员须提交学生干部经历证明（具体要求详见岗位表）；",
+            "应届": "2026年应届毕业生和社会上具有国家承认学历的人员。"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "报名表",
+            "学历学位证明",
+            "党员证明",
+            "工作经历证明",
+            "近期照片",
+            "成绩单"
+          ],
+          "evidence": {
+            "报名表": "1.《广东省事业单位公开招聘人员报名表》；",
+            "学历学位证明": "4.毕业证、学位证书（PDF格式，毕业证、学位证书各1个文件，港澳台学习、国外留学人员还需提供教育部中国留学服务中心国（境）外学历、学位认证书、成绩单）；",
+            "党员证明": "（1）党员证明材料（例如，组织关系隶属的党组织出具的证明等）；",
+            "工作经历证明": "（3）岗位需求表中对相关工作经历有要求的，应聘人员需提交劳动合同、社保缴纳证明和岗位要求的工作经历证明材料；",
+            "近期照片": "2.本人彩色证件照（JPEG或JPG格式）；",
+            "成绩单": "4.毕业证、学位证书（PDF格式，毕业证、学位证书各1个文件，港澳台学习、国外留学人员还需提供教育部中国留学服务中心国（境）外学历、学位认证书、成绩单）；"
+          }
+        }
+      }
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html": {
       "status": "ok",
@@ -17778,7 +17862,7 @@
     },
     "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4995086.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-18T10:27:51+08:00",
+      "fetchedAt": "2026-12-25T11:12:07+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -18304,8 +18388,130 @@
     },
     "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202612/t20261223_34133145.html": {
       "status": "error",
-      "fetchedAt": "2026-12-24T11:25:32+08:00",
+      "fetchedAt": "2026-12-25T11:12:07+08:00",
       "error": "timed out"
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261225_5016840.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-25T11:12:07+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [
+            "英语六级"
+          ],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "北京肿瘤医院面向2027年应届毕业生（含社会人员）公开招聘工作人员公告_",
+            "英语六级": "（八）学习成绩优秀，应届毕业生最高学历在校期间无不及格科目，无补考记录，取得国家英语六级425分及以上成绩（英语专业毕业生提供专业英语成绩），留学回国人员提供相应的外语成绩证明材料；"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "报名表",
+            "个人简历",
+            "成绩单"
+          ],
+          "evidence": {
+            "报名表": "应聘人员请于2027年1月8日前将中英文个人简历及北京肿瘤医院公开招聘报名表（附件2）发送至以下邮箱：cazhaopin2027@163.com。",
+            "个人简历": "应聘人员请于2027年1月8日前将中英文个人简历及北京肿瘤医院公开招聘报名表（附件2）发送至以下邮箱：cazhaopin2027@163.com。",
+            "成绩单": "请以附件形式发送报名材料，并以“姓名+毕业院校+学历+招聘岗位”作为邮件的主题和附件的题目，个人简历中应包括成绩单、英语成绩等相关证明材料。"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261224_5014402.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-25T11:12:07+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": "2027-01-05",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "报名截止时间：2027年1月5日17:00",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "北京市老年病医疗研究中心面向2027年应届毕业生（含社会人员）公开招聘公告（第一批）_"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "报名表",
+            "个人简历",
+            "成绩单"
+          ],
+          "evidence": {
+            "报名表": "1.请应聘者在填写报名表时，准确填写专业代码。",
+            "个人简历": "3.应届毕业生，在“个人履历”部分填写当前学习经历，职务填写“学生”，出站博士后职务填写“博士后”。",
+            "成绩单": "国外院校毕业生提供翻译过的专业课程目录及成绩单，在确认岗位所需专业与本人所学专业内容一致后，可在专业代码位置填写“国外院校”以代替专业代码。"
+          }
+        }
+      }
+    },
+    "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4995523.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-25T11:12:07+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [
+            "2026",
+            "2027"
+          ],
+          "evidence": {
+            "应届": "招聘对象是2027年应届毕业生（不含定向生、委培生）及社会上具有国家承认学历的人员。",
+            "2026届": "2.国家统一招生的2025、2026届普通高校毕业生（非在职）未落实工作单位的人员。",
+            "2027届": "1.国家统一招生的2027届普通高校、职业学校毕业生（非在职）。"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "近期照片",
+            "成绩单",
+            "就业推荐表"
+          ],
+          "evidence": {
+            "近期照片": "1.本人彩色证件照（JPEG或JPG格式）；",
+            "成绩单": "（2）国内普通高校2027年应届毕业生报名时未取得最高学历和学位证书的，须提交相应的就业推荐表（表中内容要信息完备）和学习成绩单；",
+            "就业推荐表": "（2）国内普通高校2027年应届毕业生报名时未取得最高学历和学位证书的，须提交相应的就业推荐表（表中内容要信息完备）和学习成绩单；"
+          }
+        }
+      }
     }
   }
 }
