@@ -17212,7 +17212,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36311013/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-23T11:22:30+08:00",
+      "fetchedAt": "2026-12-30T11:33:22+08:00",
       "fields": {
         "registrationStart": "2026-12-20",
         "registrationEnd": "2026-12-20",
@@ -17710,7 +17710,7 @@
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-23T11:22:30+08:00",
+      "fetchedAt": "2026-12-30T11:33:22+08:00",
       "fields": {
         "registrationStart": "2026-12-28",
         "registrationEnd": "2026-12-28",
@@ -18134,7 +18134,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36391620/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-23T11:22:30+08:00",
+      "fetchedAt": "2026-12-30T11:33:22+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -18746,6 +18746,364 @@
           "methods": [],
           "materialTags": [],
           "evidence": {}
+        }
+      }
+    },
+    "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36417350/content.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-30T11:33:22+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [
+            "宣传文化"
+          ],
+          "majorTags": [],
+          "qualificationTags": [
+            "硕士",
+            "工作经历"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "宣传文化": "2.热爱航空事业，认同中国航空工业集团和陕飞公司企业文化；",
+            "硕士": "1.具有重点院校硕士研究生及以上学历。",
+            "工作经历": "3年以上相关制造业智能工厂建设工作经历，至少一个智能制造项目成功推动落地。"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [],
+          "evidence": {}
+        }
+      }
+    },
+    "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36417246/content.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-30T11:33:22+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": "2027-01-29",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "应聘报名截止日期为2027年1月29日17:00",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [
+            "宣传文化"
+          ],
+          "majorTags": [],
+          "qualificationTags": [
+            "中共党员"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "宣传文化": "4.认同中国机械总院的企业文化及核心价值观；",
+            "中共党员": "（1）政治素养：中共党员，严守政治纪律和政治规矩，坚持原则、敢于斗争、公道正派、廉洁自律；"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "学历学位证明",
+            "学信网证明",
+            "资格证书"
+          ],
+          "evidence": {
+            "学历学位证明": "1.报名需提交《中国机械总院总部岗位申请表》、身份证、学历学位证书及相应验证报告（境内学历提供学信网验证报告，留学归国人员同时提供教育部出具的学历认证材料）、职称证、职业资格证、获奖证书等证明材料。",
+            "学信网证明": "1.报名需提交《中国机械总院总部岗位申请表》、身份证、学历学位证书及相应验证报告（境内学历提供学信网验证报告，留学归国人员同时提供教育部出具的学历认证材料）、职称证、职业资格证、获奖证书等证明材料。",
+            "资格证书": "（2）学历专业：全日制大学本科及以上学历，法律、财会、审计等相关专业，具有法律职业资格证书者优先；"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261229_5025694.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-30T11:33:22+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "列入国家统一招生计划（不含委培生、定向生）、毕业时能够如期取得相应学历、学位证书的普通高等院校北京生源应届毕业生（毕业证书落款年度为2026年、2027年）、海外留学回国毕业生（符合教育部留学相关政策要求），及有工作经验的具有北京户口的社会"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [
+            "网上报名"
+          ],
+          "materialTags": [
+            "成绩单"
+          ],
+          "evidence": {
+            "网上报名": "1.笔试安排后续将通过报名系统中填写的邮箱发放，面试安排后续另行通知。",
+            "成绩单": "国外院校考生提供翻译过的专业课程目录及成绩单；"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261229_5025834.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-30T11:33:22+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "硕士",
+            "应届"
+          ],
+          "englishRequirements": [
+            "英语六级"
+          ],
+          "graduateYears": [],
+          "evidence": {
+            "硕士": "医院有博士、硕士研究生培养点18个，对外交流与合作广泛而深入，长期与包括英国牛津大学在内的多个国外院校在科研、人才培养等领域进行合作，多人获得牛津大学博士学位，己有十余名优秀青年才俊学成回国。",
+            "应届": "首都医科大学附属北京佑安医院面向2027年应届毕业生（含社会人员）公开招聘公告_",
+            "英语六级": "（三）应届毕业生大学英语六级成绩须在425分（含）以上；"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "成绩单"
+          ],
+          "evidence": {
+            "成绩单": "国外院校考生提供翻译过的专业课程目录及成绩单；"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261229_5025576.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-30T11:33:22+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": "2027-01-11",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "四、报名时间及方式 （一）报名时间：报名截止到2027年1月11日",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "硕士"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "硕士": "首都儿科研究所是国务院学位办批准的临床医学一级学科硕士学位授权点，是北京协和医学院儿科学博士、硕士学位授权点，是北京大学医学部博士、硕士培养点，是具有独立招收博士后资格的博士后科研工作站。"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "个人简历",
+            "成绩单"
+          ],
+          "evidence": {
+            "个人简历": "首次登录系统请在线注册、维护简历、上传个人简历附件并选择岗位进行投递，每人限填报一个岗位。",
+            "成绩单": "国外院校考生提供翻译过的专业课程目录及成绩单；"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261229_5025651.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-30T11:33:22+08:00",
+      "fields": {
+        "registrationStart": "2027-01-05",
+        "registrationEnd": "2027-01-11",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "报名时间（2027年1月11日17:00）截止后报考申请未审查或未通过资格审查的",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "教师资格证"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [
+            "2026",
+            "2027"
+          ],
+          "evidence": {
+            "教师资格证": "（四）上岗前具有与招聘岗位相适应的资格证书，教师资格符合下列情况之一即可报名：",
+            "2026届": "（4）2026届毕业生需提供国家教育行政部门承认的学历、学位证书原件及复印件、存档单位证明（加盖存档单位公章）;",
+            "2027届": "（3）2027届毕业生要求提供高校毕业生就业推荐表（学校就业部门盖章，未注明培养方式的需另行提供证明）和成绩单（学校教务部门盖章）原件及复印件；"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [
+            "网上报名"
+          ],
+          "materialTags": [
+            "报名表",
+            "资格证书",
+            "成绩单",
+            "就业推荐表"
+          ],
+          "evidence": {
+            "网上报名": "2.报名方式：采取网上报名的方式进行。",
+            "报名表": "（1）网上报名系统确认后的《报名表》（公招平台下载并打印、本人在“诚信声明”处签名）；",
+            "资格证书": "1.岗位要求的教师资格证书；",
+            "成绩单": "（3）2027届毕业生要求提供高校毕业生就业推荐表（学校就业部门盖章，未注明培养方式的需另行提供证明）和成绩单（学校教务部门盖章）原件及复印件；",
+            "就业推荐表": "（3）2027届毕业生要求提供高校毕业生就业推荐表（学校就业部门盖章，未注明培养方式的需另行提供证明）和成绩单（学校教务部门盖章）原件及复印件；"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261229_5025605.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-30T11:33:22+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "5.应届毕业生未能按时取得学历证书、学位证书的；"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [
+            "现场报名"
+          ],
+          "materialTags": [
+            "报名表",
+            "身份证",
+            "成绩单"
+          ],
+          "evidence": {
+            "现场报名": "（一）现场报名",
+            "报名表": "1.报名表（见附件2，填写打印后在指定位置由本人签字）；",
+            "身份证": "3.本人身份证、户口簿原件及复印件。",
+            "成绩单": "4.所学全部课程成绩单（学校教务部门盖章）的原件及复印件；"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261229_5025539.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-30T11:33:22+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": "2026-01-01",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "在2026年1月1日至报名截止之日期间取得国（境）外学位并完成国内教育部门学历学位认证",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届",
+            "工作经历"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "（一）应届毕业生",
+            "工作经历": "（六）报考北京市密云区医院骨科临床诊疗岗、神经外科临床诊疗岗、胸心血管外科临床诊疗岗的考生需具有所报岗位相应专业副高级及以上职称证书和三级医院相关岗位10年及以上工作经验。"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [
+            "网上报名"
+          ],
+          "materialTags": [
+            "报名表",
+            "学历学位证明",
+            "学信网证明",
+            "成绩单",
+            "就业推荐表"
+          ],
+          "evidence": {
+            "网上报名": "（一）网上报名",
+            "报名表": "1.报名表1份（报名系统内打印并签字）。",
+            "学历学位证明": "应聘人员需根据自身情况、意向报考岗位的资格条件和专业要求稳慎报名，且须如实填写个人信息（特别是所学专业要与毕业证书和学位证书上的专业相一致，2027年应届毕业生报名时，需在报名系统内完整填写将取得的学历、学位相关信息），所填信息不属实的，责",
+            "学信网证明": "5.《教育部学历证书电子注册备案表》和《中国高等教育学位在线验证报告》。",
+            "成绩单": "2027年应届毕业生未取得毕业证书、学位证书的，需提供应届毕业生就业推荐表和成绩单原件及复印件。",
+            "就业推荐表": "2027年应届毕业生未取得毕业证书、学位证书的，需提供应届毕业生就业推荐表和成绩单原件及复印件。"
+          }
+        }
+      }
+    },
+    "https://rsj.sh.gov.cn/tzpgg_17408/20261225/t0035_1445400.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-30T11:33:22+08:00",
+      "fields": {
+        "registrationStart": "2027-12-31",
+        "registrationEnd": "2027-12-31",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "四、应聘方式 1.报名时间：即日起至2027年12月31日",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "硕士"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "硕士": "0个本科招生专业，28个一级学科博士学位授权点、28个一级学科博士学位授权点、9个自主设置交叉学科博士点，42个一级学科硕士学位授权点（含一级学科博士学位授权点）、7个博士专业学位类别、31个硕士专业学位类别（含博士专业学位授权点），28个"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [
+            "网上报名"
+          ],
+          "materialTags": [],
+          "evidence": {
+            "网上报名": "2.应聘方式:应聘者通过网上报名，登陆上海大学招聘网站（https://jobs.shu.edu.cn）应聘。"
+          }
         }
       }
     }
