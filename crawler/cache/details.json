@@ -9488,7 +9488,7 @@
     },
     "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/202609/t20260917_7214858.htm": {
       "status": "ok",
-      "fetchedAt": "2026-12-24T11:25:32+08:00",
+      "fetchedAt": "2026-12-31T11:44:12+08:00",
       "fields": {
         "registrationStart": "2026-09-18",
         "registrationEnd": "2026-09-28",
@@ -12137,7 +12137,7 @@
     },
     "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/202610/t20261016_7226730.htm": {
       "status": "ok",
-      "fetchedAt": "2026-12-24T11:25:32+08:00",
+      "fetchedAt": "2026-12-31T11:44:12+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -15900,7 +15900,7 @@
     },
     "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600182.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-24T11:25:32+08:00",
+      "fetchedAt": "2026-12-31T11:44:12+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -16030,7 +16030,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36238371/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-24T11:25:32+08:00",
+      "fetchedAt": "2026-12-31T11:44:12+08:00",
       "fields": {
         "registrationStart": "2026-11-14",
         "registrationEnd": "2026-11-29",
@@ -16357,7 +16357,7 @@
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444913.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-24T11:25:32+08:00",
+      "fetchedAt": "2026-12-31T11:44:12+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -16393,7 +16393,7 @@
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444911.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-24T11:25:32+08:00",
+      "fetchedAt": "2026-12-31T11:44:12+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -16425,7 +16425,7 @@
     },
     "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444915.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-24T11:25:32+08:00",
+      "fetchedAt": "2026-12-31T11:44:12+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -17797,7 +17797,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36355146/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-24T11:25:32+08:00",
+      "fetchedAt": "2026-12-31T11:44:12+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -18324,7 +18324,7 @@
     },
     "http://wap.sasac.gov.cn/n2588035/n2588325/n2588350/c36395875/content.html": {
       "status": "ok",
-      "fetchedAt": "2026-12-24T11:25:32+08:00",
+      "fetchedAt": "2026-12-31T11:44:12+08:00",
       "fields": {
         "registrationStart": null,
         "registrationEnd": null,
@@ -19104,6 +19104,201 @@
           "evidence": {
             "网上报名": "2.应聘方式:应聘者通过网上报名，登陆上海大学招聘网站（https://jobs.shu.edu.cn）应聘。"
           }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261230_5028452.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-31T11:44:12+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "硕士",
+            "应届"
+          ],
+          "englishRequirements": [
+            "英语六级"
+          ],
+          "graduateYears": [],
+          "evidence": {
+            "硕士": "医院是首都医科大学第四临床医学院，现有博士研究生学位点17个，硕士研究生学位点28个；",
+            "应届": "首都医科大学附属北京同仁医院面向2027年应届毕业生（含社会人员）公开招聘公告_",
+            "英语六级": "4.大学英语六级CET6≥425分或取得六级成绩合格证书；"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "学历学位证明",
+            "个人简历",
+            "成绩单",
+            "就业推荐表",
+            "语言成绩"
+          ],
+          "evidence": {
+            "学历学位证明": "简历，包括上传个人毕业生就业推荐表（如有）、最高学历成绩单（应届生）、英语水平证明（应届生）、身份证（正反面）、从低到高学历学位证书、已取得的职称证书、已发表SCI论文（标注本人作者排序）、获奖证书（不超过三项）、无违法犯罪行为记录证明，北",
+            "个人简历": "请在招聘系统中，按要求认真填写个人简历，包括上传个人毕业生就业推荐表（如有）、最高学历成绩单（应届生）、英语水平证明（应届生）、身份证（正反面）、从低到高学历学位证书、已取得的职称证书、已发表SCI论文（标注本人作者排序）、获奖证书（不超过",
+            "成绩单": "国外院校考生提供翻译过的专业课程目录及成绩单；",
+            "就业推荐表": "请在招聘系统中，按要求认真填写个人简历，包括上传个人毕业生就业推荐表（如有）、最高学历成绩单（应届生）、英语水平证明（应届生）、身份证（正反面）、从低到高学历学位证书、已取得的职称证书、已发表SCI论文（标注本人作者排序）、获奖证书（不超过",
+            "语言成绩": "1.TOEFL≥90分（IBT）；"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261230_5029266.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-31T11:44:12+08:00",
+      "fields": {
+        "registrationStart": "2027-02-01",
+        "registrationEnd": "2027-02-01",
+        "deadlineConfidence": "high",
+        "deadlineEvidence": "三、招聘程序 （一）报名时间 即日起至2027年2月1日（周一）17:00前",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {}
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "报名表",
+            "身份证",
+            "学历学位证明",
+            "工作经历证明"
+          ],
+          "evidence": {
+            "报名表": "1.报名表电子版及本人签字扫描件（详见附件2）；",
+            "身份证": "2.身份证扫描件；",
+            "学历学位证明": "4.学历学位证书扫描件；",
+            "工作经历证明": "8.专业工作年限证明（5年及以上，如劳动合同、聘用合同扫描件）；"
+          }
+        }
+      }
+    },
+    "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261230_5028033.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-31T11:44:12+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [
+            "应届"
+          ],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {
+            "应届": "北京老年医院面向2027年应届毕业生公开招聘公告_"
+          }
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [
+            "成绩单"
+          ],
+          "evidence": {
+            "成绩单": "国外院校考生提供翻译过的专业课程目录及成绩单；"
+          }
+        }
+      }
+    },
+    "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261229_604843.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-31T11:44:12+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {}
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [],
+          "evidence": {}
+        }
+      }
+    },
+    "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261229_604844.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-31T11:44:12+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {}
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [],
+          "evidence": {}
+        }
+      }
+    },
+    "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261229_604845.html": {
+      "status": "ok",
+      "fetchedAt": "2026-12-31T11:44:12+08:00",
+      "fields": {
+        "registrationStart": null,
+        "registrationEnd": null,
+        "deadlineConfidence": "unknown",
+        "deadlineEvidence": "",
+        "registrationWindowSchemaVersion": 3,
+        "profileHints": {
+          "schemaVersion": 3,
+          "roleTags": [],
+          "majorTags": [],
+          "qualificationTags": [],
+          "englishRequirements": [],
+          "graduateYears": [],
+          "evidence": {}
+        },
+        "applicationHints": {
+          "schemaVersion": 1,
+          "methods": [],
+          "materialTags": [],
+          "evidence": {}
         }
       }
     }
