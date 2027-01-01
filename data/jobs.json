@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T11:44:12+08:00",
-  "total": 56,
+  "generatedAt": "2027-01-01T11:50:21+08:00",
+  "total": 49,
   "jobs": [
     {
       "id": "540d0f61dd678963",
@@ -20,7 +20,7 @@
       "deadline": null,
       "summary": "2026-12-30",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -76,7 +76,7 @@
       "deadline": null,
       "summary": "[12-30]",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -114,7 +114,7 @@
       "deadline": "2027-02-01",
       "summary": "2026-12-30",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -150,7 +150,7 @@
       "deadline": null,
       "summary": "2026-12-30",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -193,7 +193,7 @@
       "deadline": null,
       "summary": "2026-12-30",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "6644342667b514b3",
@@ -213,7 +213,7 @@
       "deadline": null,
       "summary": "2026-12-30",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "ec367676a0a7d7f9",
@@ -233,7 +233,7 @@
       "deadline": "2027-01-29",
       "summary": "[12-30]",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -283,7 +283,7 @@
       "deadline": null,
       "summary": "2026-12-30",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "03988252fd56deb9",
@@ -303,7 +303,7 @@
       "deadline": null,
       "summary": "2026-12-29",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -349,7 +349,7 @@
       "deadline": null,
       "summary": "2026-12-29",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -397,7 +397,7 @@
       "deadline": "2027-01-11",
       "summary": "2026-12-29",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -442,7 +442,7 @@
       "deadline": "2027-01-11",
       "summary": "2026-12-29",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -499,7 +499,7 @@
       "deadline": null,
       "summary": "2026-12-29",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -549,7 +549,7 @@
       "deadline": null,
       "summary": "[12-29]",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -585,7 +585,7 @@
       "deadline": "2027-12-31",
       "summary": "2026-12-29",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -628,7 +628,7 @@
       "deadline": null,
       "summary": "2026-12-28",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "990a0eace12a7209",
@@ -648,7 +648,7 @@
       "deadline": null,
       "summary": "2026-12-28",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "7cec5069cfbf50bb",
@@ -668,7 +668,7 @@
       "deadline": null,
       "summary": "2026-12-28",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "9aa37223d590fd9f",
@@ -688,7 +688,7 @@
       "deadline": "2027-01-08",
       "summary": "2026-12-25",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -733,7 +733,7 @@
       "deadline": "2027-01-20",
       "summary": "2026-12-25",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -766,7 +766,7 @@
       "deadline": "2027-01-08",
       "summary": "2026-12-25 var NowChnl = '事业单位公开招聘'; var ParNowChnl='信息公开栏目'; var GparNowChnl='事业单位公开招聘'; document.getElementById(NowChnl).className = \"nav_li\"; document.getElementById(ParNowChnl)",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -813,7 +813,7 @@
       "deadline": null,
       "summary": "[12-24]",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "e1cd51222f1dc866",
@@ -833,7 +833,7 @@
       "deadline": null,
       "summary": "[12-23]",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "baad34f1b5e17d74",
@@ -853,7 +853,7 @@
       "deadline": null,
       "summary": "",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "93be20f0c8a15898",
@@ -873,7 +873,7 @@
       "deadline": null,
       "summary": "2026-12-21",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "5f78ec2e4496c901",
@@ -893,7 +893,7 @@
       "deadline": null,
       "summary": "2026-12-21",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "42655bf4ce2780f9",
@@ -913,7 +913,7 @@
       "deadline": null,
       "summary": "[12-21]",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -949,7 +949,7 @@
       "deadline": "2027-01-07",
       "summary": "2026-12-21",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -981,7 +981,7 @@
       "deadline": null,
       "summary": "2026-12-18",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1033,7 +1033,7 @@
       "deadline": null,
       "summary": "2026-12-17",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1082,7 +1082,7 @@
       "deadline": null,
       "summary": "[12-16]",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "4bea718bf4621a3b",
@@ -1102,7 +1102,7 @@
       "deadline": null,
       "summary": "2026-12-15",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1158,7 +1158,7 @@
       "deadline": null,
       "summary": "2026-12-10",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "d1a049b378c233bd",
@@ -1178,7 +1178,7 @@
       "deadline": "2027-02-26",
       "summary": "2026-12-09",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1210,7 +1210,7 @@
       "deadline": null,
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "d55fa3254f29d645",
@@ -1230,7 +1230,7 @@
       "deadline": null,
       "summary": "2026-12-07",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "46f5598438f370a3",
@@ -1250,57 +1250,7 @@
       "deadline": null,
       "summary": "[12-07]",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
-    },
-    {
-      "id": "fff7ac652d520433",
-      "title": "上海电力大学辅导员招聘公告",
-      "url": "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444962.html",
-      "source": "上海市事业单位招聘公告",
-      "collector": "上海市事业单位招聘公告",
-      "publishedAt": "2026-12-04",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "上海",
-      "audience": "不限",
-      "registrationStart": null,
-      "registrationEnd": "2026-12-31",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "报名时间截至2026年12月31日（周四）",
-      "deadline": "2026-12-31",
-      "summary": "2026-12-04",
-      "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [
-          "高校行政"
-        ],
-        "majorTags": [],
-        "qualificationTags": [
-          "硕士",
-          "应届"
-        ],
-        "englishRequirements": [],
-        "graduateYears": [],
-        "evidence": {
-          "高校行政": "上海电力大学辅导员招聘公告_招聘公告_上海市人力资源和社会保障局",
-          "硕士": "2.研究生毕业，具有硕士及以上学位，具体专业不限。",
-          "应届": "从外省市引进的高级专业技术人员、符合条件的留学回国人员、应届毕业生可不受居住证满一年的限制。"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [],
-        "materialTags": [
-          "学历学位证明",
-          "个人简历"
-        ],
-        "evidence": {
-          "学历学位证明": "表》和《上海电力大学辅导员应聘信息统计表》，将信息登记表（本人签名，PDF格式）、信息统计表和相关材料（个人简历、学生干部任职证明、所获荣誉称号、学历学位证书、居住证（如有）等证明材料）发至联系信箱dlfdyzhaopin@126.com。",
-          "个人简历": "导员应聘信息登记表》和《上海电力大学辅导员应聘信息统计表》，将信息登记表（本人签名，PDF格式）、信息统计表和相关材料（个人简历、学生干部任职证明、所获荣誉称号、学历学位证书、居住证（如有）等证明材料）发至联系信箱dlfdyzhaopin@"
-        }
-      }
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "6837b8b7c1084629",
@@ -1320,7 +1270,7 @@
       "deadline": null,
       "summary": "2026-12-03",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1376,7 +1326,7 @@
       "deadline": null,
       "summary": "[12-03]",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "ed4d5b03c61f42d0",
@@ -1396,7 +1346,7 @@
       "deadline": null,
       "summary": "2026-12-01",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1441,7 +1391,7 @@
       "deadline": null,
       "summary": "2026-12-01",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1473,7 +1423,7 @@
       "deadline": null,
       "summary": "2026-12-01",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [
@@ -1519,64 +1469,7 @@
       "deadline": null,
       "summary": "[11-30]",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
-    },
-    {
-      "id": "e70e4576c22691a7",
-      "title": "2026-11-30 湖南科技职业学院2026年公开招聘公告",
-      "url": "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261130_34114735.html",
-      "source": "湖南省事业单位招聘",
-      "collector": "湖南省事业单位招聘",
-      "publishedAt": "2026-11-30",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "湖南",
-      "audience": "不限",
-      "registrationStart": "2026-12-31",
-      "registrationEnd": "2026-12-31",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "（二）报名 1.报名时间 自公告发布之日至2026年12月31日",
-      "deadline": "2026-12-31",
-      "summary": "",
-      "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [],
-        "majorTags": [],
-        "qualificationTags": [
-          "应届",
-          "中共党员"
-        ],
-        "englishRequirements": [],
-        "graduateYears": [
-          "2026"
-        ],
-        "evidence": {
-          "应届": "（5）招聘岗位对专业研究方向有要求的，毕业证专业与岗位要求专业一致的无需提供专业证明材料，暂未发毕业证的应届毕业生及所学专业为上一级学科的应聘人员须提供就读学校出具的专业证明材料（导师签字且毕业学院盖章）；",
-          "中共党员": "（4）招聘岗位政治面貌要求是中共党员（含预备党员）的，应聘人员须提供所在基层党组织开具的党员身份证明（加盖党组织公章，自公告发布之日（不含）前6个月开具的党员身份证明有效）；",
-          "2026届": "2.在读高校学生（指2027年及以后毕业的毕业生，2026届毕业生可根据条件报考）；"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [
-          "网上报名"
-        ],
-        "materialTags": [
-          "报名表",
-          "学历学位证明",
-          "学信网证明",
-          "就业推荐表"
-        ],
-        "evidence": {
-          "网上报名": "采取网上报名的方式，每人限报一个岗位，多报则取消应聘资格。",
-          "报名表": "（1）请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》（见附件2），须在承诺栏手写签名；",
-          "学历学位证明": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及其他相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；",
-          "学信网证明": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及其他相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；",
-          "就业推荐表": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及其他相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；"
-        }
-      }
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "95f2a76c99db4e22",
@@ -1596,7 +1489,7 @@
       "deadline": null,
       "summary": "2026-11-27",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "fe3680fbcce8f5cd",
@@ -1616,7 +1509,7 @@
       "deadline": null,
       "summary": "2026-11-26",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "4758871e9c5d8eaf",
@@ -1636,59 +1529,7 @@
       "deadline": null,
       "summary": "2026-11-26",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
-    },
-    {
-      "id": "1fbc73a2470788e2",
-      "title": "2026-11-25 岳麓山工业创新中心2026年公开招聘公告",
-      "url": "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261130_34114731.html",
-      "source": "湖南省事业单位招聘",
-      "collector": "湖南省事业单位招聘",
-      "publishedAt": "2026-11-25",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "全国",
-      "audience": "不限",
-      "registrationStart": "2026-12-31",
-      "registrationEnd": "2026-12-31",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "（二）报名 1.报名时间 自公告发布之日至2026年12月31日",
-      "deadline": "2026-12-31",
-      "summary": "",
-      "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [],
-        "majorTags": [],
-        "qualificationTags": [
-          "应届"
-        ],
-        "englishRequirements": [],
-        "graduateYears": [
-          "2026"
-        ],
-        "evidence": {
-          "应届": "（4）招聘岗位对专业研究方向有要求的，毕业证专业与岗位要求专业一致的无需提供专业证明材料，暂未发放毕业证的应届毕业生及所学专业为上一级学科的应聘人员须提供就读学校出具的专业证明材料（导师签字且毕业学院盖章）；",
-          "2026届": "2.在读高校学生（指2027年及以后毕业的毕业生，2026届毕业生可根据条件报考）；"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [],
-        "materialTags": [
-          "报名表",
-          "学历学位证明",
-          "学信网证明",
-          "就业推荐表"
-        ],
-        "evidence": {
-          "报名表": "（1）请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》（见附件2），须在承诺栏手写签名；",
-          "学历学位证明": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；",
-          "学信网证明": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；",
-          "就业推荐表": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；"
-        }
-      }
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "f172fb72b01e9160",
@@ -1708,66 +1549,7 @@
       "deadline": null,
       "summary": "2026-11-24",
       "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00"
-    },
-    {
-      "id": "1ed644056604304a",
-      "title": "2026-11-03 湖南现代物流职业技术学院2026年公开招聘公告",
-      "url": "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202611/t20261103_34093826.html",
-      "source": "湖南省事业单位招聘",
-      "collector": "湖南省事业单位招聘",
-      "publishedAt": "2026-11-03",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "湖南",
-      "audience": "不限",
-      "registrationStart": "2026-12-31",
-      "registrationEnd": "2026-12-31",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "(二)报名 1.报名时间 A类岗位:自公告发布之日至2026年12月31日",
-      "deadline": "2026-12-31",
-      "summary": "",
-      "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [],
-        "majorTags": [],
-        "qualificationTags": [
-          "应届",
-          "中共党员"
-        ],
-        "englishRequirements": [],
-        "graduateYears": [
-          "2026"
-        ],
-        "evidence": {
-          "应届": "(6)招聘岗位对专业研究方向有要求的,毕业证专业与岗位要求专业一致的无需提供专业证明材料,暂未发放毕业证的应届毕业生及所学专业为上一级学科的应聘人员须提供就读学校出具的专业证明材料(导师签字且毕业学院盖章);",
-          "中共党员": "(4)招聘岗位政治面貌要求是中共党员(含预备党员)的,应聘人员须提供所在基层党组织开具的党员身份证明(加盖党组织公章,自公告发布之日(不含)前6个月内开具的党员身份证明有效);",
-          "2026届": "2.在读高校学生(指2027年及以后毕业的毕业生,2026届毕业生可根据条件报考);"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [
-          "网上报名"
-        ],
-        "materialTags": [
-          "报名表",
-          "学历学位证明",
-          "学信网证明",
-          "工作经历证明",
-          "成绩单"
-        ],
-        "evidence": {
-          "网上报名": "B类岗位:采取网上报名的方式,每人限报一个岗位,多报则取消应聘资格。",
-          "报名表": "(1)请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》(见附件2),须在承诺栏手写签名;",
-          "学历学位证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及其他相关证明材料原件;",
-          "学信网证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及其他相关证明材料原件;",
-          "工作经历证明": "(5)招聘岗位明确要求有工作经历的,应聘人员须提供工作经历证明(加盖工作单位公章或人事部门公章);",
-          "成绩单": "(9)出国留学人员须提供毕业论文和成绩单的原件及中文翻译件。"
-        }
-      }
+      "collectedAt": "2027-01-01T11:50:21+08:00"
     },
     {
       "id": "cfa593100b64dcd8",
@@ -1787,7 +1569,7 @@
       "deadline": "2028-05-31",
       "summary": "能建绿色氢氨新能源（松原）有限公司（以下简称松原公司）是中能建氢能源有限公司（以下简称氢能公司）的控... 16 2026.10 10-16",
       "official": false,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "profileHints": {
         "schemaVersion": 3,
         "roleTags": [],
@@ -1813,65 +1595,6 @@
       }
     },
     {
-      "id": "73856a3458f8cf3a",
-      "title": "2026-10-19 湖南省中医药研究院2026年公开招聘公告",
-      "url": "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202610/t20261026_34088644.html",
-      "source": "湖南省事业单位招聘",
-      "collector": "湖南省事业单位招聘",
-      "publishedAt": "2026-10-19",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "湖南",
-      "audience": "不限",
-      "registrationStart": "2026-12-31",
-      "registrationEnd": "2026-12-31",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "（二）报名 1.报名时间 自公告发布之日起至2026年12月31日",
-      "deadline": "2026-12-31",
-      "summary": "",
-      "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [],
-        "majorTags": [],
-        "qualificationTags": [
-          "应届"
-        ],
-        "englishRequirements": [],
-        "graduateYears": [
-          "2026"
-        ],
-        "evidence": {
-          "应届": "（4）招聘岗位对专业研究方向有要求的，毕业证专业与岗位要求专业一致的无需提供专业证明材料，暂未发放毕业证的应届毕业生及所学专业为上一级学科的应聘人员须提供就读学校出具的专业证明材料（导师签字且毕业学院盖章）；",
-          "2026届": "2.在读高校学生（指2027年及以后毕业的毕业生，2026届毕业生可根据条件报考）；"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [
-          "现场报名"
-        ],
-        "materialTags": [
-          "报名表",
-          "学历学位证明",
-          "学信网证明",
-          "个人简历",
-          "工作经历证明",
-          "就业推荐表"
-        ],
-        "evidence": {
-          "现场报名": "采取现场报名和邮箱报名相结合的方式。",
-          "报名表": "（1）请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》（见附件2），须在承诺栏手写签名；",
-          "学历学位证明": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及其他相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；",
-          "学信网证明": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及其他相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；",
-          "个人简历": "（7）应聘人员须提供个人自荐材料，含个人简历、科研成果代表论文、科研课题、各类代表性的奖励证书（不超过3份）等。",
-          "工作经历证明": "（5）招聘岗位明确要求有工作经历的，应聘人员须提供工作经历证明（加盖工作单位公章或人事部门公章）；",
-          "就业推荐表": "（2）本人有效身份证（正反面）、学历学位证书原件（或学信网教育部学历证书电子注册备案表）和岗位要求的资格证书及其他相关证明材料原件，2026届毕业生还须提供毕业生就业推荐表（需盖学校公章）；"
-        }
-      }
-    },
-    {
       "id": "c4f2f286c631cda9",
       "title": "能建绿氢新能源（松原）有限公司招聘公告",
       "url": "http://www.ceehe.ceec.net.cn/art/2026/10/16/art_60241_2066.html",
@@ -1889,7 +1612,7 @@
       "deadline": "2027-10-08",
       "summary": "能建绿氢新能源（松原）有限公司（以下简称松原绿氢公司）是中能建氢能源有限公司（以下简称氢能公司）的控... 27 2026.04 04-27",
       "official": false,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
+      "collectedAt": "2027-01-01T11:50:21+08:00",
       "applicationHints": {
         "schemaVersion": 1,
         "methods": [],
@@ -1898,109 +1621,6 @@
         ],
         "evidence": {
           "学历学位证明": "（松原）有限公司应聘人员统计表》（附件3），将应聘人员登记表（Word版本）、应聘人员统计表（Excel版本）、身份证、毕业证、学位证、学历验证报告、职称证书、职业资格证、工作履历证明材料等报名材料电子版整理为一个压缩文件，以“应聘岗位+姓"
-        }
-      }
-    },
-    {
-      "id": "94e0297cd999e2e1",
-      "title": "2026-10-12 湖南省农业科学院、岳麓山实验室2026年第二批公开招聘公告",
-      "url": "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202610/t20261020_34085033.html",
-      "source": "湖南省事业单位招聘",
-      "collector": "湖南省事业单位招聘",
-      "publishedAt": "2026-10-12",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "湖南",
-      "audience": "不限",
-      "registrationStart": "2026-12-31",
-      "registrationEnd": "2026-12-31",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "(二)报名 1.报名时间 自公告发布之日至2026年12月31日",
-      "deadline": "2026-12-31",
-      "summary": "",
-      "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [],
-        "majorTags": [],
-        "qualificationTags": [
-          "应届"
-        ],
-        "englishRequirements": [],
-        "graduateYears": [
-          "2026"
-        ],
-        "evidence": {
-          "应届": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及相关材料原件,应届毕业生还须提供毕业生就业推荐表(需盖学校公章);",
-          "2026届": "2.在读高校学生(指2027年及以后毕业的毕业生,2026届毕业生可根据条件报考);"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [],
-        "materialTags": [
-          "报名表",
-          "学历学位证明",
-          "学信网证明",
-          "工作经历证明",
-          "就业推荐表"
-        ],
-        "evidence": {
-          "报名表": "(1)请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》(见附件2),须在承诺栏手写签名;",
-          "学历学位证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及相关材料原件,应届毕业生还须提供毕业生就业推荐表(需盖学校公章);",
-          "学信网证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及相关材料原件,应届毕业生还须提供毕业生就业推荐表(需盖学校公章);",
-          "工作经历证明": "(4)招聘岗位明确要求有工作经历的,应聘人员须提供工作经历证明(加盖工作单位公章或人事部门公章);",
-          "就业推荐表": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及相关材料原件,应届毕业生还须提供毕业生就业推荐表(需盖学校公章);"
-        }
-      }
-    },
-    {
-      "id": "eb59970edf930cdf",
-      "title": "2026-09-29 长沙师范学院附属第一幼儿园2026年骨干教师公开招聘公告",
-      "url": "http://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202609/t20260930_34075233.html",
-      "source": "湖南省事业单位招聘",
-      "collector": "湖南省事业单位招聘",
-      "publishedAt": "2026-09-29",
-      "dateEstimated": false,
-      "category": "事业单位",
-      "location": "全国",
-      "audience": "不限",
-      "registrationStart": "2026-12-31",
-      "registrationEnd": "2026-12-31",
-      "deadlineConfidence": "high",
-      "deadlineEvidence": "(二)报名 1.报名时间 自公告发布之日至2026年12月31日",
-      "deadline": "2026-12-31",
-      "summary": "window.onload=function() {createPageHTML('paging',39, 1,'rsxx','html',500);} .wap_show{ display:none } @media (max-width: 767px){ .footer { min-width:100%!important; } .wap_show{ d",
-      "official": true,
-      "collectedAt": "2026-12-31T11:44:12+08:00",
-      "profileHints": {
-        "schemaVersion": 3,
-        "roleTags": [],
-        "majorTags": [],
-        "qualificationTags": [],
-        "englishRequirements": [],
-        "graduateYears": [
-          "2026"
-        ],
-        "evidence": {
-          "2026届": "2.在读高校学生(指2027年及以后毕业的毕业生,2026届毕业生可根据条件报考);"
-        }
-      },
-      "applicationHints": {
-        "schemaVersion": 1,
-        "methods": [],
-        "materialTags": [
-          "报名表",
-          "学历学位证明",
-          "学信网证明",
-          "工作经历证明"
-        ],
-        "evidence": {
-          "报名表": "(1)请应聘人员自行下载并如实填写《湖南省事业单位公开招聘人员报名表》(见附件2),须在承诺栏手写签名;",
-          "学历学位证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及其他相关证明材料原件;",
-          "学信网证明": "(2)本人有效身份证(正反面)、学历学位证书原件(或学信网教育部学历证书电子注册备案表)和岗位要求的资格证书及其他相关证明材料原件;",
-          "工作经历证明": "(4)招聘岗位明确要求有工作经历的,应聘人员须提供工作经历证明(加盖工作单位公章或人事部门公章);"
         }
       }
     }
@@ -2080,7 +1700,7 @@
     {
       "name": "湖南省事业单位招聘",
       "status": "ok",
-      "count": 7
+      "count": 1
     },
     {
       "name": "吉林省人社厅招聘公告",
@@ -2100,7 +1720,7 @@
     {
       "name": "上海市事业单位招聘公告",
       "status": "ok",
-      "count": 8
+      "count": 7
     }
   ]
 }
